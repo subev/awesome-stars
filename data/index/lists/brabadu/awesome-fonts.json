@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Curated list of fonts and everything","defaultBranch":"master","topics":["icon-font","free-fonts","google-fonts","programming-fonts","fonts","awesome","awesome-list","list"],"readmeSha":"706fba8260cd53b180f13b24c24e1b725e833c99"},
+"meta": {"description":"Curated list of fonts and everything","defaultBranch":"master","topics":["icon-font","free-fonts","google-fonts","programming-fonts","fonts","awesome","awesome-list","list"],"readmeSha":"f22b6b93186f0ad755968afcfd98ce95d9a9a8d0"},
 "members": [
 "sindresorhus/awesome",
 "ayaanahad/font-contrast",
@@ -22,6 +22,7 @@
 "christiannaths/redacted-font",
 "RoelN/SansBullshitSans",
 "coreyhu/Urbanist",
+"truthofmatthew/vazirmatn-soft",
 "vigilantkeno/vigilfont",
 "weiweihuanghuang/Work-Sans",
 "carlosgaldino/alfred-emoji-workflow",
@@ -91,6 +92,7 @@
 "mishamyrt/Lilex",
 "larsenwork/monoid",
 "funbox/beatrix",
+"Pomax/lib-font",
 "foliojs/fontkit",
 "ecomfe/fontmin",
 "fontsource/fontsource",

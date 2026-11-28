@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Awesome Ansible List","defaultBranch":"main","topics":["awesome","ansible","awesome-list","learning-ansible","hacktoberfest"],"readmeSha":"7b06cbbe4c0d63b0fb2020273538e24b88d6a1a7"},
+"meta": {"description":"Awesome Ansible List","defaultBranch":"main","topics":["awesome","ansible","awesome-list","learning-ansible","hacktoberfest"],"readmeSha":"86cd40355a460a7e2337a227ef5ae54749530eb1"},
 "members": [
 "leucos/ansible-tuto",
 "geerlingguy/ansible-for-devops",
@@ -28,13 +28,6 @@
 "anthonyGosme/speedrunner",
 "pester/Pester",
 "kksat/SOLID-Ansible",
-"geerlingguy/ansible-vagrant-examples",
-"olivomarco/my-ansible-linux-setup",
-"thomvaill/tads-boilerplate",
-"openstack/openstack-ansible",
-"HQarroum/ansible-ssm",
-"bluebanquise/bluebanquise",
-"Linuxfabrik/lfops",
 "ansible/ansible-language-server",
 "pearofducks/ansible-vim",
 "yoshiki/yaml-mode",
@@ -43,6 +36,13 @@
 "jamescherti/flymake-ansible-lint.el"
 ],
 "dropped": [
-["2026-08-28","fboender/ansible-cmdb"]
+["2026-08-28","fboender/ansible-cmdb"],
+["2026-11-28","geerlingguy/ansible-vagrant-examples"],
+["2026-11-28","olivomarco/my-ansible-linux-setup"],
+["2026-11-28","thomvaill/tads-boilerplate"],
+["2026-11-28","openstack/openstack-ansible"],
+["2026-11-28","HQarroum/ansible-ssm"],
+["2026-11-28","bluebanquise/bluebanquise"],
+["2026-11-28","Linuxfabrik/lfops"]
 ]
 }

@@ -1,10 +1,14 @@
 {
-"meta": {"description":"A curated list of awesome Android packages and resources.","defaultBranch":"main","topics":["android-library","android-development","awesome-list-awesome-list","android-tutorial","awesome-list","awesome","list"],"readmeSha":"614a986ee1e0dde7986e615dc904208a9821a638"},
+"meta": {"description":"A curated list of awesome Android packages and resources.","defaultBranch":"main","topics":["android-library","android-development","awesome-list-awesome-list","android-tutorial","awesome-list","awesome","list"],"readmeSha":"5018c60539aceffbebab20ece804d1cfcc5d008e"},
 "members": [
 "sindresorhus/awesome",
 "akullpp/awesome-java",
+"chrisbanes/haze",
+"airbnb/Showkase",
 "slackhq/circuit",
 "arkivanov/Decompose",
+"cashapp/molecule",
+"MobileNativeFoundation/Store",
 "PhilJay/MPAndroidChart",
 "patrykandpatrick/vico",
 "google/dagger",
@@ -17,12 +21,12 @@
 "mikepenz/MaterialDrawer",
 "AppIntro/AppIntro",
 "airbnb/lottie-android",
-"daimajia/AndroidViewAnimations",
 "zetbaitsu/Compressor",
 "tommybuonomo/dotsindicator",
 "bumptech/glide",
 "meta/fresco",
 "coil-kt/coil",
+"skydoves/landscapist",
 "androidx/media",
 "Kotlin/kotlinx.serialization",
 "google/gson",
@@ -35,6 +39,7 @@
 "ktorio/ktor",
 "apollographql/apollo-kotlin",
 "amitshekhariitbhu/Fast-Android-Networking",
+"square/wire",
 "JakeWharton/timber",
 "touchlab/Kermit",
 "orhanobut/logger",
@@ -55,6 +60,7 @@
 "takahirom/roborazzi",
 "ghost-in-the-droid/android-agent",
 "KnifeLemon/Droidline",
+"e2e-inc/e2e",
 "googlemaps/android-maps-utils",
 "googlemaps/android-maps-compose",
 "square/leakcanary",
@@ -65,6 +71,7 @@
 "ashishb/adb-enhanced",
 "elliotgao2/handsets",
 "JakeWharton/pidcat",
+"Genymobile/scrcpy",
 "JuulLabs/kable",
 "nordicsemi/Android-BLE-Library",
 "Kotlin/kotlinx-datetime",
@@ -95,6 +102,7 @@
 "JetBrains/compose-multiplatform",
 "Tencent-TDS/KuiklyUI",
 "igorwojda/kotlin-coding-challenges",
+"JetBrains/compose-hot-reload",
 "didi/booster",
 "bayandin/awesome-awesomeness"
 ],
@@ -290,6 +298,7 @@
 ["2026-11-14","RxKotlin/Pocket"],
 ["2026-11-14","patrickyin/clean-architecture-android-kotlin"],
 ["2026-11-14","bodenberg/appdimens"],
-["2026-11-14","Juude/awesome-android-performance"]
+["2026-11-14","Juude/awesome-android-performance"],
+["2026-11-28","daimajia/AndroidViewAnimations"]
 ]
 }

@@ -1,5 +1,5 @@
 {
-"meta": {"description":"🐢 A collection of awesome browser-side  JavaScript libraries, resources and shiny things.","defaultBranch":"master","topics":[],"readmeSha":"2d464b785df53633115b64c4c42c45b10d2cd4a0"},
+"meta": {"description":"🐢 A collection of awesome browser-side  JavaScript libraries, resources and shiny things.","defaultBranch":"master","topics":[],"readmeSha":"1b3a70b34825e52ac38b3c62e21dd2efafda89c6"},
 "members": [
 "bower/bower",
 "componentjs/component",
@@ -370,6 +370,7 @@
 "TanStack/query",
 "Kong/swrv",
 "DamianOsipiuk/vue-query",
+"BetterTyped/hyper-fetch",
 "zalando/tailor",
 "Simon-He95/markstream-vue",
 "eduardolundgren/tracking.js",
@@ -400,6 +401,7 @@
 "highlightjs/highlight.js",
 "PrismJS/prism",
 "shikijs/shiki",
+"speed-highlight/core",
 "lightningtgc/MProgress.js",
 "fgnass/spin.js",
 "usablica/progress.js",
@@ -656,6 +658,7 @@
 "knex/knex",
 "mikro-orm/mikro-orm",
 "Vincit/objection.js",
+"reylosql/reylo",
 "socketio/socket.io",
 "websockets/ws",
 "kaiban-ai/KaibanJS",

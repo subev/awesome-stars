@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A list of awesome beginners-friendly projects.","defaultBranch":"main","topics":["awesome","beginner-project","awesome-list","list","beginners-friendly"],"readmeSha":"d269447d8d6235c5502e5e64f75ba40e08b8378c"},
+"meta": {"description":"A list of awesome beginners-friendly projects.","defaultBranch":"main","topics":["awesome","beginner-project","awesome-list","list","beginners-friendly"],"readmeSha":"6166a6e1d87f87d5ad69c8de55c1ee91ad9d2c52"},
 "members": [
 "sindresorhus/awesome",
 "szabgab/awesome-for-non-programmers",
@@ -16,6 +16,7 @@
 "electron/electron",
 "f3d-app/f3d",
 "godotengine/godot",
+"Ryan-Millard/Img2Num",
 "oceanbase/miniob",
 "moveit/moveit",
 "projectM-visualizer/projectm",
@@ -185,7 +186,6 @@
 "chef/chef",
 "hanami/hanami",
 "jruby/jruby",
-"Multiwoven/multiwoven",
 "chef/ohai",
 "openSUSE/open-build-service",
 "openSUSE/osem",
@@ -195,7 +195,7 @@
 "nushell/nushell",
 "build-trust/ockam",
 "McanKul/offpdf",
-"facebook/pyrefly",
+"pyrefly-org/pyrefly",
 "readest/readest",
 "rust-lang/rust-clippy",
 "rust-lang/rustfmt",
@@ -230,6 +230,8 @@
 ["2026-10-02","dotenv-linter/dotenv-linter"],
 ["2026-10-02","tensorzero/tensorzero"],
 ["2026-10-02","twitter/util"],
-["2026-10-02","mnfst/manifest"]
+["2026-10-02","mnfst/manifest"],
+["2026-11-28","Multiwoven/multiwoven"],
+["2026-11-28","facebook/pyrefly"]
 ]
 }

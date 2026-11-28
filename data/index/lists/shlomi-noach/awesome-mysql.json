@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome MySQL software, libraries, tools and resources","defaultBranch":"master","topics":[],"readmeSha":"6ca20d0491356a4a7b01904407a75d5295b8c031"},
+"meta": {"description":"A curated list of awesome MySQL software, libraries, tools and resources","defaultBranch":"master","topics":[],"readmeSha":"bfc6631a33c7f22bcf7247cc4f9c09b9827a807c"},
 "members": [
 "sindresorhus/awesome",
 "box/Anemometer",
@@ -13,7 +13,7 @@
 "sjmudd/ps-top",
 "Mughees52/mysql-explain-analyzer",
 "charles-001/dolphie",
-"mickamy/sql-tap",
+"proto-tap/sql-tap",
 "databasus/databasus",
 "pingcap/tidb",
 "mydumper/mydumper",
@@ -28,6 +28,7 @@
 "pingcap/tiflow",
 "flike/kingbus",
 "google/mysql-ripple",
+"datazip-inc/olake-go",
 "samlambert/hubot-mysql-chatops",
 "morgo/mysql-compatibility-config",
 "ballerina-platform/module-ballerinax-mysql",
@@ -111,6 +112,7 @@
 "villagesql/villagesql-server"
 ],
 "dropped": [
-["2026-09-18","openark/orchestrator"]
+["2026-09-18","openark/orchestrator"],
+["2026-11-28","mickamy/sql-tap"]
 ]
 }

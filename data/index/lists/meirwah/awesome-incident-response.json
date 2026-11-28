@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of tools for incident response","defaultBranch":"master","topics":["incident-response","security","cybersecurity","dfir","awesome-list","awesome","list","incident-response-tooling"],"readmeSha":"d3ab3e883a697bb6dfa6b9a408934afde275aab6"},
+"meta": {"description":"A curated list of tools for incident response","defaultBranch":"master","topics":["incident-response","security","cybersecurity","dfir","awesome-list","awesome","list","incident-response-tooling"],"readmeSha":"6a76dd3483b2069c142220e45222a57320a8187f"},
 "members": [
 "sindresorhus/awesome",
 "NextronSystems/APTSimulator",
@@ -60,6 +60,7 @@
 "ahmedkhlief/APT-Hunter",
 "WithSecureOpenSource/chainsaw",
 "Yamato-Security/hayabusa",
+"dloss/kelora",
 "jensvoid/lorg",
 "dogoncouch/logdissect",
 "bad-antics/nullsec-logreaper",
@@ -102,6 +103,7 @@
 "nogoodconfig/pyarascanner",
 "rastrea2r/rastrea2r",
 "Neo23x0/Raccine",
+"aixisstudio/Wiretap",
 "google/stenographer",
 "SwiftOnSecurity/sysmon-config",
 "olafhartong/sysmon-modular",
@@ -122,6 +124,7 @@
 "NationalSecurityAgency/ghidra",
 "KoreLogicSecurity/mastiff",
 "radareorg/radare2",
+"morluto/rea",
 "rizinorg/rizin",
 "mandiant/stringsifter",
 "viper-framework/viper",

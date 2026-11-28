@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome Clojure libraries and resources. Inspired by awesome-... stuff","defaultBranch":"master","topics":["hacktoberfest","clojure","awesome-list"],"readmeSha":"af02865b04337ec0a0930d602a15459ac080126a"},
+"meta": {"description":"A curated list of awesome Clojure libraries and resources. Inspired by awesome-... stuff","defaultBranch":"master","topics":["hacktoberfest","clojure","awesome-list"],"readmeSha":"e12b8b2e38c02a5c84c717d900d509418b1f9ff4"},
 "members": [
 "sindresorhus/awesome",
 "OneKeePass/desktop",
@@ -30,7 +30,6 @@
 "clojure/core.async",
 "leonoel/cloroutine",
 "leonoel/missionary",
-"venantius/photon",
 "brandonbloom/metaclj",
 "noprompt/meander",
 "ztellman/proteus",
@@ -175,7 +174,7 @@
 "uncomplicate/bayadera",
 "uncomplicate/clojurecuda",
 "uncomplicate/clojurecl",
-"aysylu/loom",
+"clj-commons/loom",
 "rosejn/cortex",
 "aria42/flare",
 "bigmlcom/clj-bigml",
@@ -192,6 +191,7 @@
 "aria42/infer",
 "mrdimosthenis/clj-synapses",
 "scicloj/scicloj.ml",
+"Blockether/vis",
 "hellonico/origami",
 "antoniogarrote/clj-tesseract",
 "dakrone/clojure-opennlp",
@@ -273,5 +273,9 @@
 "yogthos/clojure-error-message-catalog",
 "PEZ/rich4clojure",
 "gigasquid/wonderland-clojure-katas"
+],
+"dropped": [
+["2026-11-28","venantius/photon"],
+["2026-11-28","aysylu/loom"]
 ]
 }

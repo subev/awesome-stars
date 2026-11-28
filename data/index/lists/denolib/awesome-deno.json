@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Curated list of awesome things related to Deno","defaultBranch":"main","topics":["awesome","deno","awesome-list"],"readmeSha":"09757ae0e187c2301afb3c5c295421618a0ed87b"},
+"meta": {"description":"Curated list of awesome things related to Deno","defaultBranch":"main","topics":["awesome","deno","awesome-list"],"readmeSha":"79f5bd4bf23895f9c3c9a1ca00d4955938862d9b"},
 "members": [
 "zuke-build/zuke",
 "cacjs/cac",
@@ -8,6 +8,7 @@
 "jersou/clinfer",
 "AhmedOsman101/commit-sage-cli",
 "yargs/yargs",
+"sieblyio/binance",
 "bompus/sigflint",
 "denodrivers/mongo",
 "zisam-glitch/kvdock",
@@ -19,14 +20,13 @@
 "freshframework/fresh",
 "load1n9/caviar",
 "littledivy/deno_sdl2",
-"hanshs474/aigifmaker-ts",
 "imagescript/ImageScript",
-"hanshs474/kavel-ts",
 "dahlia/logtape",
 "domaincanary/dmarc-rua",
 "tuures/LiteMarkup",
 "lumeland/lume",
 "glastor-core/zerho",
+"uriva/alice-and-bot",
 "sxnnyside-project/circe",
 "discordeno/discordeno",
 "grammyjs/grammY",
@@ -36,6 +36,7 @@
 "izelnakri/qunitx",
 "cmorten/superdeno",
 "jupegarnica/tepi",
+"jaenyf/time-provider",
 "unexpectedjs/unexpected",
 "neuledge/computed-types",
 "Hexagon/croner",
@@ -156,6 +157,8 @@
 ["2026-11-21","bcheidemann/entype"],
 ["2026-11-21","littletof/kopo-cli"],
 ["2026-11-21","crewdevio/Trex"],
-["2026-11-21","hayd/deno-udd"]
+["2026-11-21","hayd/deno-udd"],
+["2026-11-28","hanshs474/aigifmaker-ts"],
+["2026-11-28","hanshs474/kavel-ts"]
 ]
 }

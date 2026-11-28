@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome things related to Ruby on Rails","defaultBranch":"master","topics":["awesome-list","rails","opensource-apps","awesome"],"readmeSha":"6d662a7c678dade432803e98b29e528b5f307d0f"},
+"meta": {"description":"A curated list of awesome things related to Ruby on Rails","defaultBranch":"master","topics":["awesome-list","rails","opensource-apps","awesome"],"readmeSha":"8eeffdfea26fe9964ecf4dbda1173e1e157c26b1"},
 "members": [
 "sindresorhus/awesome",
 "lukasz-madon/awesome-remote-job",
@@ -73,7 +73,6 @@
 "loomio/loomio",
 "mastodon/mastodon",
 "maybe-finance/maybe",
-"Multiwoven/multiwoven",
 "obl-ong/panel",
 "natew/obtvse2",
 "seven1m/onebody",
@@ -167,7 +166,7 @@
 "toy/image_optim_rails",
 "railsware/js-routes",
 "kaminari/kaminari",
-"enjaku4/kreds",
+"brownboxdev/kreds",
 "kreeti/kt-paperclip",
 "ankane/lockbox",
 "LogBrewCo/sdk",
@@ -176,12 +175,13 @@
 "basecamp/marginalia",
 "metka-ruby/metka",
 "RubyMoney/money-rails",
+"OpenReceive/openreceive",
 "gnclmorais/paloma",
 "headmandev/passive_columns",
 "mattbrictson/pgcli-rails",
 "fphilipe/premailer-rails",
 "prerender/prerender_rails",
-"enjaku4/rabarber",
+"brownboxdev/rabarber-authorization",
 "voormedia/rails-erd",
 "koedame/rails-mermaid_erd",
 "huacnlee/rails-settings-cached",
@@ -223,7 +223,7 @@
 "transloadit/rails-sdk",
 "ankane/trove",
 "hotwired/turbo-rails",
-"enjaku4/veri",
+"brownboxdev/veri-authentication",
 "ViewComponent/view_component",
 "rails/webpacker",
 "fxn/zeitwerk",
@@ -259,6 +259,10 @@
 ["2026-09-04","encrypt-to/encrypt.to"],
 ["2026-09-25","BemiHQ/bemi-rails"],
 ["2026-10-17","CanCanCommunity/cancancan"],
-["2026-11-07","DARIAEngineering/dcaf_case_management"]
+["2026-11-07","DARIAEngineering/dcaf_case_management"],
+["2026-11-28","Multiwoven/multiwoven"],
+["2026-11-28","enjaku4/kreds"],
+["2026-11-28","enjaku4/rabarber"],
+["2026-11-28","enjaku4/veri"]
 ]
 }

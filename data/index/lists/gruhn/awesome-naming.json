@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list for when naming things is done right.","defaultBranch":"master","topics":["awesome","awesome-list","naming-conventions","naming","computer-science"],"readmeSha":"2be8187e77b4ee7d2f779026cc5d844f3f63a687"},
+"meta": {"description":"A curated list for when naming things is done right.","defaultBranch":"master","topics":["awesome","awesome-list","naming-conventions","naming","computer-science"],"readmeSha":"625409aae0a777e22158cce4f6842de09a1cdc7d"},
 "members": [
 "containers/bubblewrap",
 "GoogleChromeLabs/clooney",

@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Awesome list of GraphQL","defaultBranch":"master","topics":["awesome-list","awesome","list","graphql"],"readmeSha":"a617c356e444181a0ef893cdba37db332da682a5"},
+"meta": {"description":"Awesome list of GraphQL","defaultBranch":"master","topics":["awesome-list","awesome","list","graphql"],"readmeSha":"33b3c4f6144c68003ee8663c7724c0b9bebcaf27"},
 "members": [
 "graphql/graphql-spec",
 "graphql/graphql-over-http",
@@ -23,6 +23,7 @@
 "gqty-dev/gqty",
 "remorses/genql",
 "mattiasahlsen/zodql",
+"BetterTyped/hyper-fetch",
 "vuejs/apollo",
 "the-guild-org/apollo-angular",
 "timhall/svelte-apollo",
@@ -181,7 +182,7 @@
 "kadirpekel/gql",
 "99designs/gqlgen",
 "graphql-go/relay",
-"dosco/graphjin",
+"dosco/deeporg",
 "wundergraph/graphql-go-tools",
 "Protocol-Lattice/thunder",
 "ysugimoto/grpc-graphql-gateway",
@@ -330,6 +331,7 @@
 ["2026-09-25","graphql-hive/graphql-inspector"],
 ["2026-10-17","networknt/light-example-4j"],
 ["2026-11-07","facebook/relay"],
-["2026-11-14","rookieInTraining/apq-debugger"]
+["2026-11-14","rookieInTraining/apq-debugger"],
+["2026-11-28","dosco/graphjin"]
 ]
 }

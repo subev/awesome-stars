@@ -1,10 +1,11 @@
 {
-"meta": {"description":"An awesome & curated list of tools and apps for Windows 10/11.","defaultBranch":"main","topics":["awesome","awesome-list","microsoft","windows"],"readmeSha":"af366c26e142bd1ac3df5b9077f3343f80f868d4"},
+"meta": {"description":"An awesome & curated list of tools and apps for Windows 10/11.","defaultBranch":"main","topics":["awesome","awesome-list","microsoft","windows"],"readmeSha":"cc09351f4aa397be0f1c2b76ae33c830b37c69f9"},
 "members": [
 "sindresorhus/awesome",
+"0PandaDEV/senn",
+"vleerapp/juuz",
 "vleerapp/vleer",
-"0PandaDEV/Ziit",
-"0PandaDEV/Qopy",
+"0PandaDEV/ziit",
 "usebruno/bruno",
 "hoppscotch/hoppscotch",
 "mountain-loop/yaak",
@@ -41,7 +42,7 @@
 "Equicord/Equicord",
 "meetfranz/franz",
 "element-hq/element-web",
-"UnigramDev/Unigram",
+"TelegramMessenger/Unigram",
 "Vendicated/Vencord",
 "ip7z/7zip",
 "M2Team/NanaZip",
@@ -109,7 +110,7 @@
 "trailofbits/algo",
 "moonlight-stream/moonlight-qt",
 "rustdesk/rustdesk",
-"LizardByte/Sunshine",
+"SunshineStream/Sunshine",
 "obsproject/obs-studio",
 "iammodev/YAKC",
 "decipher3114/Capter",
@@ -176,6 +177,10 @@
 "dropped": [
 ["2026-09-04","Talkdedsec1/tlk-visual"],
 ["2026-09-04","0PandaDEV/Timelens"],
-["2026-10-17","Omibranch/gitty"]
+["2026-10-17","Omibranch/gitty"],
+["2026-11-28","0PandaDEV/Ziit"],
+["2026-11-28","0PandaDEV/Qopy"],
+["2026-11-28","UnigramDev/Unigram"],
+["2026-11-28","LizardByte/Sunshine"]
 ]
 }

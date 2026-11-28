@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome PICO-8 resources, carts, tools and more","defaultBranch":"master","topics":["pico-8","pico8","game-development","game-engine","gamedev","lua","cartridge","awesome","list","awesome-list"],"readmeSha":"b725ae17e52c03c7acea90fbd653cbc12c4428e0"},
+"meta": {"description":"A curated list of awesome PICO-8 resources, carts, tools and more","defaultBranch":"master","topics":["pico-8","pico8","game-development","game-engine","gamedev","lua","cartridge","awesome","list","awesome-list"],"readmeSha":"e4545612913d726b9691b09593637a49ba9f162c"},
 "members": [
 "sindresorhus/awesome",
 "LewisJEllis/awesome-lua",
@@ -24,6 +24,7 @@
 "tmountain/pico-8-typescript",
 "thisismypassport/shrinko8",
 "jspicl/jspicl",
+"CJianYu/pico8-map-render",
 "jozanza/pico-test",
 "clowerweb/Lib-Pico8",
 "adamscott/pico8-missing-builtins",

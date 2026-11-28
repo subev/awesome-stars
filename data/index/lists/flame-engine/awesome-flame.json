@@ -1,5 +1,5 @@
 {
-"meta": {"description":"An awesome list that curates the best Flame games, projects, libraries, tools, tutorials, articles and more.","defaultBranch":"main","topics":["flame","flutter","awesome","game","game-development","awesome-list","lists","resources"],"readmeSha":"0d2aad676f5570c9fc1af55c01c9a4481dd93e1e"},
+"meta": {"description":"An awesome list that curates the best Flame games, projects, libraries, tools, tutorials, articles and more.","defaultBranch":"main","topics":["flame","flutter","awesome","game","game-development","awesome-list","lists","resources"],"readmeSha":"a2e0fadf3404785038bbecfac66419dc77d9c3f9"},
 "members": [
 "sindresorhus/awesome",
 "Dannark/FlameExamples",
@@ -9,6 +9,7 @@
 "kurtome/leap",
 "misha/flame_fuse",
 "pleiondev/flutter3d",
+"cri-middleware/SSPlayerForFlutter",
 "lucasnlm/antimine-flutter",
 "cherrybit-studios/bob_box",
 "lucasnlm/snaake-flutter",

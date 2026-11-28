@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A collection of android security related resources","defaultBranch":"master","topics":["awesome-list","awesome","list","android","security"],"readmeSha":"dc1ee8edf4c96e233df1653c3e8812307ee4c4d5"},
+"meta": {"description":"A collection of android security related resources","defaultBranch":"master","topics":["awesome-list","awesome","list","android","security"],"readmeSha":"4b33b49485b472516bd66368604dd7125b4ded69"},
 "members": [
 "maaaaz/androwarn",
 "sonyxperiadev/ApkAnalyser",
@@ -122,6 +122,7 @@
 "muhammedalikcb/securecheck",
 "wlmosv-png/wpaforge",
 "Inforaam/MobShield-Android",
+"Ostorlab/rasp",
 "payatu/diva-android",
 "jaiswalakshansh/Vuldroid",
 "nvisium-jack-mannino/OWASP-GoatDroid-Project",

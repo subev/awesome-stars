@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A collaborative list of great resources about RESTful API architecture, development, test, and performance","defaultBranch":"master","topics":["awesome","rest"],"readmeSha":"6a0b8593723e6e03b71a292d893d247a3eb38dbc"},
+"meta": {"description":"A collaborative list of great resources about RESTful API architecture, development, test, and performance","defaultBranch":"master","topics":["awesome","rest"],"readmeSha":"688223f714a16c0790a262ee0a07c408fd241ad9"},
 "members": [
 "sindresorhus/awesome",
 "interagent/http-api-design",
@@ -12,10 +12,9 @@
 "omniti-labs/jsend",
 "kriswallsmith/Buzz",
 "Kong/unirest-php",
-"mgonto/restangular",
-"marmelab/restful.js",
 "traverson/traverson",
 "mulesoft-labs/raml-client-generator",
+"BetterTyped/hyper-fetch",
 "danwrong/restler",
 "Kong/unirest-nodejs",
 "rest-client/rest-client",
@@ -108,5 +107,9 @@
 "marmelab/react-admin",
 "marmelab/ng-admin",
 "swagger-api/swagger-codegen"
+],
+"dropped": [
+["2026-11-28","mgonto/restangular"],
+["2026-11-28","marmelab/restful.js"]
 ]
 }

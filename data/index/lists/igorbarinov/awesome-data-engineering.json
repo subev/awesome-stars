@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of data engineering tools for software developers","defaultBranch":"master","topics":["awesome","awesome-list"],"readmeSha":"2351f0bdc9250fae831efd2cadb7f988b68ad32d"},
+"meta": {"description":"A curated list of data engineering tools for software developers","defaultBranch":"master","topics":["awesome","awesome-list"],"readmeSha":"d0265673bceabc4c7a5275f9299aebea38f4402d"},
 "members": [
 "sindresorhus/awesome",
 "rqlite/rqlite",
@@ -69,7 +69,7 @@
 "jitsucom/jitsu",
 "scriptella/scriptella-etl",
 "renart-data/renart",
-"datazip-inc/olake",
+"datazip-inc/olake-go",
 "firecrawl/firecrawl",
 "marcomq/mq-bridge",
 "spotify/snakebite",
@@ -83,6 +83,7 @@
 "protocolbuffers/protobuf",
 "EsotericSoftware/kryo",
 "ImpossibleForge/pfc-jsonl",
+"kaushiksrini/parqeye",
 "cocoindex-io/cocoindex",
 "pipelinedb/pipelinedb",
 "faust-streaming/faust",
@@ -109,7 +110,7 @@
 "dekart-xyz/dekart",
 "flex-analytics/flexviz",
 "dekart-xyz/geosql",
-"supernovae-st/nika",
+"nika-open/nika",
 "ralforion/orionbelt-semantic-layer",
 "bruin-data/bruin",
 "OpenDCAI/DataFlow",
@@ -124,7 +125,6 @@
 "rudderlabs/rudder-server",
 "getstrm/pace",
 "wordbricks/onequery",
-"Multiwoven/multiwoven",
 "ciaren-labs/Ciaren",
 "treeverse/lakeFS",
 "projectnessie/nessie",
@@ -160,5 +160,10 @@
 "vertti/daffy",
 "nnnkkk7/snowflake-emulator",
 "sealandseacat/dbmask"
+],
+"dropped": [
+["2026-11-28","datazip-inc/olake"],
+["2026-11-28","supernovae-st/nika"],
+["2026-11-28","Multiwoven/multiwoven"]
 ]
 }

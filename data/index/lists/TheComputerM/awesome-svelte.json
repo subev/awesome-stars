@@ -1,5 +1,5 @@
 {
-"meta": {"description":"⚡ A curated list of awesome Svelte resources","defaultBranch":"main","topics":["svelte","awesome-list","awesome","sveltejs","sapper"],"readmeSha":"3ff82c8bf420539fd0e848693ef71c76b43c7180"},
+"meta": {"description":"⚡ A curated list of awesome Svelte resources","defaultBranch":"main","topics":["svelte","awesome-list","awesome","sveltejs","sapper"],"readmeSha":"74cf1e65f5c5247e2c97943c0268f834307bf827"},
 "members": [
 "sindresorhus/awesome",
 "sveltejs/svelte",
@@ -40,6 +40,7 @@
 "zerodevx/svelte-toast",
 "kbrgl/svelte-french-toast",
 "wobsoriano/svelte-sonner",
+"YusufCeng1z/ding",
 "andrelmlins/svelte-grid-responsive",
 "himynameisdave/svelte-flex",
 "unplugin/unplugin-icons",
@@ -57,6 +58,7 @@
 "pouchlabs/svesome",
 "hugeicons/svelte",
 "jis3r/icons",
+"peleda-app/favicons",
 "YogliB/svelte-fullcalendar",
 "6eDesign/svelte-calendar",
 "kasper9n/date-picker-svelte",
@@ -93,6 +95,7 @@
 "GantonL/templates",
 "moisesvalero/my-sveltekit-starter",
 "aker-dev/microfolio",
+"itswadesh/svelte-commerce",
 "meursyphus/ssgoi",
 "PuruVJ/neodrag",
 "thisuxhq/sveltednd",
@@ -127,7 +130,7 @@
 "mateothegreat/svelte5-router",
 "WJSoftware/svelte-router",
 "colinlienard/sv-router",
-"zakarialaoui10/ufbr",
+"zikojs/ufbr",
 "Elderjs/elderjs",
 "loukamb/svelte-document",
 "frontman-ai/frontman",
@@ -141,9 +144,11 @@
 "coc-extensions/coc-svelte",
 "oxide-lab/Oxide-Lab",
 "Prismo-Studio/Zephyr",
-"theolundqvist/pr-cockpit"
+"theolundqvist/pr-cockpit",
+"maxib0n/NiceDB"
 ],
 "dropped": [
-["2026-11-07","tony-stark-eth/vite-svelte-docker-template"]
+["2026-11-07","tony-stark-eth/vite-svelte-docker-template"],
+["2026-11-28","zakarialaoui10/ufbr"]
 ]
 }

@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome READMEs","defaultBranch":"master","topics":["awesome-list","awesome","list","readme"],"readmeSha":"ed809d0d7363141ef8a3778938eb6ea1ed2c40df"},
+"meta": {"description":"A curated list of awesome READMEs","defaultBranch":"master","topics":["awesome-list","awesome","list","readme"],"readmeSha":"c36341f79a04950f79b0f9a05981b948473ec698"},
 "members": [
 "sindresorhus/awesome",
 "Abblix/Oidc.Server",
@@ -73,6 +73,7 @@
 "Reaparr/Reaparr",
 "PostHog/posthog",
 "priyavrat-misra/xrays-and-gradcam",
+"QuangquyNguyenvo/Sameko-Dev-CPP",
 "Redocly/redoc",
 "refinedev/refine",
 "release-it/release-it",

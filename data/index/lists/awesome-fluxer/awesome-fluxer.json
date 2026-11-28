@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A community-maintained list of Fluxer projects, libraries, utilities, and more.","defaultBranch":"main","topics":["awesome","awesome-list","bots","bridges","fluxer","libraries","list","tools"],"readmeSha":"6d58e63552f51c93fb7b3c75167f0946969b78e8"},
+"meta": {"description":"A community-maintained list of Fluxer projects, libraries, utilities, and more.","defaultBranch":"main","topics":["awesome","awesome-list","bots","bridges","fluxer","libraries","list","tools"],"readmeSha":"7b54fb3744b0a02ef929f436459ac05768d961a0"},
 "members": [
 "Fluxer-py/fluxer.py",
 "beennnii/fluxerpy3",

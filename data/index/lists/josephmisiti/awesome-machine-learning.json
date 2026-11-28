@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome Machine Learning frameworks, libraries and software.","defaultBranch":"master","topics":[],"readmeSha":"68d17fe55bb47ecfa1bd2a5d7567caaee5a10af8"},
+"meta": {"description":"A curated list of awesome Machine Learning frameworks, libraries and software.","defaultBranch":"master","topics":[],"readmeSha":"c873da7595bbc378494dfc235521b7ba9fa4b492"},
 "members": [
 "sindresorhus/awesome",
 "mattcunningham/naive-apl",
@@ -451,6 +451,7 @@
 "alinapetukhova/textcl",
 "bibinprathap/VeritasGraph",
 "speedyk-005/yasbd-lib",
+"pablocaeg/sloptotal",
 "aimhubio/aim",
 "AstraZeneca/rexmex",
 "AstraZeneca/chemicalx",
@@ -606,6 +607,7 @@
 "future-agi/future-agi",
 "RishabhPande/GNN-fraud-ring-detection",
 "eigenorbit/eigenkit",
+"aigensys-labs/aidflow",
 "capitalone/datacompy",
 "Shanky-21/Data_visualization",
 "AutoViML/AutoViz",

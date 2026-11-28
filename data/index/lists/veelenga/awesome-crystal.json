@@ -1,5 +1,5 @@
 {
-"meta": {"description":":gem: A collection of awesome Crystal libraries, tools, frameworks and software","defaultBranch":"master","topics":["awesome","crystal","shards","list","awesome-list"],"readmeSha":"8e5a420aba363e04d48a68cae2256d419ffb417c"},
+"meta": {"description":":gem: A collection of awesome Crystal libraries, tools, frameworks and software","defaultBranch":"master","topics":["awesome","crystal","shards","list","awesome-list"],"readmeSha":"65a0cbe6e8f6d41e907961f64064bc32f356a5fe"},
 "members": [
 "vshymanskyy/StandWithUkraine",
 "sindresorhus/awesome",
@@ -42,6 +42,8 @@
 "mamantoha/crystal-hunspell",
 "jessedoyle/duktape.cr",
 "svaarala/duktape",
+"Sija/exif.cr",
+"libexif/libexif",
 "firejox/fftw.cr",
 "Sija/gphoto2.cr",
 "spider-gazelle/gpio.cr",
@@ -89,7 +91,7 @@
 "BuonOmo/polylines.cr",
 "naqvis/snappy",
 "didactic-drunk/zstd.cr",
-"facebook/zstd",
+"meta/zstd",
 "gdotdesign/cr-dotenv",
 "GrottoPress/envy",
 "philnash/envyable.cr",
@@ -430,6 +432,7 @@
 ["2026-10-24","NeuraLegion/crystal-fann"],
 ["2026-10-24","NeuraLegion/shainet"],
 ["2026-10-24","NeuraLegion/sslscan.cr"],
-["2026-10-24","NeuraLegion/wafalyzer"]
+["2026-10-24","NeuraLegion/wafalyzer"],
+["2026-11-28","facebook/zstd"]
 ]
 }

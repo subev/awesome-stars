@@ -1,5 +1,5 @@
 {
-"meta": {"description":"a curated list of awesome streaming frameworks, applications, etc","defaultBranch":"master","topics":["awesome-list","stream-processing","awesome","list"],"readmeSha":"b037be21da9a45a679f2bc905c786536441a93d8"},
+"meta": {"description":"a curated list of awesome streaming frameworks, applications, etc","defaultBranch":"master","topics":["awesome-list","stream-processing","awesome","list"],"readmeSha":"0d4ff512f64013d721e030cc193c83c6b066e5af"},
 "members": [
 "sindresorhus/awesome",
 "aeron-io/aeron",
@@ -105,6 +105,7 @@
 "cocoindex-io/cocoindex",
 "linkedin/databus",
 "faucet-hq/faucet-stream",
+"galaxy-io/filament",
 "bruin-data/ingestr",
 "marcomq/mq-bridge",
 "datazip-inc/olake-go",

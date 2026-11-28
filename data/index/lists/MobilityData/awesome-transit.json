@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Community list of transit APIs, apps, datasets, research, and software :bus::star2::train::star2::steam_locomotive:","defaultBranch":"master","topics":["transit","gtfs","awesome-list","bus","datasets","awesome","list","tools","transit-data","gtfs-feed"],"readmeSha":"df461bbcd77198f28fc73bc4316842ee6a411d3f"},
+"meta": {"description":"Community list of transit APIs, apps, datasets, research, and software :bus::star2::train::star2::steam_locomotive:","defaultBranch":"master","topics":["transit","gtfs","awesome-list","bus","datasets","awesome","list","tools","transit-data","gtfs-feed"],"readmeSha":"1ab26536ce6150de8fa5b31cd002f967bd617ece"},
 "members": [
 "sindresorhus/awesome",
 "MobilityData/GTFS-books",
@@ -239,6 +239,7 @@
 "public-transport/db-vendo-client",
 "alexander-albers/tripkit",
 "kylebarron/all-transit",
+"camilleroux/montpellier-temps-transport",
 "vta/fastest-bus-analysis-in-the-west",
 "ttezer/gtfs-city",
 "cmichi/gtfs-visualizations",
@@ -259,6 +260,7 @@
 "camsys/ridepilot",
 "metrotransit/route-trends",
 "camsys/transam_core",
+"veodyn/veodyn-ce",
 "opentripplanner/OpenTripPlanner",
 "transportkollektiv/meetup",
 "hasadna/OpenTrainCommunity",

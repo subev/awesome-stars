@@ -1,5 +1,5 @@
 {
-"meta": {"description":"⚙️ A curated list of static analysis (SAST) tools and linters for all programming languages, config files, build tools, and more. The focus is on tools which improve code quality.","defaultBranch":"master","topics":["static-analysis","static-analyzers","linter","code-quality","awesome-list","static-code-analysis","sast","analysis","hacktoberfest"],"readmeSha":"1624595d19779e61abec511747029019de5c8757"},
+"meta": {"description":"⚙️ A curated list of static analysis (SAST) tools and linters for all programming languages, config files, build tools, and more. The focus is on tools which improve code quality.","defaultBranch":"master","topics":["static-analysis","static-analyzers","linter","code-quality","awesome-list","static-code-analysis","sast","analysis","hacktoberfest"],"readmeSha":"4d93e134b95f2353b6c54e0482378505fa319ff7"},
 "members": [
 "analysis-tools-dev/dynamic-analysis",
 "KDE/clazy",
@@ -177,7 +177,6 @@
 "aws-cloudformation/cloudformation-guard",
 "aws-cloudformation/cfn-lint",
 "voxpupuli/metadata-json-lint",
-"cesar-rodriguez/terrascan",
 "wata727/tflint",
 "aquasecurity/tfsec",
 "quay/clair",
@@ -285,6 +284,7 @@
 ["2026-09-11","viva64/pvs-studio-check-list"],
 ["2026-09-25","vlajos/misspell-fixer"],
 ["2026-10-24","mihaeu/dephpend"],
-["2026-10-31","whyboris/TypeScript-Call-Graph"]
+["2026-10-31","whyboris/TypeScript-Call-Graph"],
+["2026-11-28","cesar-rodriguez/terrascan"]
 ]
 }

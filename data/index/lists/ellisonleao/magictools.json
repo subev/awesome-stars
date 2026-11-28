@@ -1,5 +1,5 @@
 {
-"meta": {"description":":video_game: :pencil: A list of Game Development resources to make magic happen.","defaultBranch":"main","topics":["game-development","gamedev","awesome","curated","list","games","frameworks","art","design","game-design"],"readmeSha":"23d468ce595b45101f887212177f7c1ba97da969"},
+"meta": {"description":":video_game: :pencil: A list of Game Development resources to make magic happen.","defaultBranch":"main","topics":["game-development","gamedev","awesome","curated","list","games","frameworks","art","design","game-design"],"readmeSha":"3e0e10e0cc49bb264f509bdf263edd8266bd6fff"},
 "members": [
 "sindresorhus/awesome",
 "nidorx/matcaps",
@@ -65,6 +65,7 @@
 "Justin-sky/ai-art-engine",
 "IvanMurzak/Unity-MCP",
 "ashleydavis/Fluent-Behaviour-Tree",
+"genex-games/genex-desktop",
 "mgerhardy/simpleai",
 "BleuBleu/FamiStudio",
 "Dn-Programming-Core-Management/Dn-FamiTracker",
