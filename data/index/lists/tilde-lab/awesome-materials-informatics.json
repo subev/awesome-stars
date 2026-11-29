@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Curated list of known efforts in materials informatics, i.e. in modern materials science","defaultBranch":"master","topics":["awesome-list","awesome","materials","materials-science","materials-informatics","materials-platform","materials-discoveries","ab-initio","crystallography","crystal-structure"],"readmeSha":"8527ba4d31d22a444c231f288599ae82c9365977"},
+"meta": {"description":"Curated list of known efforts in modern materials science","defaultBranch":"master","topics":["awesome-list","awesome","materials","materials-science","materials-informatics","materials-platform","materials-discoveries","ab-initio","crystallography","crystal-structure"],"readmeSha":"6bbd422f92645c29ebd74f723796ab0188a84e8f"},
 "members": [
 "sindresorhus/awesome",
 "aiidateam/aiida-core",
@@ -13,6 +13,7 @@
 "materialsproject/crystaltoolkit",
 "materialsproject/custodian",
 "datamol-io/datamol",
+"tatopenn-cell/Dense-Evolution",
 "lrcfmd/ElMD",
 "materialsproject/fireworks",
 "lfoppiano/grobid-superconductors",

@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Community-curated list of software packages and data resources for single-cell, including RNA-seq, ATAC-seq, etc.","defaultBranch":"master","topics":["rna-seq-data","gene-expression","scrna-seq-data","bioinformatics","awesome-list","dimensionality-reduction","atac-seq","cell-differentiation","python","clustering"],"readmeSha":"6f6b532a25fd12675af902b334ab8f743b5420a7"},
+"meta": {"description":"Community-curated list of software packages and data resources for single-cell, including RNA-seq, ATAC-seq, etc.","defaultBranch":"master","topics":["rna-seq-data","gene-expression","scrna-seq-data","bioinformatics","awesome-list","dimensionality-reduction","atac-seq","cell-differentiation","python","clustering"],"readmeSha":"b33560ee31a83f6eb53ad3ada653fe657a2d00fa"},
 "members": [
 "COMBINE-lab/alevin-fry",
 "YeoLab/anchor",
@@ -289,6 +289,7 @@
 "cafferychen777/ChatSpatial",
 "ratschlab/DeepSpot",
 "ratschlab/DeepSpotM",
+"ratschlab/projects2026-kidney-kpmp-analysis",
 "ratschlab/DeepSpot2Cell",
 "Su-informatics-lab/DSTG",
 "cafferychen777/flashdeconv",

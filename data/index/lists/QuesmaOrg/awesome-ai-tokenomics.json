@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list on AI token economics: what tokens cost, where they get wasted, and how to cut the bill. Tools, benchmarks, papers, and copy-paste configs for the token economy of LLMs and coding agents.","defaultBranch":"main","topics":["agentic-coding","ai","awesome","awesome-list","claude-code","cost-optimization","llm","token-economics","tokenomics","ai-agents"],"readmeSha":"ca04c5d6dfe21dcb85316d6feb0c96196dfc15eb"},
+"meta": {"description":"A curated list on AI token economics: what tokens cost, where they get wasted, and how to cut the bill. Tools, benchmarks, papers, and copy-paste configs for the token economy of LLMs and coding agents.","defaultBranch":"main","topics":["agentic-coding","ai","awesome","awesome-list","claude-code","cost-optimization","llm","token-economics","tokenomics","ai-agents"],"readmeSha":"cfb95c617074bc68bf240134eee81b2685b369d8"},
 "members": [
 "antiburn/antiburn",
 "ccusage/ccusage",
@@ -100,7 +100,6 @@
 "opencost/opencost",
 "chopratejas/tokview",
 "alexgreensh/token-optimizer",
-"Hannibal046/Awesome-LLM",
 "tensorchord/Awesome-LLMOps",
 "punkpeye/awesome-mcp-servers",
 "EthicalML/awesome-production-machine-learning"
@@ -117,6 +116,7 @@
 ["2026-10-25","letta-ai/letta"],
 ["2026-11-01","roy-tong/AgentMeasure"],
 ["2026-11-01","facebook/mcpguard-dynamic"],
-["2026-11-15","phuryn/claude-usage"]
+["2026-11-15","phuryn/claude-usage"],
+["2026-11-29","Hannibal046/Awesome-LLM"]
 ]
 }

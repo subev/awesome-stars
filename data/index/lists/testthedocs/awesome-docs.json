@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome documentation tools","defaultBranch":"main","topics":["docs","awesome","awesome-list"],"readmeSha":"7a1b5043b7906e64d1295958b9ebfecb65327955"},
+"meta": {"description":"A curated list of awesome documentation tools","defaultBranch":"main","topics":["docs","awesome","awesome-list"],"readmeSha":"73b3206c3ded506a00aafdbda7668b6091b6190e"},
 "members": [
 "dequelabs/axe-cli",
 "JakePartusch/lumberjack",
@@ -23,6 +23,7 @@
 "treosh/lighthouse-ci-action",
 "ondraulehla/readme-ci",
 "loki-inu/relnote",
+"CHAPIBUNNY/repolens",
 "David19876543210/pushpen-action",
 "technote-space/toc-generator",
 "alstr/todo-to-issue-action",
@@ -34,7 +35,7 @@
 "alyssaxuu/animockup",
 "get-alex/alex",
 "smallhadroncollider/brok",
-"antfu/case-police",
+"made-in-common/case-police",
 "forgedculture/corpus-keeper",
 "doc-detective/doc-detective",
 "melbinjp/docproof",
@@ -98,6 +99,7 @@
 "skim-md/skim"
 ],
 "dropped": [
-["2026-11-08","Bubblegunn/ai-slop-linter"]
+["2026-11-08","Bubblegunn/ai-slop-linter"],
+["2026-11-29","antfu/case-police"]
 ]
 }

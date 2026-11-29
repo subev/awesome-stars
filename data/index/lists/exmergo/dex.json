@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Dex lets your agent build your analytics.","defaultBranch":"main","topics":["agent","agent-skills","analytics-engineering","bigquery","claude-code","claude-code-plugin","claude-code-skill","data-engineering","databricks","dbt"],"readmeSha":"d9f08d0180dd9f35af9273efb74df0fea8d6a32b"},
+"meta": {"description":"Dex lets your agent build your analytics.","defaultBranch":"main","topics":["agent","agent-skills","analytics-engineering","bigquery","claude-code","claude-code-plugin","claude-code-skill","data-engineering","databricks","dbt"],"readmeSha":"14b35d2f2e5328dd290529e04cdb6ab56f11ded9"},
 "members": [
 "elementary-data/elementary",
 "apache/ossie",

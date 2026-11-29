@@ -1,5 +1,5 @@
 {
-"meta": {"description":"List of software packages for multi-omics analysis","defaultBranch":"master","topics":[],"readmeSha":"f15c1c44b51a67f7230c0f6ef45220d328c12731"},
+"meta": {"description":"List of software packages for multi-omics analysis","defaultBranch":"master","topics":[],"readmeSha":"e838fc6246a3839b20a76be426b80dee6bc6ace8"},
 "members": [
 "seandavi/awesome-single-cell",
 "tomwhoooo/scca_3.0",
@@ -52,6 +52,7 @@
 "ratschlab/DeepSpot2Cell",
 "liu-bioinfo-lab/CelLink",
 "ratschlab/DeepSpotM",
+"ratschlab/projects2026-kidney-kpmp-analysis",
 "ratschlab/aestetik",
 "rdevito/MSFA",
 "mccabes292/movie",

@@ -1,5 +1,5 @@
 {
-"meta": {"description":"🦆 A curated list of awesome DuckDB resources","defaultBranch":"main","topics":["awesome","awesome-list"],"readmeSha":"80ca8f4be7cab9fda3cd9ac4850b730ea9efddbf"},
+"meta": {"description":"🦆 A curated list of awesome DuckDB resources","defaultBranch":"main","topics":["awesome","awesome-list"],"readmeSha":"08db6dc03c8aab683bc4d37b9c9c661993908e8d"},
 "members": [
 "duckdb/duckdb-docker",
 "BauplanLabs/quack-reduce",
@@ -64,6 +64,7 @@
 "labstack/pitot",
 "datacharter/datacharter",
 "DataKitchen/dataops-testgen",
+"yyzquwu/sqlwhy",
 "danilo-css/analytics-data-pivot",
 "wylie102/duckdb.yazi",
 "rpbouman/huey",
@@ -114,6 +115,7 @@
 "maxib0n/NiceDB",
 "cin12211/orca-q",
 "QoreDB/QoreDB",
+"Hemlig371/queryast-lens",
 "matsonj/nba-monte-carlo",
 "datonic/datadex",
 "dcaribou/transfermarkt-datasets",
@@ -143,7 +145,7 @@
 "hasura/ndc-duckdb",
 "manifold-systems/manifold",
 "duckdb/duckdb-teradata",
-"sidequery/sidemantic",
+"sidequery/sqlctx",
 "EtienneLenoir/duckdb-vba",
 "ralforion/orionbelt-semantic-layer",
 "sonhn85/DuckDBExcelAddin",
@@ -243,6 +245,7 @@
 ["2026-10-25","Significant-Hobbies/ph-catalog"],
 ["2026-11-01","gigapi/gigapi"],
 ["2026-11-01","joinery-labs/joinery"],
-["2026-11-15","labstack/fanout"]
+["2026-11-15","labstack/fanout"],
+["2026-11-29","sidequery/sidemantic"]
 ]
 }

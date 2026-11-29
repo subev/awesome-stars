@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list for awesome cloud native tools, software and tutorials.","defaultBranch":"main","topics":["cloud-native","microservices","devops","containers","awesome","awesome-list"],"readmeSha":"8ef118d7b248140b2069ed85449bb4c565389d4a"},
+"meta": {"description":"A curated list for awesome cloud native tools, software and tutorials.","defaultBranch":"main","topics":["cloud-native","microservices","devops","containers","awesome","awesome-list"],"readmeSha":"3593b424cbcffb0be4bd61ca4db68f3781e69c99"},
 "members": [
 "sindresorhus/awesome",
 "allenai/allennlp",
@@ -287,7 +287,6 @@
 "aws/karpenter-provider-aws",
 "hjacobs/kube-downscaler",
 "uselotus/lotus",
-"baokhang83/mnemo-jvm-warden",
 "opencost/opencost",
 "someengineering/fixinventory",
 "dragonflyoss/dragonfly",
@@ -772,6 +771,7 @@
 "Qihoo360/wayne",
 "aws/aws-eks-best-practices",
 "aws-samples/aws-workshop-for-kubernetes",
+"dapr/quickstarts",
 "nilbuild/developer-roadmap",
 "The-DevOps-Daily/devops-daily",
 "datawire/envoy-steps",
@@ -800,6 +800,7 @@
 ["2026-10-25","probityai/agent-evidence-admission"],
 ["2026-11-01","facebook/proxygen"],
 ["2026-11-22","soapbucket/sbproxy"],
-["2026-11-22","google/gvisor"]
+["2026-11-22","google/gvisor"],
+["2026-11-29","baokhang83/mnemo-jvm-warden"]
 ]
 }

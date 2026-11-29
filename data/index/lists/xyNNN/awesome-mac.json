@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of amazingly awesome Mac OS X tools, applications and games.","defaultBranch":"master","topics":[],"readmeSha":"894a782b690ed35eed996f661766924fc3c345f2"},
+"meta": {"description":"A curated list of amazingly awesome Mac OS X tools, applications and games.","defaultBranch":"master","topics":[],"readmeSha":"e9c3c52b9b70725410e66ac6d3628b213c393b84"},
 "members": [
 "sindresorhus/awesome",
 "ziadoz/awesome-php",
@@ -25,6 +25,7 @@
 "glimapp/glim",
 "fainir/mac-keepawake",
 "AlexTkDev/MacOSCleaner",
+"wilu222/tripleclick",
 "aqua5230/usage",
 "wulkano/Kap",
 "royalpinto007/boardeject",

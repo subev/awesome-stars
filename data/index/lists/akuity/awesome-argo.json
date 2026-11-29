@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome projects and resources related to Argo (a CNCF graduated project)","defaultBranch":"main","topics":["awesome","awesome-list","awesome-lists","argocd","argo-workflows","argo-events","argo-rollouts","machine-learning","workflow-engine","workflow-management"],"readmeSha":"fe427faed4e98cd789661d5a74c9a969bd4d1033"},
+"meta": {"description":"A curated list of awesome projects and resources related to Argo (a CNCF graduated project)","defaultBranch":"main","topics":["awesome","awesome-list","awesome-lists","argocd","argo-workflows","argo-events","argo-rollouts","machine-learning","workflow-engine","workflow-management"],"readmeSha":"1644c4a15aa0435e4d477efe37ff23d64746784d"},
 "members": [
 "argoproj-labs/argocd-agent",
 "argoproj-labs/argocd-autopilot",
@@ -45,6 +45,7 @@
 "kubestellar/console",
 "meshery/meshery",
 "Netflix/metaflow",
+"mykso/myks",
 "arnarg/nixidy",
 "onepanelio/onepanel",
 "orchest/orchest",

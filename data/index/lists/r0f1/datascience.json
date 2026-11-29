@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Curated list of Python resources for data science.","defaultBranch":"master","topics":["awesome","awesome-list","data-science","datascience","python","deep-learning","data-analysis","data-visualization","data-mining","machine-learning"],"readmeSha":"cfc290e7680583e7492fbfe55a71cd7616213094"},
+"meta": {"description":"Curated list of Python resources for data science.","defaultBranch":"master","topics":["awesome","awesome-list","data-science","datascience","python","deep-learning","data-analysis","data-visualization","data-mining","machine-learning"],"readmeSha":"eb14c45da8bacb34c3035e6f52e7538581d449e2"},
 "members": [
 "uxlfoundation/scikit-learn-intelex",
 "Data-Centric-AI-Community/fg-data-profiling",
@@ -159,6 +159,7 @@
 "KrishnaswamyLab/PHATE",
 "TutteInstitute/datamapplot",
 "dhdegroot/Bonsai-data-representation",
+"daenuprobst/flodr",
 "janpipek/physt",
 "astrofrog/fast-histogram",
 "konstantint/matplotlib-venn",
@@ -446,6 +447,7 @@
 "BGU-CS-VIL/DeepDPM",
 "derrickburns/generalized-kmeans-clustering",
 "TutteInstitute/evoc",
+"cwida/SuperKMeans",
 "scikit-multilearn/scikit-multilearn",
 "rlabbe/Kalman-and-Bayesian-Filters-in-Python",
 "rlabbe/filterpy",
@@ -633,6 +635,7 @@
 "iterative/cml",
 "Miksus/rocketry",
 "coleifer/huey",
+"heymrun/heym",
 "replicate/cog",
 "treeverse/dvc",
 "kedro-org/kedro",
@@ -691,6 +694,7 @@
 "krzjoa/awesome-python-data-science",
 "thomasjpfan/awesome-python-data-science",
 "bharathgs/Awesome-pytorch-list",
+"KonstantinRogozhkin/awesome-quant-competitions",
 "wilsonfreitas/awesome-quant",
 "grahamjenson/list_of_recommender_systems",
 "Seyed-Ali-Ahmadi/Awesome_Satellite_Benchmark_Datasets",

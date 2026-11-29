@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Curated list of KeePass-related projects","defaultBranch":"main","topics":["keepass","awesome","awesome-list","keepass-related","keepassx","keepassxc","keepasshttp","keepass-database","keepass-plugin","keepass2android"],"readmeSha":"25bee5a5ea7dce715db015d8fbad70047502aa9a"},
+"meta": {"description":"Curated list of KeePass-related projects","defaultBranch":"main","topics":["keepass","awesome","awesome-list","keepass-related","keepassx","keepassxc","keepasshttp","keepass-database","keepass-plugin","keepass2android"],"readmeSha":"19c2fa8ca9b4ffde861bc59565bdb19411701da3"},
 "members": [
 "dlech/KeePass2.x",
 "keepassxreboot/keepassxc",
@@ -13,6 +13,7 @@
 "MacPass/MacPass",
 "keepassium/KeePassium",
 "strongbox-password-safe/Strongbox",
+"yaroshevych/bypass",
 "lixmal/keepass4web-rs",
 "gesellix/keepass-node",
 "kee-org/keevault",
@@ -29,6 +30,7 @@
 "DannyGB/KeePassTouch",
 "Evidlo/passhole",
 "firecat53/keepmenu",
+"thirdpin/pastilda",
 "luelista/kdbxviewer",
 "libkeepass/pykeepass",
 "keeweb/kdbxweb",
@@ -53,7 +55,7 @@
 "sirAndros/KeePassWinHello",
 "yusei36/FluentPassFinder",
 "Mikescher/KeePassQuery",
-"roddhjav/pass-import",
+"pass-extension/pass-import",
 "dvorka/keepass2-to-keepassx",
 "jsphpl/enpass-to-keepass",
 "pbkhrv/ulauncher-keepassxc",
@@ -69,5 +71,8 @@
 "GhostPack/KeeThief",
 "holly-hacker/KeePassHax",
 "keepassxreboot/keepassxc-specs"
+],
+"dropped": [
+["2026-11-29","roddhjav/pass-import"]
 ]
 }

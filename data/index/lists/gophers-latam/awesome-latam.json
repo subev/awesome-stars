@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Colección de contenidos y recursos en Español para desarrolladores de Golang. Awesome oficial: https://awesome-go.com","defaultBranch":"main","topics":["recursos","awesome-go","golang","comunidades","aprendizaje","discord","go"],"readmeSha":"518109149c073672e352145fa6b41350098a797f"},
+"meta": {"description":"Colección de contenidos y recursos en Español para desarrolladores de Golang. Awesome oficial: https://awesome-go.com","defaultBranch":"main","topics":["recursos","awesome-go","golang","comunidades","aprendizaje","discord","go"],"readmeSha":"a0572391fff0ed5da31584a30a25050dc341f1e2"},
 "members": [
 "golang/go",
 "avelino/awesome-go",
@@ -7,6 +7,8 @@
 "golang/benchmarks",
 "teivah/100-go-mistakes",
 "TheAlgorithms/Go",
-"gophers-mx/recursos"
+"PabloCirre/kaijuconverter-go",
+"gophers-mx/recursos",
+"eleree/SerialSpan"
 ]
 }

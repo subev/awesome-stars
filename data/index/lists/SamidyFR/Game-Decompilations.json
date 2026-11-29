@@ -1,5 +1,5 @@
 {
-"meta": {"description":"List of Game Decompilations i could gather from around the internet.","defaultBranch":"main","topics":["awesome-list","game-decompilation","game-decomps","games","list","megathread","decompilations","game-decompilations"],"readmeSha":"c1b921b3a9c724a7575698ebfc597e5cf57a7473"},
+"meta": {"description":"List of Game Decompilations i could gather from around the internet.","defaultBranch":"main","topics":["awesome-list","game-decompilation","game-decomps","games","list","megathread","decompilations","game-decompilations"],"readmeSha":"2572dff52297838d8fbb1fb78e79410424425f2b"},
 "members": [
 "x86matthew/Playable3DMaze",
 "ToolAssisted-run/Open4DBoxing",
@@ -242,6 +242,8 @@
 "Mustafa1177/jazzjackrabbit2-decompiled",
 "Ryan-Myers/Jet-Force-Gemini",
 "andeecollard/jsrf-recomp",
+"JuMatt/JetSetRadioFuture-Unleashed",
+"spriteice/JSRF-PC",
 "NotExactlySiev/aloha",
 "AdventureT/OpenJPOG",
 "sonicretro/kid-chameleon-disasm",
@@ -349,7 +351,6 @@
 "dbalatoni13/nfsmw",
 "dbalatoni13/nfsug",
 "farisawan-2000/evangelion",
-"evaa-01/adam",
 "projectPiki/pik2wii",
 "projectPiki/pik1wii",
 "aboood40091/red-pro2",
@@ -657,7 +658,6 @@
 "psi29a/d2decomped",
 "007hacky007/gearhead-garage-macos-arm64",
 "Revan67/ThirdAge-Recomp",
-"noema-lands/power-strike-teardown",
 "Revan67/RumbleRosesXX-Recomp"
 ],
 "dropped": [
@@ -689,6 +689,8 @@
 ["2026-11-01","Nugetinc/MixelsRushDecompilation"],
 ["2026-11-08","g-guthrie/mvc2-ps2-decomp"],
 ["2026-11-08","bluisblu/pvz"],
-["2026-11-15","adamcolquhoun/Creatures-2-Decompilation"]
+["2026-11-15","adamcolquhoun/Creatures-2-Decompilation"],
+["2026-11-29","evaa-01/adam"],
+["2026-11-29","noema-lands/power-strike-teardown"]
 ]
 }

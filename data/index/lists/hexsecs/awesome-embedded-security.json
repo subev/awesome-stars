@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Curated list of embedded security tools and resources: firmware analysis, reverse engineering, hardware hacking, IoT security, fuzzing, secure boot, side-channel analysis, and SDR.","defaultBranch":"main","topics":["awesome","awesome-list","embedded","embedded-security","security","security-tools"],"readmeSha":"3a3b5f8d4e34f2513367f3f02bf7cd2571881a69"},
+"meta": {"description":"Curated list of embedded security tools and resources: firmware analysis, reverse engineering, hardware hacking, IoT security, fuzzing, secure boot, side-channel analysis, and SDR.","defaultBranch":"main","topics":["awesome","awesome-list","embedded","embedded-security","security","security-tools"],"readmeSha":"2ef6c7aa6bf148e50d175a6d2a5ca828929b0722"},
 "members": [
 "projectbtle/argXtract",
 "ReFirmLabs/binwalk",
@@ -68,6 +68,7 @@
 "Srikanth-Rudrarapu/firm-lens",
 "cruise-automation/fwanalyzer",
 "OWASP/IoTGoat",
+"Mobile-IoT-Security-Lab/IoTPwnBench",
 "a13xp0p0v/kernel-hardening-checker",
 "rapid7/metasploit-framework",
 "evanslify/onepct",
@@ -139,6 +140,7 @@
 "pr0me/SAFIREFUZZ",
 "MCUSec/microAFL",
 "MCUSec/uEmu",
+"MatthewKuKanich/CAN_Commander",
 "geo-tp/ESP32-Bit-Pirate",
 "tigard-tools/tigard",
 "greatscottgadgets/apollo",
@@ -180,6 +182,8 @@
 "RogueMaster/awesome-flipperzero-withModules",
 "RfidResearchGroup/ChameleonUltra",
 "LxveAce/cyber-controller",
+"ElectronicCats/Minino",
+"psyb0t/piraterf",
 "xunholy/promptzero",
 "RfidResearchGroup/proxmark3",
 "atlas0fd00m/rfcat",

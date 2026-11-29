@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of Nintendo 64 development resources including toolchains, documentation, emulators, example code, and more","defaultBranch":"main","topics":["awesome","documentation","nintendo","nintendo-64","resources","tools","awesome-list","cartridge","assembler","gamedev"],"readmeSha":"70144fa6c562ffd6235d8390d182b76c7d3f8460"},
+"meta": {"description":"A curated list of Nintendo 64 development resources including toolchains, documentation, emulators, example code, and more","defaultBranch":"main","topics":["awesome","documentation","nintendo","nintendo-64","resources","tools","awesome-list","cartridge","assembler","gamedev"],"readmeSha":"2ebcfd940956911df91d5b97a71b03a1644812c2"},
 "members": [
 "LuigiBlood/64dd",
 "ChrisPVille/64dd-schematics",
@@ -24,6 +24,7 @@
 "Rosalie241/RMG",
 "hylian-modding/ModLoader64",
 "gopher64/gopher64",
+"Ch0nbo/Our64",
 "bdragoncore/cor64",
 "mehmetpeker1/Kaizen",
 "Dillonb/n64",

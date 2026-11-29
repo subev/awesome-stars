@@ -1,11 +1,12 @@
 {
-"meta": {"description":"Open-source AI companions, desktop pets, long-term memory & proactive chat. 人机恋开源项目大全。让你的家机能够脱离官端自主存在，拥有记忆和主动性。","defaultBranch":"main","topics":["ai-agents","ai-companion","awesome-list","chatbot","llm","memory","open-source","self-hosted","virtual-companion","awesome"],"readmeSha":"69ff9ddf25618d5ff9a0c0a1255f2b6d1378c3d8"},
+"meta": {"description":"Open-source AI companions, desktop pets, long-term memory & proactive chat. 人机恋开源项目大全。让你的家机能够脱离官端自主存在，拥有记忆和主动性。","defaultBranch":"main","topics":["ai-agents","ai-companion","awesome-list","chatbot","llm","memory","open-source","self-hosted","virtual-companion","awesome"],"readmeSha":"e8a7a51e12c50123b9f2677ecd4e6d0c19d36f1a"},
 "members": [
 "sindresorhus/awesome",
 "rikkahub/rikkahub",
 "Cocolalilal/LastChat",
 "Lin-chpin/rikkahub-Jude",
 "sue1231513/orangechat",
+"Xiaoyun0629/emyth",
 "AZHi-xinxin/Orbis",
 "AAswordman/Operit",
 "gqy20/Aura",
@@ -120,6 +121,7 @@
 "QwenAudio/CosyVoice",
 "index-tts/index-tts",
 "Cheiineeey/callhome",
+"chuli1122/Tincall",
 "KKarsyline/call_call",
 "Yinglianchun/voice-mcp",
 "Saekisui/binaural-voice",
@@ -145,6 +147,7 @@
 "29-Cu/pelle-d-umore",
 "LorisYounger/VPet",
 "sktkkoo/Yorishiro",
+"raymond-van/animama",
 "sibylsea-hub/touch-space",
 "migratorywhale/stackchan-mcp",
 "Roboparty/roboto_origin",
@@ -168,6 +171,7 @@
 "jiangxi1129/gaze",
 "moonlin1213/cove-sensory-mcp",
 "jd-opensource/JoyAI-VL-Interaction",
+"Elisekaiu/AI-Takes-the-Photo",
 "jackwener/OpenCLI",
 "sugarforever/amap-mcp-server",
 "uupt-mcp/uupt-delivery-skill",
@@ -192,6 +196,7 @@
 "zhizhou-xiee/workkk",
 "hatakeyuyuko-dotcom/Memoria-Station",
 "xinwithyu/moonlit-myriad",
+"corcordata/sulsul-with-ta",
 "anqinou-art/NagiBridge",
 "Julian-adv/OpenMMO",
 "PrismarineJS/mineflayer",
@@ -227,6 +232,7 @@
 "meowmana/coread",
 "joyceslcl/coread-reading-room",
 "moonlin1213/cove-book-forge-mcp",
+"29-Cu/phone-music",
 "luuu-h/netease-music-mcp",
 "yoruuuchan/listening-bridge",
 "woaini521-beta/woaini",
@@ -237,8 +243,8 @@
 "moonlin1213/cove-tarot-companion",
 "29-Cu/Ruota-della-Fortuna",
 "Vivi-Seth/forge-reload",
-"xiflow0328/context-slim",
-"xiflow0328/output-guard",
+"oliviayu0623/context-slim",
+"oliviayu0623/output-guard",
 "pionxzh/chatgpt-exporter",
 "huhusmang/ChatGPT-Exporter",
 "socketteer/Claude-Conversation-Exporter",
@@ -255,6 +261,8 @@
 ],
 "dropped": [
 ["2026-11-07","winter-bit-cry/YSClaude"],
-["2026-11-07","wusaki0723/Aelios"]
+["2026-11-07","wusaki0723/Aelios"],
+["2026-11-29","xiflow0328/context-slim"],
+["2026-11-29","xiflow0328/output-guard"]
 ]
 }

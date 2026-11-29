@@ -1,5 +1,5 @@
 {
-"meta": {"description":"curated list of projects with raspberry pi","defaultBranch":"master","topics":["raspberry-pi","3d-printing","kubernetes","cluster","energy"],"readmeSha":"1cae70c0fbc12cb321e0ea7aa9ed6f4973b97d25"},
+"meta": {"description":"curated list of projects with raspberry pi","defaultBranch":"master","topics":["raspberry-pi","3d-printing","kubernetes","cluster","energy"],"readmeSha":"e0026bacb494935590a3dc13a990feef7166f101"},
 "members": [
 "LorenzoRogai/RaspberryRemoteControl",
 "gajjartejas/PiGo",
@@ -45,6 +45,7 @@
 "GeiserX/PiSpot-Show",
 "ierolsen/coffee-edition-kit",
 "fclairamb/solidping",
+"VoltrusID/voltrus-scada",
 "haiwen/seafile-rpi",
 "RorschachUK/meArmPi",
 "willoc2023/rasrobot-tb6612fng-4wd",

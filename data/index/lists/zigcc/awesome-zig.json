@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A collaborative list of awesome Zig libraries and resources. ","defaultBranch":"main","topics":["zig","ziglang","bun","mach","andrew-kelley","awesome-list","zig-lib","zig-library","zig-package","awesome"],"readmeSha":"78f7feab9570f8a1e0690dfe58f1f4d6c75231a9"},
+"meta": {"description":"A collaborative list of awesome Zig libraries and resources. ","defaultBranch":"main","topics":["zig","ziglang","bun","mach","andrew-kelley","awesome-list","zig-lib","zig-library","zig-package","awesome"],"readmeSha":"d14ca444ae699901ff4faf12fdbad8d6bfe452e4"},
 "members": [
 "Zigistry/Zigistry",
 "jinzhongjia/znvim",
@@ -64,7 +64,7 @@
 "ktarasov/check_links",
 "lkraider/keywise",
 "ensky0/tildaz",
-"aikoschurmann/zog",
+"aikoschurmann/jsift",
 "kubkon/bold",
 "zackradisic/rust-vs-zig",
 "lucascompython/zigXrustXc",
@@ -185,6 +185,7 @@
 "CogitatorTech/chilli",
 "plutowang/zlap",
 "muhammad-fiaz/args.zig",
+"sirkon/dap",
 "cryptocode/zigfsm",
 "mitchellh/libxev",
 "kprotty/zap",
@@ -580,5 +581,8 @@
 "kassane/benchmark",
 "Thomvanoorschot/boring_tls",
 "happystraw/libui-ng"
+],
+"dropped": [
+["2026-11-29","aikoschurmann/zog"]
 ]
 }

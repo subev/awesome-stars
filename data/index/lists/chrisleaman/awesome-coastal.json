@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome resources for coastal engineers and scientists","defaultBranch":"master","topics":["awesome","coastal","beaches","coastal-modelling","coastal-engineering"],"readmeSha":"6224d31ba353f6f3024a4890f97bdfd01f60844e"},
+"meta": {"description":"A curated list of awesome resources for coastal engineers and scientists","defaultBranch":"master","topics":["awesome","coastal","beaches","coastal-modelling","coastal-engineering"],"readmeSha":"345c1dd64fcf1525836e280affeabb73a910703b"},
 "members": [
 "TomasBeuzen/pybeach",
 "TomasBeuzen/PH12_Dune_Erosion_Model",

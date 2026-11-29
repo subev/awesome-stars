@@ -1,5 +1,5 @@
 {
-"meta": {"description":"😎 Awesome list of Retrieval-Augmented Generation (RAG) applications in Generative AI.","defaultBranch":"main","topics":["artificial-intelligence","generative-ai","large-language-models","retrieval-augmented-generation","rag"],"readmeSha":"57d489bd94038a37fb07e2fd750d3f31b30a6f5f"},
+"meta": {"description":"😎 Awesome list of Retrieval-Augmented Generation (RAG) applications in Generative AI.","defaultBranch":"main","topics":["artificial-intelligence","generative-ai","large-language-models","retrieval-augmented-generation","rag"],"readmeSha":"c367b3534bb6e8469809033b0f218958cc95b884"},
 "members": [
 "Danielskry/Awesome-RAG-Agent-Plugin",
 "Danielskry/LangChain-Chroma-RAG-demo-2024",
@@ -23,7 +23,7 @@
 "bosun-ai/swiftide",
 "cocoindex-io/cocoindex",
 "pathwaycom/pathway",
-"pathwaycom/llm-app",
+"pathwaycom/serviette",
 "agentset-ai/agentset",
 "the-open-agent/openagent",
 "LearningCircuit/local-deep-research",
@@ -34,7 +34,6 @@
 "nokia-applied-research/AnyJev",
 "langfuse/langfuse",
 "comet-ml/opik",
-"onestardao/WFGY",
 "huggingface/evaluate",
 "opensearch-project/OpenSearch",
 "chroma-core/chroma",
@@ -49,6 +48,8 @@
 "dropped": [
 ["2026-09-19","truefoundry/cognita"],
 ["2026-09-19","Intelligent-Internet/psql_bm25s"],
-["2026-09-26","Intelligent-Internet/II-42"]
+["2026-09-26","Intelligent-Internet/II-42"],
+["2026-11-29","pathwaycom/llm-app"],
+["2026-11-29","onestardao/WFGY"]
 ]
 }

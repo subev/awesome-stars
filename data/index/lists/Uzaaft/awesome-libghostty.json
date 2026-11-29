@@ -1,5 +1,5 @@
 {
-"meta": {"description":"","defaultBranch":"master","topics":[],"readmeSha":"04051c101656d67774042ea73b3a430021fd98a8"},
+"meta": {"description":"","defaultBranch":"master","topics":[],"readmeSha":"b47e23f9bc9747d5261d1bf71584eef42c540632"},
 "members": [
 "arcboxlabs/expo-libghostty",
 "jiahaog/flutter_ghostty",
@@ -92,6 +92,7 @@
 "bradjenn/blink",
 "pilothouse/bosun",
 "yuuichieguchi/Calyx",
+"jjyr/canban",
 "aqilc/ClaudeTTY",
 "manaflow-ai/cmux",
 "brianrackle/codelima",
@@ -105,6 +106,7 @@
 "modu-ai/moai-studio",
 "stickmy/moss",
 "10xChengTu/Mux0",
+"arthjean/paneflow",
 "lancy/paulatty",
 "heylittlepan/ponymux",
 "alltuner/factoryfloor",

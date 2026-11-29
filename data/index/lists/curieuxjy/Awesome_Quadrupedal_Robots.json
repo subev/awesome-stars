@@ -1,7 +1,8 @@
 {
-"meta": {"description":"Awesome Quadrupedal Robots","defaultBranch":"main","topics":["awesome","awesome-list","quadruped","quadruped-robot","quadruped-robots"],"readmeSha":"ea2d0ef7f74898c36c5269f563f845cae95403b2"},
+"meta": {"description":"Awesome Quadrupedal Robots","defaultBranch":"main","topics":["awesome","awesome-list","quadruped","quadruped-robot","quadruped-robots"],"readmeSha":"d734cd175a40834ce14a8e3520d2f5f08a9e39f0"},
 "members": [
 "sindresorhus/awesome",
+"Greg-Aster/Ainekio-bot",
 "google-deepmind/barkour_robot",
 "haraduka/mevius",
 "aCodeDog/awesome-loco-manipulation",
@@ -26,6 +27,7 @@
 "nicrusso7/rex-models",
 "robot-descriptions/awesome-robot-descriptions",
 "RoboticsDesignLab/jitterbug",
+"argonrobotics-ai/alloy",
 "bulletphysics/bullet3",
 "clemense/quaternion-conventions",
 "dojo-sim/Dojo.jl",
@@ -106,7 +108,7 @@
 "hrh6666/MoE-Loco",
 "Improbable-AI/dribblebot",
 "Improbable-AI/walk-these-ways",
-"InternRobotics/HIMLoco",
+"Sage-PhysicalAI/HIMLoco",
 "jmcoholich/isaacgym",
 "LeCAR-Lab/ABS",
 "leggedrobotics/learning_quadrupedal_locomotion_over_challenging_terrain_supplementary",
@@ -220,6 +222,12 @@
 "kscalelabs/IsaacLab",
 "kscalelabs/ksim",
 "kscalelabs/ksim-gym",
+"limxdynamics/humanoid-rl-isaaclab",
+"limxdynamics/limxsdk-lowlevel",
+"limxdynamics/tron1-mujoco-sim",
+"limxdynamics/tron1-rl-isaacgym",
+"limxdynamics/tron1-rl-isaaclab",
+"limxdynamics/tron2_rl_lab",
 "unitreerobotics/unitree_sim_isaaclab",
 "amazon-far/holosoma",
 "gbionics/adam",
@@ -242,7 +250,7 @@
 "DRCL-USC/Hector_Simulation",
 "GalaxyGeneralRobotics/LATENT",
 "goncalog/ai-robotics",
-"InternRobotics/HoST",
+"Sage-PhysicalAI/HoST",
 "junhengl/mpc-rl",
 "LeCAR-Lab/HumanoidVerse",
 "LeCAR-Lab/ASAP",
@@ -289,7 +297,7 @@
 "PanicPetal/ALS-Community",
 "Ingrid789/SkillMimic-V2",
 "inspirai/TimeChamber",
-"InternRobotics/UniHSI",
+"Sage-PhysicalAI/UniHSI",
 "jiawei-ren/diffmimic",
 "Khrylx/RFC",
 "markos-diomataris/wandr",
@@ -332,6 +340,9 @@
 ["2026-10-25","mangdangroboticsclub/QuadrupedRobot"],
 ["2026-10-25","stephane-caron/pink"],
 ["2026-10-25","Tsunami-kun/awesome-humanoid-manipulation"],
-["2026-10-25","HybridRobotics/Berkeley-Humanoid-Lite"]
+["2026-10-25","HybridRobotics/Berkeley-Humanoid-Lite"],
+["2026-11-29","InternRobotics/HIMLoco"],
+["2026-11-29","InternRobotics/HoST"],
+["2026-11-29","InternRobotics/UniHSI"]
 ]
 }
