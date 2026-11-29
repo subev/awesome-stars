@@ -1,5 +1,5 @@
 {
-"meta": {"description":"与 Halo 相关的周边生态资源列表","defaultBranch":"main","topics":["awesome","awesome-list","halo"],"readmeSha":"3060a58b903aa1751fc11635d206b0cf7dcb94b4"},
+"meta": {"description":"与 Halo 相关的周边生态资源列表","defaultBranch":"main","topics":["awesome","awesome-list","halo"],"readmeSha":"69407a2937059598914820d9b0009519607f2861"},
 "members": [
 "halo-dev/halo",
 "halo-dev/theme-starter",
@@ -227,6 +227,7 @@
 "iLay1678/halo-plugin-oidc-server",
 "asyntai/halo-ai-chatbot",
 "hyrchen/halo-plugin-simnook",
+"sky121666/halo-plugin-ncm",
 "halo-sigs/attachment-upload-cli",
 "halo-sigs/vscode-extension-halo",
 "halo-sigs/obsidian-halo",

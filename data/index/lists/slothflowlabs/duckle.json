@@ -1,7 +1,9 @@
 {
-"meta": {"description":"Open-source ETL/ELT you deploy on your own servers or cloud. Built on DuckDB: no-code/low-code visual pipelines or SQL, 446 components, dbt, CDC, data quality, reverse ETL, lineage, MCP for AI agents. No vendor cloud, no per-row billing.","defaultBranch":"main","topics":["data-engineering","data-integration","data-pipeline","data-quality","duckdb","elt","etl","cdc","connectors","dbt"],"readmeSha":"576d8e07ec02ac3659d63e11901dd91eb3f5e732"},
+"meta": {"description":"Open-source ETL/ELT you deploy on your own servers or cloud. Built on DuckDB: no-code/low-code visual pipelines or SQL, 446 components, dbt, CDC, data quality, reverse ETL, lineage, MCP for AI agents. No vendor cloud, no per-row billing.","defaultBranch":"main","topics":["data-engineering","data-integration","data-pipeline","data-quality","duckdb","elt","etl","cdc","connectors","dbt"],"readmeSha":"c4a48890f40f8698f3db8c0165a327bae3683895"},
 "members": [
+"anthropics/anthropic-cli",
 "SouravRoy-ETL/slothdb",
+"sirius-db/sirius",
 "all-contributors/allcontributors.org"
 ]
 }

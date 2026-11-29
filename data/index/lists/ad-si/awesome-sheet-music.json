@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome sheet music software, libraries and resources.","defaultBranch":"main","topics":["sheet-music","optical-music-recognition","sheetmusic"],"readmeSha":"fa17e2ae36cb20c08509377df88acdce6adee954"},
+"meta": {"description":"A curated list of awesome sheet music software, libraries and resources.","defaultBranch":"main","topics":["sheet-music","optical-music-recognition","sheetmusic"],"readmeSha":"4a7ff107665fcd71bd36e83c2a88b9b4a945403d"},
 "members": [
 "Airsequel/Airsequel-Sheet-Music",
 "cellist/Lilypond-Sheet-Music",

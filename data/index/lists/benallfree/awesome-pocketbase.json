@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A collection of PocketBase community resources.","defaultBranch":"main","topics":["awesome","awesome-list","golang","pocketbase"],"readmeSha":"c1b139a07614a241951594bb772930e9283bcc89"},
+"meta": {"description":"A collection of PocketBase community resources.","defaultBranch":"main","topics":["awesome","awesome-list","golang","pocketbase"],"readmeSha":"a6667651450e91dffef751d4a4ca8f51068b3101"},
 "members": [
 "zhenruyan/postgrebase",
 "patmood/pocketbase-typegen",
@@ -27,8 +27,8 @@
 "rohitsangwan01/pocketbase_server_flutter",
 "PSCourtney/PocketBaseSharp",
 "pluja/pocketbase",
-"thijsmie/pocketbase",
 "briannadoubt/PocketBase",
+"thijsmie/pocketbase",
 "sreedevk/pocketbase-sdk-rust",
 "agrevster/pocketbase-kotlin",
 "Sov3rain/pocketbase-unity",
@@ -66,9 +66,9 @@
 "PocketTogether/pocket-chat",
 "jesposito/Facet",
 "cobeo2004/pocketbase-libsql",
+"border-radius/chirkle",
 "JunoNgx/justjot-frontend",
 "JunoNgx/justjot-backend",
-"border-radius/chirkle",
 "secanis/stjorna",
 "benallfree/pocketpages",
 "patmood/vim_snake",

@@ -1,11 +1,15 @@
 {
-"meta": {"description":"A curated list of awesome PlayCanvas assets, resources, and more.","defaultBranch":"main","topics":["awesome","awesome-list","playcanvas","webgl"],"readmeSha":"a9440254a830c13c6661f70a31afa47acff60a48"},
+"meta": {"description":"A curated list of awesome PlayCanvas assets, resources, and more.","defaultBranch":"main","topics":["awesome","awesome-list","playcanvas","webgl","gaussian-splatting","gltf","webgpu","webxr"],"readmeSha":"f8d8b66dfa0e900e2a9439f13739aefcd546080f"},
 "members": [
 "playcanvas/engine",
 "playcanvas/react",
 "playcanvas/web-components",
+"playcanvas/create-playcanvas",
+"playcanvas/supersplat",
+"playcanvas/splat-transform",
 "playcanvas/texture-tool",
 "playcanvas/pcui",
+"google/web-game-samples",
 "tatelax/playcanvas-kinematic-character-controller",
 "playcanvas/playcanvas-ar",
 "yushimatenjin/playcanvas-node",
@@ -17,8 +21,8 @@
 "playcanvas/playcanvas-tween",
 "isobolewski/playcanvas-vue",
 "recastnavigation/recastnavigation",
-"tweenjs/tween.js",
 "playcanvas/sublime-completions",
+"tweenjs/tween.js",
 "willeastcott/playcanvas-quake"
 ]
 }

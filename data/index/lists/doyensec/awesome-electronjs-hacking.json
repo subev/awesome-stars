@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome resources about Electron.js (in)security","defaultBranch":"master","topics":[],"readmeSha":"86f379bdd4859836dd3ca11281c7455a55d2ac72"},
+"meta": {"description":"A curated list of awesome resources about Electron.js (in)security","defaultBranch":"master","topics":[],"readmeSha":"45a10fad31b0c9942269184b3fcb65812ed390b4"},
 "members": [
 "doyensec/electronegativity",
 "electron/fiddle",
@@ -7,6 +7,7 @@
 "vmoranv/jshookmcp",
 "dagoSte/reverseai",
 "morluto/rea",
+"8zav3/jscdec",
 "matt-/CVE-2018-15685",
 "justinsteven/advisories",
 "oskarsve/ms-teams-rce",

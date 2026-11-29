@@ -1,5 +1,5 @@
 {
-"meta": {"description":"⭐️ A curated list of awesome forensic analysis tools and resources","defaultBranch":"main","topics":["computer-forensics","digital-forensics","forensic-analysis","dfir","open-source","free"],"readmeSha":"a8da8141948b6281303c76198e8df3335eff16f0"},
+"meta": {"description":"⭐️ A curated list of awesome forensic analysis tools and resources","defaultBranch":"main","topics":["computer-forensics","digital-forensics","forensic-analysis","dfir","open-source","free"],"readmeSha":"a5d1dce4277dde5b5ad51a002786e06b40a66ec1"},
 "members": [
 "ForensicArtifacts/artifacts",
 "vitaly-kamluk/bitscout",
@@ -23,12 +23,12 @@
 "osquery/osquery",
 "gmagklaras/POFR",
 "tclahr/uac",
+"raj3shp/persisthunt",
 "codeyourweb/fastfinder",
 "Neo23x0/Fenrir",
 "Neo23x0/Loki",
 "fox-it/acquire",
 "prosch88/ALEX",
-"noirlang/amele",
 "forensicanalysis/artifactcollector",
 "microsoft/avml",
 "SekoiaLab/Fastir_Collector",
@@ -79,6 +79,7 @@
 "jfarley248/MEAT",
 "MobSF/Mobile-Security-Framework-MobSF",
 "vgmoose/OpenBackupExtractor",
+"skylot/jadx",
 "docker-forensics-toolkit/toolkit",
 "google/docker-explorer",
 "RyanDFIR/hindsight",
@@ -97,6 +98,7 @@
 "dfir-iris/iris-web",
 "Ghirensics/ghiro",
 "GuidoBartoli/sherloq",
+"minimallyexceptional/exif-hound",
 "ElevenPaths/FOCA",
 "laramies/metagoofil",
 "jvoisin/mat2",
@@ -119,5 +121,8 @@
 "sbilly/awesome-security",
 "giuliacassara/awesome-social-engineering",
 "pedramamini/awesome-yara"
+],
+"dropped": [
+["2026-11-29","noirlang/amele"]
 ]
 }

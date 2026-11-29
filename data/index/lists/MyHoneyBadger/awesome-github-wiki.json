@@ -1,5 +1,5 @@
 {
-"meta": {"description":":neckbeard: Awesome list GitHub Wikis","defaultBranch":"main","topics":["awesome","awesome-list","awesome-wiki","github","github-wiki","awesomeness","stackoverflow","stackoverflow-answer","stackoverflow-questions","trending-repositories"],"readmeSha":"bcfacfaf55dbd1df93c1415719003133cfd2e75c"},
+"meta": {"description":":neckbeard: Awesome list GitHub Wikis","defaultBranch":"main","topics":["awesome","awesome-list","awesome-wiki","github","github-wiki","awesomeness","stackoverflow","stackoverflow-answer","stackoverflow-questions","trending-repositories"],"readmeSha":"0cbf5d8f7d40f31f3c8bc8097189d8125dcbe077"},
 "members": [
 "Netflix/Hystrix",
 "aws/aws-parallelcluster",
@@ -15,6 +15,7 @@
 "GyulyVGC/sniffnet",
 "Isthimius/Gondwana",
 "linyows/github-wiki-search",
+"binkley/wiki-docs",
 "he-yufeng/RepoWiki",
 "Satttoshi/github-wiki-generator",
 "AIDotNet/OpenDeepWiki",

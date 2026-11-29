@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A collection of awesome resources about @storybookjs ecosystem 🎨","defaultBranch":"main","topics":["awesome","storybook","awesome-list"],"readmeSha":"b0e03767affeeb1ce1b97fd7707541ca4f1e42cb"},
+"meta": {"description":"A collection of awesome resources about @storybookjs ecosystem 🎨","defaultBranch":"main","topics":["awesome","storybook","awesome-list"],"readmeSha":"205c4378dd98e361a351cac81aa59a93d7d0f9ee"},
 "members": [
 "storybookjs/brand",
 "xavierlefevre/shared-react-components-example"

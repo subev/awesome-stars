@@ -1,5 +1,5 @@
 {
-"meta": {"description":"This repo collects awesome AI tools. Welcome everyone to recommend more awesome AI tools together!","defaultBranch":"main","topics":["ai","chatgpt","awesome","llm","tools","awesome-list","gpt","gemini","claude","deepseek"],"readmeSha":"daedd333200025c703d52bd59cbdbec7d0ca1a06"},
+"meta": {"description":"This repo collects awesome AI tools. Welcome everyone to recommend more awesome AI tools together!","defaultBranch":"main","topics":["ai","chatgpt","awesome","llm","tools","awesome-list","gpt","gemini","claude","deepseek"],"readmeSha":"a95a583c1d03c52e4f23c29390699a2fe842648c"},
 "members": [
 "TheoLeeCJ/SemIf-OpenJev",
 "deepseek-ai/DeepSeek-R1",
@@ -101,7 +101,6 @@
 "langchain-ai/langchain",
 "langgenius/dify",
 "Helicone/helicone",
-"onestardao/WFGY",
 "abi/screenshot-to-code",
 "NadirRouter/NadirClaw",
 "av/harbor",
@@ -118,6 +117,7 @@
 "ranaroussi/yfinance",
 "openbq-org/OpenBB",
 "Fincept-Corporation/FinceptTerminal",
+"ZhuLinsen/alphasift",
 "black-forest-labs/flux2",
 "Tongyi-MAI/Z-Image",
 "AUTOMATIC1111/stable-diffusion-webui",
@@ -128,9 +128,12 @@
 "OpenMontageInc/OpenMontage",
 "Huanshere/VideoLingo",
 "mutonby/openshorts",
+"vincentsch/explainroo",
 "xlite-dev/LeetCUDA",
 "x1xhlol/system-prompts-and-models-of-ai-tools",
 "lm-sys/FastChat",
+"vllm-project/vllm",
+"sgl-project/sglang",
 "deepseek-ai/DeepInfer",
 "antirez/ds4",
 "lyogavin/airllm",
@@ -160,6 +163,7 @@
 ],
 "dropped": [
 ["2026-11-14","calesthio/OpenMontage"],
-["2026-11-22","microsoft/agent-framework"]
+["2026-11-22","microsoft/agent-framework"],
+["2026-11-29","onestardao/WFGY"]
 ]
 }

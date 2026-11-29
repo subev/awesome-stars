@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Curated list of tools and resources for Platform Engineering","defaultBranch":"main","topics":["awesome-list","devops","awesome","platform-engineering"],"readmeSha":"5738a50673823123ee3bbb439652cd738e1b9118"},
+"meta": {"description":"Curated list of tools and resources for Platform Engineering","defaultBranch":"main","topics":["awesome-list","devops","awesome","platform-engineering"],"readmeSha":"1fc58d7243ceac69964b78356176ee621e1a76a6"},
 "members": [
 "sindresorhus/awesome",
 "oxynote/oxynote",
@@ -16,6 +16,7 @@
 "artipie/artipie",
 "verdaccio/verdaccio",
 "stategraph/stategraph",
+"InditexTech/kumoss",
 "tenable/terrascan",
 "aquasecurity/tfsec",
 "Checkmarx/kics",

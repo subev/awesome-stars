@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Awesome Privacy - A curated list of services and alternatives that respect your privacy because PRIVACY MATTERS.","defaultBranch":"main","topics":["privacy","alternatives","awesome","list","apps","services","awesome-list","degoogle","gafam"],"readmeSha":"a0ac99ab5b54e55b7325266eeb7c1aa4286113eb"},
+"meta": {"description":"Awesome Privacy - A curated list of services and alternatives that respect your privacy because PRIVACY MATTERS.","defaultBranch":"main","topics":["privacy","alternatives","awesome","list","apps","services","awesome-list","degoogle","gafam"],"readmeSha":"370e48ef55e66bbbb4bf5d39ba417cb31cb7d00a"},
 "members": [
 "maqp/tfc",
 "GooseMod/GooseMod",
@@ -23,7 +23,6 @@
 "spacecowboy/Feeder",
 "yang991178/fluent-reader",
 "ReadYouApp/ReadYou",
-"uazo/cromite",
 "ungoogled-software/ungoogled-chromium",
 "gorhill/uBlock",
 "pritkr/predirect",
@@ -240,6 +239,7 @@
 ["2026-11-07","Vendicated/Vencord"],
 ["2026-11-07","kernel-mod/electron"],
 ["2026-11-07","discord-modifications/discord-utilities"],
-["2026-11-07","OpenCut-app/OpenCut"]
+["2026-11-07","OpenCut-app/OpenCut"],
+["2026-11-29","uazo/cromite"]
 ]
 }

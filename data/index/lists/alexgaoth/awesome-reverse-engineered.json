@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Don't reverse engineer it twice. 17,000+ open-source tools built by reverse engineering closed apps, APIs, devices, protocols, file formats, games and AI tools. Search site + agent skill + MCP server, refreshed nightly.","defaultBranch":"main","topics":["agent-skills","ai-agents","awesome","awesome-list","claude-code","decompilation","file-formats","game-decompilation","hacktoberfest","home-assistant"],"readmeSha":"f4bb5aa4f102c01d0d79686a69e4268485310ba8"},
+"meta": {"description":"Don't reverse engineer it twice. 17,000+ open-source tools built by reverse engineering closed apps, APIs, devices, protocols, file formats, games and AI tools. Search site + agent skill + MCP server, refreshed nightly.","defaultBranch":"main","topics":["agent-skills","ai-agents","awesome","awesome-list","claude-code","decompilation","file-formats","game-decompilation","hacktoberfest","home-assistant"],"readmeSha":"db72dcf8ae54e0e7ad85a9235ae69ab1f5cb254a"},
 "members": [
 "morluto/rea",
 "NationalSecurityAgency/ghidra",
@@ -32,7 +32,7 @@
 "seerge/g-helper",
 "commaai/openpilot",
 "evcc-io/evcc",
-"vedderb/bldc",
+"commaai/opendbc",
 "dathlin/HslCommunication",
 "apache/plc4x",
 "zhaopeiym/IoTClient",
@@ -66,14 +66,8 @@
 "barronwaffles/dwc_network_server_emulator",
 "pebble-dev/mobile-app",
 "vacuula/fang",
-"router-for-me/CLIProxyAPI",
-"tracedraw/tracedraw",
-"Aryma-f4/gulpsuite",
-"Steprant/LostOdysseyRecomp-Android",
-"centrevilletech/battlefront-eternal",
-"k0nnect/harald",
-"darek225/offsides-improved",
 "xtekky/gpt4free",
+"router-for-me/CLIProxyAPI",
 "elder-plinius/CL4R1T4S",
 "team-spotube/spotube",
 "x64dbg/x64dbg",
@@ -111,6 +105,13 @@
 ["2026-11-07","firerpa/lamda"],
 ["2026-11-07","houtianze/bypy"],
 ["2026-11-14","huiyadanli/RevokeMsgPatcher"],
-["2026-11-14","LizardByte/Sunshine"]
+["2026-11-14","LizardByte/Sunshine"],
+["2026-11-29","vedderb/bldc"],
+["2026-11-29","tracedraw/tracedraw"],
+["2026-11-29","Aryma-f4/gulpsuite"],
+["2026-11-29","Steprant/LostOdysseyRecomp-Android"],
+["2026-11-29","centrevilletech/battlefront-eternal"],
+["2026-11-29","k0nnect/harald"],
+["2026-11-29","darek225/offsides-improved"]
 ]
 }

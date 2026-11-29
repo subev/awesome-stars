@@ -1,5 +1,5 @@
 {
-"meta": {"description":"😎 A curated list of packages and resources regarding Steam development","defaultBranch":"master","topics":["awesome","steam","awesome-list","list"],"readmeSha":"0fc5282c20bf83c4e2c7672d59003b4544cdee59"},
+"meta": {"description":"😎 A curated list of packages and resources regarding Steam development","defaultBranch":"master","topics":["awesome","steam","awesome-list","list"],"readmeSha":"c2cc3651212893e2cfabadd74b07cd3140989dcc"},
 "members": [
 "sindresorhus/awesome",
 "seishun/node-steam",

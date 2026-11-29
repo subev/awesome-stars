@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome system integration software and resources.","defaultBranch":"main","topics":["esb","bpm","ipaas","apimanagement","etl","mq","workflow","openapi","apim","messaging"],"readmeSha":"9448e6875c65331d4c4f1ef4cb3f94fc903e81a8"},
+"meta": {"description":"A curated list of awesome system integration software and resources.","defaultBranch":"main","topics":["esb","bpm","ipaas","apimanagement","etl","mq","workflow","openapi","apim","messaging"],"readmeSha":"55eebdf0230ed6eff892b9b5efe198904e04007c"},
 "members": [
 "agentgateway/agentgateway",
 "maximhq/bifrost",

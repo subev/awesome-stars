@@ -1,11 +1,12 @@
 {
-"meta": {"description":"Java language server","defaultBranch":"main","topics":["language-server-protocol","eclipse","java"],"readmeSha":"e6aa3bcf20f8f00a55a0d0b639a61ab5a6398563"},
+"meta": {"description":"Java language server","defaultBranch":"main","topics":["language-server-protocol","eclipse","java"],"readmeSha":"5a0c1a12aca8f8a48606d5e2ebaf811f3e4bd0cc"},
 "members": [
 "microsoft/language-server-protocol",
 "eclipse-lsp4j/lsp4j",
 "eclipse-buildship/buildship",
 "eclipse-jdtls/eclipse.jdt.ls",
 "redhat-developer/vscode-java",
+"helix-editor/helix",
 "atom/ide-java",
 "ycm-core/ycmd",
 "onivim/oni",

@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome open source libraries to deploy, monitor, version and scale your machine learning","defaultBranch":"master","topics":["machine-learning","mlops","interpretability","explainability","responsible-ai","deep-learning","machine-learning-operations","ml-ops","ml-operations","privacy-preserving"],"readmeSha":"224d37b2cd5efb4215756714c2ebb6bdf1c7086c"},
+"meta": {"description":"A curated list of awesome open source libraries to deploy, monitor, version and scale your machine learning","defaultBranch":"master","topics":["machine-learning","mlops","interpretability","explainability","responsible-ai","deep-learning","machine-learning-operations","ml-ops","ml-operations","privacy-preserving"],"readmeSha":"07791af6e066d80191110c3df033377f6e8226f0"},
 "members": [
 "EthicalML/awesome-production-agentic-systems",
 "WecoAI/aideml",
@@ -208,7 +208,6 @@
 "nndeploy/nndeploy",
 "nobodywho-ooo/nobodywho",
 "nuclio/nuclio",
-"microsoft/onnxruntime",
 "bentoml/OpenLLM",
 "openvinotoolkit/openvino",
 "open-webui/open-webui",
@@ -331,6 +330,7 @@
 "Deci-AI/super-gradients",
 "roboflow/supervision",
 "NUS-HPC-AI-Lab/VideoSys",
+"apecloud/ApeRAG",
 "Marker-Inc-Korea/AutoRAG",
 "FlagOpen/FlagEmbedding",
 "StarlightSearch/EmbedAnything",
@@ -429,7 +429,7 @@
 "RLinf/RLinf",
 "alibaba/ROLL",
 "Toni-SM/skrl",
-"NovaSky-AI/SkyRL",
+"skyrl-project/SkyRL",
 "THUDM/slime",
 "DLR-RM/stable-baselines3",
 "tensorflow/agents",
@@ -477,7 +477,6 @@
 "dolthub/dolt",
 "treeverse/dvc",
 "bodaay/HuggingFaceModelDownloader",
-"replicate/keepsake",
 "kitops-ml/kitops",
 "treeverse/lakeFS",
 "mlflow/mlflow",
@@ -577,6 +576,9 @@
 ["2026-10-31","facebook/Ax"],
 ["2026-11-07","mosaicml/composer"],
 ["2026-11-07","IntelLabs/RAG-FiT"],
-["2026-11-07","facebookresearch/habitat-sim"]
+["2026-11-07","facebookresearch/habitat-sim"],
+["2026-11-29","microsoft/onnxruntime"],
+["2026-11-29","NovaSky-AI/SkyRL"],
+["2026-11-29","replicate/keepsake"]
 ]
 }

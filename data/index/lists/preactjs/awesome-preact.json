@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of amazingly awesome things regarding Preact ecosystem :star2:","defaultBranch":"master","topics":["awesome","preact","jsx","awesome-list","resources"],"readmeSha":"bf82fea1a03ed0f1eaf2696c2d2d015a559c61bb"},
+"meta": {"description":"A curated list of amazingly awesome things regarding Preact ecosystem :star2:","defaultBranch":"master","topics":["awesome","preact","jsx","awesome-list","resources"],"readmeSha":"e5be392fbc5df3217addefef50e96519204262ad"},
 "members": [
 "sindresorhus/awesome",
 "preactjs/preact",
@@ -24,11 +24,11 @@
 "PiyushSuthar/preact-webext",
 "Terminats/preact-neutralino-typescript-starter",
 "nesterow/minizavr",
-"extension-js/examples",
+"extension-js/templates",
 "preactjs/preact-router",
 "mjanssen/preact-route-async",
 "molefrog/wouter",
-"zakarialaoui10/ufbr",
+"zikojs/ufbr",
 "prateekbh/preact-material-components",
 "lukeed/preact-scroll-header",
 "lukeed/preact-progress",
@@ -88,6 +88,8 @@
 "revolist/charts",
 "revolist/scheduler",
 "revolist/revo-ui",
+"qrdxinc/qrdx",
+"surfine/clio.css",
 "redux-zero/redux-zero",
 "developit/unistore",
 "jamesbirtles/fpreact",
@@ -140,12 +142,17 @@
 "sakihet/trellith",
 "GladysAssistant/Gladys",
 "authier-pm/authier",
+"beater-studios/ligungi",
+"Sigmafier/ellaz-games",
+"wiroai/Wiro-Extension-Core",
 "react/react",
 "infernojs/inferno",
 "alibaba/rax",
 "zikojs/ziko"
 ],
 "dropped": [
-["2026-10-10","zikojs/zikofy"]
+["2026-10-10","zikojs/zikofy"],
+["2026-11-29","extension-js/examples"],
+["2026-11-29","zakarialaoui10/ufbr"]
 ]
 }

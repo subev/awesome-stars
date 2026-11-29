@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of vibe-coded games: playable games built with AI coding agents like Claude Code, Cursor, Codex, Gemini and Grok, with Three.js, Phaser, Godot and more.","defaultBranch":"main","topics":["ai-games","awesome","awesome-list","game-development","vibe-coding","ai-coding","ai-game-development","browser-games","claude-code","codex"],"readmeSha":"bf065fdc544a5720626073efba26003bed141fb8"},
+"meta": {"description":"A curated list of vibe-coded games: playable games built with AI coding agents like Claude Code, Cursor, Codex, Gemini and Grok, with Three.js, Phaser, Godot and more.","defaultBranch":"main","topics":["ai-games","awesome","awesome-list","game-development","vibe-coding","ai-coding","ai-game-development","browser-games","claude-code","codex"],"readmeSha":"9484d68f0134c29ec79f931d2525a8c556db2974"},
 "members": [
 "cleak/quasar-saz",
 "416rehman/spinlings",

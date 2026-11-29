@@ -1,11 +1,11 @@
 {
-"meta": {"description":"A collection of several hundred online tools for OSINT","defaultBranch":"main","topics":["osint","socmint","geoint","humint","hacking","tools","toolset","cybersecurity","awesome","awesome-list"],"readmeSha":"ecddaa9607bf1dc991f749138a57ed8f8edf5f79"},
+"meta": {"description":"A collection of several hundred online tools for OSINT","defaultBranch":"main","topics":["osint","socmint","geoint","humint","hacking","tools","toolset","cybersecurity","awesome","awesome-list"],"readmeSha":"fb5f1bf5f8c2e242cc2d841c86fb5fcd62e4d3a0"},
 "members": [
 "netlas-io/netlas-cookbook",
-"AndrewCTF/velocity",
 "mcasrom/nearme-osint",
 "DinoTools/python-overpy",
 "GONZOsint/geowifi",
+"robolyst/streetview",
 "eremit4/favihunter",
 "markowanga/stweet",
 "wseagar/eight-dollars",
@@ -130,6 +130,7 @@
 "karust/gogetcrawl",
 "Y2Z/monolith",
 "laramies/metagoofil",
+"franckferman/MetaDetective",
 "ferreiraklet/Aline",
 "loseys/Goblyn",
 "dievus/msdorkdump",
@@ -327,7 +328,7 @@
 "lamcodex/NAZAR",
 "C0MPL3XDEV/E4GL30S1NT",
 "bhavsec/reconspider",
-"termuxhackers-id/SIGIT",
+"termuxhackers-id/sigit",
 "saeeddhqan/Maryam",
 "hitesh22rana/ghoulbond",
 "j3ssie/metabigor",
@@ -367,9 +368,10 @@
 ["2026-10-24","rly0nheart/occli"],
 ["2026-10-24","MR-CODEX666/NAZAR"],
 ["2026-10-24","AzizKpln/Moriarty-Project"],
-["2026-10-31","franckferman/MetaDetective"],
 ["2026-11-07","OSINT-Experts-Society/Consensus-OSINT"],
 ["2026-11-14","rynosec/LEAKEY"],
-["2026-11-22","andylvua/bibaandboba"]
+["2026-11-22","andylvua/bibaandboba"],
+["2026-11-29","AndrewCTF/velocity"],
+["2026-11-29","termuxhackers-id/SIGIT"]
 ]
 }

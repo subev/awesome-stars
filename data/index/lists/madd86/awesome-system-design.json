@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome System Design (A.K.A. Distributed Systems) resources. ","defaultBranch":"master","topics":["relational-database","message-broker","hadoop-ecosystem","nosql","interview","distributed-systems","microservices-architecture","stream-processing","microservices"],"readmeSha":"d761d3e48e430287a2b69593a197aa725c1dc6a8"},
+"meta": {"description":"A curated list of awesome System Design (A.K.A. Distributed Systems) resources. ","defaultBranch":"master","topics":["relational-database","message-broker","hadoop-ecosystem","nosql","interview","distributed-systems","microservices-architecture","stream-processing","microservices"],"readmeSha":"bda88865f69e19e2f0ba73a1244403dbbad3d9cc"},
 "members": [
 "sindresorhus/awesome",
 "SanQri/safe-by-design",

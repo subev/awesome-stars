@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of amazingly awesome dashboards/visualization resources.","defaultBranch":"master","topics":["awesome","awesome-list","dashboard"],"readmeSha":"9f67f2e134de74eaf943ebf75c6b59631b99ff18"},
+"meta": {"description":"A curated list of amazingly awesome dashboards/visualization resources.","defaultBranch":"master","topics":["awesome","awesome-list","dashboard"],"readmeSha":"397b4acb6be81375c549c85e07eb8b6aa8601452"},
 "members": [
 "Smashing/smashing",
 "Freeboard/freeboard",
@@ -8,7 +8,6 @@
 "evolvedlight/pydashie",
 "ylacaute/ez-Dashing",
 "metabase/metabase",
-"flik2002/openclaw-monitor",
 "allegro/turnilo",
 "apache/superset",
 "dankilman/awe",
@@ -20,6 +19,7 @@
 "marcimastro98/Xenon",
 "SikamikanikoBG/homelab-monitor",
 "turpentieqe/gitvitals",
+"klar-run/klar",
 "obfuscurity/descartes",
 "obfuscurity/dusk",
 "ripienaar/gdash",
@@ -39,6 +39,7 @@
 "kubestellar/console"
 ],
 "dropped": [
-["2026-10-31","Shashank-VK/nexus-dashboard-template"]
+["2026-10-31","Shashank-VK/nexus-dashboard-template"],
+["2026-11-29","flik2002/openclaw-monitor"]
 ]
 }

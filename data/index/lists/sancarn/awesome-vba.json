@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome VBA/VB6 frameworks, libraries, software and resources","defaultBranch":"main","topics":["awesome","awesome-list","vba","vb6","visual-basic-6","visual-basic-for-applications"],"readmeSha":"67774fda9eb4d2a62b07c9bf85eee3fd0cdbca53"},
+"meta": {"description":"A curated list of awesome VBA/VB6 frameworks, libraries, software and resources","defaultBranch":"main","topics":["awesome","awesome-list","vba","vb6","visual-basic-6","visual-basic-for-applications"],"readmeSha":"ecd2b79e1472e9fc6bddd34c0ea97eb02ba5cdca"},
 "members": [
 "kellyethridge/VBCorLib",
 "RelaxTools/Hidennotare",

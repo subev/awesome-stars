@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A collection of awesome security hardening guides, tools and other resources","defaultBranch":"master","topics":["awesome-list","security","security-hardening","security-tools","windows-hardening","cybersecurity","cyber-security","infosec","best-practices","cis-benchmarks"],"readmeSha":"2241697e31aac5abebbb78e70435c45480054d9c"},
+"meta": {"description":"A collection of awesome security hardening guides, tools and other resources","defaultBranch":"master","topics":["awesome-list","security","security-hardening","security-tools","windows-hardening","cybersecurity","cyber-security","infosec","best-practices","cis-benchmarks"],"readmeSha":"9e64821e813308da02a757a0f028f6f544a2453e"},
 "members": [
 "sindresorhus/awesome",
 "trimstray/the-practical-linux-hardening-guide",

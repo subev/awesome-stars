@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Official awesome-list of Supabase Starters & Resources ⚡️ ","defaultBranch":"main","topics":["awesome","awesome-list","supabase"],"readmeSha":"96f821a64055d683f16946cb1f424f9ef5e5a8bf"},
+"meta": {"description":"Official awesome-list of Supabase Starters & Resources ⚡️ ","defaultBranch":"main","topics":["awesome","awesome-list","supabase"],"readmeSha":"08e60d5b8246da68affa34b70d6885cb0c84888a"},
 "members": [
 "supabase/supabase",
 "supabase-community/expo-stripe-payments-with-supabase-functions",
@@ -8,16 +8,22 @@
 "Razikus/supabase-nextjs-template",
 "koji0701/supabase-react-social-media-starter",
 "turbostarter/extro",
+"coremvp/Hikari",
 "jadynekena/supabase-googlesheet",
 "dreamlit-ai/lovable-cloud-to-supabase-exporter",
 "dsplce-co/supabase-plus",
 "lyqht/Octokit-lite",
 "lyqht/generate-supabase-db-types-github-action",
 "psteinroe/supabase-cache-helpers",
-"BemiHQ/bemi-supabase-js",
+"pgstack-io/bemi-supabase-js",
 "singh-inder/supabase-automated-self-host",
 "dataflows-au/supabase-sms-hook",
 "Juliusolsson05/pharos-ai",
-"supabase-community/firebase-to-supabase"
+"reylosql/reylo",
+"supabase-community/firebase-to-supabase",
+"shsunmoonlee/self-hosted-supabase"
+],
+"dropped": [
+["2026-11-29","BemiHQ/bemi-supabase-js"]
 ]
 }

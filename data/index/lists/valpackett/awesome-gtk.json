@@ -1,5 +1,5 @@
 {
-"meta": {"description":"List of awesome GTK (3/4) applications","defaultBranch":"trunk","topics":["gtk","gtk3","gnome","awesome-list","gtk4","awesome"],"readmeSha":"86a514d32446315324181ca26acbfbbc56189b08"},
+"meta": {"description":"List of awesome GTK (3/4) applications","defaultBranch":"trunk","topics":["gtk","gtk3","gnome","awesome-list","gtk4","awesome"],"readmeSha":"301207fa0fb9e254347551ea5917ef27884baf58"},
 "members": [
 "sindresorhus/awesome",
 "elementary/music",
@@ -93,6 +93,7 @@
 "yt-dlp/yt-dlp",
 "gianni-rosato/aviator",
 "teejee2008/selene",
+"oneydef/EarA-linux",
 "Bytezz/IPLookup-gtk",
 "kaii-lb/overskride",
 "trigg/Discover",
@@ -187,6 +188,7 @@
 "iman-salmani/iplan",
 "remindersdevs/Reminders",
 "elementary/tasks",
+"AperteDev/todav",
 "todotxt/todo.txt",
 "qwersyk/Newelle",
 "Spydr06/logicrs",
@@ -310,7 +312,6 @@
 "richbl/go-ble-sync-cycle",
 "philippkosarev/bmi",
 "diegopvlk/Dosage",
-"charles-m-knox/powercycle-js",
 "yioannides/throwdown",
 "elementary/maps",
 "leolost2605/emergency-alerts",
@@ -327,6 +328,7 @@
 ["2026-10-31","SelfRef/memento"],
 ["2026-10-31","getodm/open-download-manager"],
 ["2026-10-31","hwittenborn/celeste"],
-["2026-11-14","Diegovsky/riff"]
+["2026-11-14","Diegovsky/riff"],
+["2026-11-29","charles-m-knox/powercycle-js"]
 ]
 }

@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Extensible Neovim Scrollbar","defaultBranch":"main","topics":["neovim","neovim-plugin","neovim-lua-plugin","plugin","lua"],"readmeSha":"0e949b1cd2c2c24b87dd27af0ac6d566f4d58531"},
+"meta": {"description":"Extensible Neovim Scrollbar","defaultBranch":"main","topics":["neovim","neovim-plugin","neovim-lua-plugin","plugin","lua"],"readmeSha":"9a332d0b29ca6e7cf63c2e99c57d06742c64bb8f"},
 "members": [
 "folke/flash.nvim",
 "DNLHC/glance.nvim",

@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Community list of data & technology resources concerning the built environment and communities. 🏙️🌳🚌🚦🗺️","defaultBranch":"main","topics":["urban-planning","planners","technology","data","resources","awesome","awesome-list","regional-planning","communities","built-environment"],"readmeSha":"0d4848597a266d0bddcb6bbe1ea7486ef8b5f8f3"},
+"meta": {"description":"Community list of data & technology resources concerning the built environment and communities. 🏙️🌳🚌🚦🗺️","defaultBranch":"main","topics":["urban-planning","planners","technology","data","resources","awesome","awesome-list","regional-planning","communities","built-environment"],"readmeSha":"045b30e3689118c2673bb42eb07157367d0be899"},
 "members": [
 "sindresorhus/awesome",
 "microsoft/USBuildingFootprints",

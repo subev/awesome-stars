@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome things related to Suricata","defaultBranch":"main","topics":["awesome","awesome-list","ids","ips","lists","nsm","suricata"],"readmeSha":"bf781e7cff2e184758ed7a320bdc518a74028e44"},
+"meta": {"description":"A curated list of awesome things related to Suricata","defaultBranch":"main","topics":["awesome","awesome-list","ids","ips","lists","nsm","suricata"],"readmeSha":"62a08059331dc786ff8c793fe7bcc4671221138a"},
 "members": [
 "deepfence/PacketStreamer",
 "Center-Sun/suricata-kafka-output",
@@ -48,6 +48,7 @@
 "aleksibovellan/opnsense-suricata-nmaps",
 "julioliraup/Antiphishing",
 "OISF/suricata-intel-index",
+"ThreatDefence/agentic-attack-detections",
 "StamusNetworks/scirius",
 "sebdraven/IOCmite",
 "regit/luaevilbit",

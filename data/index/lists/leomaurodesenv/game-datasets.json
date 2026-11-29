@@ -1,5 +1,5 @@
 {
-"meta": {"description":":video_game: A curated list of awesome game datasets, and tools to artificial intelligence in games","defaultBranch":"master","topics":["game","dataset","database","games","data-mining","artificial-intelligence","awesome-list","awesome","awesome-game"],"readmeSha":"fc4074a44ffbcc2708de89146b69813865b5e527"},
+"meta": {"description":":video_game: A curated list of awesome game datasets, and tools to artificial intelligence in games","defaultBranch":"master","topics":["game","dataset","database","games","data-mining","artificial-intelligence","awesome-list","awesome","awesome-game"],"readmeSha":"00d32d7f59a4c2c468966ab7e6287068b126ba59"},
 "members": [
 "pnxenopoulos/csgo",
 "leomaurodesenv/smm-course-search",
@@ -32,6 +32,7 @@
 "lostdecade/onslaught_arena",
 "leomaurodesenv/TapAI",
 "diogoseca/bjjgraph",
+"phescobbar/mobile-games-data",
 "cheahjs/bravefrontier_data",
 "gegewang774-hue/coop-game-night-data",
 "oganm/dnddata",

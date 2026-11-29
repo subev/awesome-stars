@@ -1,5 +1,5 @@
 {
-"meta": {"description":"🖥️ A list of awesome packages and frameworks for implementing javascript applications on the desktop","defaultBranch":"main","topics":["awesome","awesome-list","desktop-js","desktop","javascript"],"readmeSha":"208df1cb9ff2a4fefb80b66812da9bb764659d35"},
+"meta": {"description":"🖥️ A list of awesome packages and frameworks for implementing javascript applications on the desktop","defaultBranch":"main","topics":["awesome","awesome-list","desktop-js","desktop","javascript"],"readmeSha":"368ace7271e43517c8596d4809f5e54eb3af4657"},
 "members": [
 "sindresorhus/awesome",
 "electron/electron",
@@ -20,6 +20,7 @@
 "webview/webview",
 "Boscop/web-view",
 "vercel-labs/native",
+"tarwin/tinyjsapp",
 "parro-it/libui-node",
 "mimecorg/vuido",
 "BrigJS/brig",
@@ -31,7 +32,6 @@
 "sindresorhus/trayballoon",
 "felixhao28/node-systray",
 "max-mapper/menubar",
-"tetsuo/xtray",
 "ajrouvoet/positron-bar",
 "nexe/nexe",
 "vercel/pkg",
@@ -43,5 +43,8 @@
 "coder/nbin",
 "mongodb-js/boxednode",
 "leafac/caxa"
+],
+"dropped": [
+["2026-11-29","tetsuo/xtray"]
 ]
 }

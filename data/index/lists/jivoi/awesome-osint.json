@@ -1,5 +1,5 @@
 {
-"meta": {"description":":scream: A curated list of amazingly awesome OSINT","defaultBranch":"master","topics":["awesome-list","osint","website"],"readmeSha":"c3d68b171ec1b6164f4333796130a9360aaa5748"},
+"meta": {"description":":scream: A curated list of amazingly awesome OSINT","defaultBranch":"master","topics":["awesome-list","osint","website"],"readmeSha":"a3d3a32ec12bcce185d7e7af8643570bf518b483"},
 "members": [
 "sindresorhus/awesome",
 "amnottdevv/AtDork",
@@ -65,7 +65,6 @@
 "spmedia/Crypto-Scam-and-Crypto-Phishing-Threat-Intel-Feed",
 "WhiteBite/Domain-Hunter",
 "atenreiro/opensquat",
-"contamuito/osint-recon",
 "david3107/squatm3gator",
 "cybersader/WebsiteTechMiner-py",
 "jsvine/waybackpack",
@@ -160,6 +159,7 @@
 "dropped": [
 ["2026-09-11","p1ngul1n0/blackbird"],
 ["2026-10-10","JMarchiori13/osint-recon"],
-["2026-10-17","NovaCode37/Prism-platform"]
+["2026-10-17","NovaCode37/Prism-platform"],
+["2026-11-29","contamuito/osint-recon"]
 ]
 }

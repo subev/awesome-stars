@@ -1,7 +1,7 @@
 {
-"meta": {"description":"A curated list of awesome things related to Roblox OSS.","defaultBranch":"main","topics":["awesome","awesome-list","roblox","list","lists","luau"],"readmeSha":"1b741174880471d9f300c5920ecdfd422ae3e649"},
+"meta": {"description":"A curated list of awesome things related to Roblox OSS.","defaultBranch":"main","topics":["awesome","awesome-list","roblox","list","lists","luau"],"readmeSha":"d30ea48bcdc0ecadb86fa9a558530791bbeca6df"},
 "members": [
-"bloxstraplabs/bloxstrap",
+"selvoxel/corestrap",
 "AntiBoomz/BTRoblox",
 "MaximumADHD/Roblox-Studio-Mod-Manager",
 "vinegarhq/vinegar",
@@ -17,13 +17,11 @@
 "nanoblox/hd-admin",
 "kohls-admin/kohls-admin",
 "TheNexusAvenger/Nexus-Admin",
-"loneka/neohotbar",
 "ryanlua/purse",
 "ryanlua/satchel",
 "1ForeverHD/TopbarPlus",
 "7kayoh/Lydie",
 "loneka/onyx-ui",
-"noblox/noblox.js",
 "cameronpcampbell/openblox",
 "ro-py/ro.py",
 "noahrepublic/DataKeep",
@@ -33,7 +31,6 @@
 "MadStudioRoblox/ProfileStore",
 "centau/ecr",
 "Ukendio/jecs",
-"matter-ecs/matter",
 "YetAnotherClown/planck",
 "PepeElToro41/replecs",
 "rbxts-flamework/core",
@@ -41,7 +38,6 @@
 "1Axen/blink",
 "ffrostfall/ByteNet",
 "roblox-aurora/rbx-net",
-"red-blox/Red",
 "red-blox/zap",
 "Sleitnick/rbxcloud",
 "1ForeverHD/ZonePlus",
@@ -58,6 +54,7 @@
 "seaofvoices/darklua",
 "lune-org/lune",
 "roblox-ts/roblox-ts",
+"kohltastrophe/luaudocs",
 "evaera/moonwave",
 "JohnnyMorganz/luau-lsp",
 "NightrainsRbx/RobloxLsp",
@@ -76,6 +73,11 @@
 "dropped": [
 ["2026-10-24","Fizzyhex/price-point"],
 ["2026-10-24","jsdotlua/react-lua"],
-["2026-11-14","welcomestohell/prvdmwrong"]
+["2026-11-14","welcomestohell/prvdmwrong"],
+["2026-11-29","bloxstraplabs/bloxstrap"],
+["2026-11-29","loneka/neohotbar"],
+["2026-11-29","noblox/noblox.js"],
+["2026-11-29","matter-ecs/matter"],
+["2026-11-29","red-blox/Red"]
 ]
 }

@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of open-source projects related to esports.","defaultBranch":"main","topics":["awesome","esports","awesome-list"],"readmeSha":"1460a8149cfaddbe05129288bd30f3cb1d0b3e26"},
+"meta": {"description":"A curated list of open-source projects related to esports.","defaultBranch":"main","topics":["awesome","esports","awesome-list"],"readmeSha":"3b4b1d768a8f72bea61868708e91aed8e91ebef2"},
 "members": [
 "benweier/blizzard.js",
 "discordjs/discord.js",
@@ -27,6 +27,7 @@
 "BNETDocs/bnetdocs-web",
 "Pupix/rift-explorer",
 "techchrism/valorant-api-docs",
+"ColinGPT9/clips-studio",
 "lootmarket/esport-team-logos",
 "bklaric/team-tavern",
 "boltgolt/boltobserv",

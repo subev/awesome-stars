@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Detection Engineering is a tactical function of a cybersecurity defense program that involves the design, implementation, and operation of detective controls with the goal of proactively identifying malicious or unauthorized activity before it negatively impacts an individual or an organization.","defaultBranch":"main","topics":["detection-engineering","splunk","mitre","awesome-list","awesome","cybersecurity","threat-detection"],"readmeSha":"0fcb50bf21ec230f44a39c89fcad76695fdac680"},
+"meta": {"description":"Detection Engineering is a tactical function of a cybersecurity defense program that involves the design, implementation, and operation of detective controls with the goal of proactively identifying malicious or unauthorized activity before it negatively impacts an individual or an organization.","defaultBranch":"main","topics":["detection-engineering","splunk","mitre","awesome-list","awesome","cybersecurity","threat-detection"],"readmeSha":"4d14de47825248be27aecde848a69d82b53f0f96"},
 "members": [
 "palantir/alerting-detection-strategy-framework",
 "splunk/salo",

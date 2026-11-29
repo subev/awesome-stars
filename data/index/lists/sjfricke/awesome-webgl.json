@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome WebGL libraries, resources and much more","defaultBranch":"master","topics":["webgl-programming","webgl-articles","glsl-editors","webgl-tutorials","webgl","learning-webgl","webgl-references","webgl-spec-sheet","awesome","awesome-list"],"readmeSha":"58ded06c3090c27def20feed1dfd930e7344a901"},
+"meta": {"description":"A curated list of awesome WebGL libraries, resources and much more","defaultBranch":"master","topics":["webgl-programming","webgl-articles","glsl-editors","webgl-tutorials","webgl","learning-webgl","webgl-references","webgl-spec-sheet","awesome","awesome-list"],"readmeSha":"3e6996d2e26c337d9306fc04a08d4d8044b55e1c"},
 "members": [
 "WebGLInsights/WebGLInsights.github.io",
 "KhronosGroup/WebGL",

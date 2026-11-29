@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of OpenTofu tools, resources, and related projects.","defaultBranch":"main","topics":["opentf","awesome","awesome-list","list","opentofu","tofu","devops","infrastructure-as-code"],"readmeSha":"c1133a4c3d2ee13c3ffc4378ecd9d1307bd1ffc9"},
+"meta": {"description":"A curated list of OpenTofu tools, resources, and related projects.","defaultBranch":"main","topics":["opentf","awesome","awesome-list","list","opentofu","tofu","devops","infrastructure-as-code"],"readmeSha":"fc052a8a829544a9f6d4372acd89046518bc2e37"},
 "members": [
 "opentofu/opentofu",
 "opentofu/registry",
@@ -20,6 +20,7 @@
 "Ant0wan/tfexe",
 "claranet/tfwrapper",
 "c3xdev/c3x",
+"orchesterra/cloud-drift-report",
 "drifthoundhq/drifthound",
 "drumandbytes/opentofu-updater-action",
 "noise-rest/tf-via-pr",

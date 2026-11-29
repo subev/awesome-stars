@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Collection of awesome 😎️ Python resources for testing ","defaultBranch":"main","topics":["python","testing","awesome-list","python-testing","test-runners","awesome","hacktoberfest"],"readmeSha":"5b01144bb97dd8b374fec9a989ea398f24c5c9f7"},
+"meta": {"description":"Collection of awesome 😎️ Python resources for testing ","defaultBranch":"main","topics":["python","testing","awesome-list","python-testing","test-runners","awesome","hacktoberfest"],"readmeSha":"78095fb8f4dd076b2b084273521178a5fdf0f7a7"},
 "members": [
 "pkyosx/believe",
 "nyggus/easycheck",
@@ -36,7 +36,6 @@
 "Continuum-AI-Corp/OrcaReplay",
 "Jott2121/sabot",
 "Plexito-de/spantruth",
-"tenro-ai/tenro-python",
 "hseera/dynamic-workload-model",
 "alteryx/locust-grasshopper",
 "Biometria-se/grizzly",
@@ -94,6 +93,7 @@
 "shpaker/curlify3",
 "ahmad212o/pytest-cloudreport",
 "reporterplus/pytest-html-plus",
+"anzar-ahsan-commits/api-shakedown",
 "abantos/behave-restful",
 "blst-security/cherrybomb",
 "apiaryio/dredd",
@@ -165,6 +165,7 @@
 "usagitoneko97/klara",
 "etianen/logot",
 "jd/pifpaf",
+"mojzis/pycoati",
 "se2p/pynguin",
 "litestar-org/pytest-databases",
 "dannysepler/pytestify",
@@ -211,6 +212,7 @@
 ["2026-10-10","hermes-labs-ai/csv-quality-gate"],
 ["2026-10-10","hermes-labs-ai/quick-gate-python"],
 ["2026-10-24","mcp-runtime/mcp-server-fuzzer"],
-["2026-11-14","syntaxixr/receipts"]
+["2026-11-14","syntaxixr/receipts"],
+["2026-11-29","tenro-ai/tenro-python"]
 ]
 }

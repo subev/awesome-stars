@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Lists open source power electronic tools","defaultBranch":"main","topics":["power-electronics","open-source","awesome-lists"],"readmeSha":"df1aadd1fb82c1b4425ad88f5fffbb04f0be1630"},
+"meta": {"description":"Lists open source power electronic tools","defaultBranch":"main","topics":["power-electronics","open-source","awesome-lists"],"readmeSha":"a55616a3083e0d9d333ff7f0327c96b703456299"},
 "members": [
 "FOSSEE/eSim",
 "geckocircuits/GeckoCIRCUITS",
@@ -13,6 +13,7 @@
 "medwatt/circuitikz_symbols",
 "jgraph/drawio-desktop",
 "NicklasVraa/Draw-io-ECE",
+"SunSinD/Graticule",
 "fsmMLK/inkscapeCircuitSymbols",
 "upb-lea/Inkscape_electric_Symbols",
 "ethz-pes/AI-mag",

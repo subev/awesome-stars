@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A collection of awesome things that use or support MapLibre!","defaultBranch":"main","topics":[],"readmeSha":"033b341488c82d0f1ba232b1f7bf1ff3c3f58a01"},
+"meta": {"description":"A collection of awesome things that use or support MapLibre!","defaultBranch":"main","topics":[],"readmeSha":"6fbcdd611ea2ce7f49d5c52badee33a6ad3741a9"},
 "members": [
 "maplibre/maplibre",
 "maplibre/maplibre-gl-js",
@@ -118,6 +118,7 @@
 "mkeller3/mapbox-gl-ogc-feature-collection",
 "geomatico/maplibre-cog-protocol",
 "opengeos/maplibre-gl-lidar",
+"zwang-geog/maplibre-gl-dot-density",
 "zwang-geog/maplibre-gl-pie-charts",
 "am2222/maplibre-landmarks",
 "traccar/maplibre-google-maps",
@@ -186,7 +187,8 @@
 "wikimedia/apps-android-wikipedia",
 "utopia-os/utopia-map",
 "Jaza/expo-maplibre-native-plus-web-demo",
-"visgl/react-map-gl"
+"visgl/react-map-gl",
+"wesomitsu/gta6-map"
 ],
 "dropped": [
 ["2026-09-19","marucjmar/any-routing"],
