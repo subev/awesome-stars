@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny things. Inspired by awesome-... stuff.","defaultBranch":"master","topics":["cpp","cppcon","awesome","programming-tutorial","libraries","c-plus-plus","c","cpp-library","awesome-list","list"],"readmeSha":"cd56f6e102ae686bc601eb79ae4a6f9b7f07033a"},
+"meta": {"description":"A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny things. Inspired by awesome-... stuff.","defaultBranch":"master","topics":["cpp","cppcon","awesome","programming-tutorial","libraries","c-plus-plus","c","cpp-library","awesome-list","list"],"readmeSha":"d57f13b9e07ce9d20f2f1f279e0ca98078f38967"},
 "members": [
 "abseil/abseil-cpp",
 "aui-framework/aui",
@@ -87,7 +87,7 @@
 "bittorrent/libutp",
 "d-SEAMS/seams-core",
 "gromacs/gromacs",
-"reaktoro/reaktoro",
+"allanleal/reaktoro",
 "lammps/lammps",
 "m-a-d-n-e-s-s/madness",
 "ValeevGroup/mpqc",
@@ -305,7 +305,7 @@
 "kassane/tigerbeetle-cpp",
 "trilogy-libraries/trilogy",
 "unum-cloud/UStore",
-"facebookincubator/velox",
+"velox-foundation/velox",
 "alibaba/zvec",
 "mkitzan/constexpr-sql",
 "cppalliance/NuDB",
@@ -567,6 +567,7 @@
 "Tencent/ncnn",
 "opencv/opencv",
 "uxlfoundation/oneDAL",
+"Artelnics/opennn",
 "GHamrouni/Recommender",
 "szcom/rnnlib",
 "shogun-toolbox/shogun",
@@ -969,6 +970,7 @@
 "IanHarvey/pcc",
 "xoreaxeaxeax/movfuscator",
 "Embarcadero/Dev-Cpp",
+"bnorthern42/GridLock",
 "Sarcasm/irony-mode",
 "microsoft/vscode",
 "qt-creator/qt-creator",
@@ -1075,6 +1077,8 @@
 ["2026-10-31","facebook/fbthrift"],
 ["2026-10-31","facebook/buck"],
 ["2026-10-31","facebook/infer"],
-["2026-11-21","microsoft/onnxruntime"]
+["2026-11-21","microsoft/onnxruntime"],
+["2026-12-05","reaktoro/reaktoro"],
+["2026-12-05","facebookincubator/velox"]
 ]
 }

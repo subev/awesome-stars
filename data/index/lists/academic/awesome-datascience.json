@@ -1,5 +1,5 @@
 {
-"meta": {"description":":memo: An awesome Data Science repository to learn and apply for real world problems.","defaultBranch":"live","topics":["data-science","machine-learning","data-visualization","science","data-mining","awesome-list","deep-learning","analytics","data-scientists","hacktoberfest"],"readmeSha":"ddda0b1ac2c0c3428e5f2cac3feb70cdc897275f"},
+"meta": {"description":":memo: An awesome Data Science repository to learn and apply for real world problems.","defaultBranch":"live","topics":["data-science","machine-learning","data-visualization","science","data-mining","awesome-list","deep-learning","analytics","data-scientists","hacktoberfest"],"readmeSha":"18033346d5bbb41d163afaf1b578fcd02bd1760b"},
 "members": [
 "sindresorhus/awesome",
 "microsoft/Data-Science-For-Beginners",
@@ -15,6 +15,7 @@
 "yylo-dev/yylo-benchmark",
 "yylo-dev/yylo",
 "yylo-dev/yylo-ledger",
+"truongnguyen217011-ai/trustmesh-agentic-web",
 "shantanu-deshmukh/chunktuner",
 "Intelligent-Internet/II-Commons-Skills",
 "sparkcpark/synthetic_hospital",
@@ -139,6 +140,7 @@
 "adamerose/PandasGUI",
 "baramgay/stat",
 "pola-rs/polars",
+"DashAISoftware/dashAI",
 "Hydrospheredata/mist",
 "NervanaSystems/neon",
 "skale-me/skale",
@@ -206,6 +208,7 @@
 "rrh1441/pokemon-card-centering-measurements",
 "rrh1441/pokemon-card-sold-price-reference",
 "MarvinBregiosa/vision-zero-fars",
+"akshaykrsingh25/folkroom-open-data",
 "datasciencemasters/data",
 "src-d/datasets",
 "ghtorrent/ghtorrent.org",

@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Awesome list of GraphQL","defaultBranch":"master","topics":["awesome-list","awesome","list","graphql"],"readmeSha":"33b3c4f6144c68003ee8663c7724c0b9bebcaf27"},
+"meta": {"description":"Awesome list of GraphQL","defaultBranch":"master","topics":["awesome-list","awesome","list","graphql"],"readmeSha":"cec423cb769c680a800bd6ff44e66c0fc0c5fa83"},
 "members": [
 "graphql/graphql-spec",
 "graphql/graphql-over-http",
@@ -163,6 +163,7 @@
 "introproventures/graphql-jpa-query",
 "graphql-java/graphql-java-extended-validation",
 "setchy/dgs-extended-formatters",
+"SoftInstigate/restheart",
 "tailrocks/graphql-java-datetime",
 "graphql-java/graphql-java-extended-scalars",
 "leangen/graphql-spqr-samples",
@@ -186,6 +187,7 @@
 "wundergraph/graphql-go-tools",
 "Protocol-Lattice/thunder",
 "ysugimoto/grpc-graphql-gateway",
+"gql-go/graphql",
 "sogko/golang-relay-starter-kit",
 "sogko/todomvc-relay-go",
 "ccamel/go-graphql-subscription-example",

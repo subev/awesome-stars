@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome PostgreSQL software, libraries, tools and resources, inspired by awesome-mysql","defaultBranch":"master","topics":["postgres","database","postgresql"],"readmeSha":"1355c77866b8a2c7ac83df1c763de76bff285cbf"},
+"meta": {"description":"A curated list of awesome PostgreSQL software, libraries, tools and resources, inspired by awesome-mysql","defaultBranch":"master","topics":["postgres","database","postgresql"],"readmeSha":"059d280282db69a8cdeab3d0f576699398d38813"},
 "members": [
 "sindresorhus/awesome",
 "autobase-tech/autobase",
@@ -59,7 +59,7 @@
 "percona/pmm",
 "rach/pome",
 "zalando/pg_view",
-"cybertec-postgresql/pgwatch2",
+"cybertec-postgresql/pgwatch",
 "hrodrig/pgwd",
 "ankane/dexter",
 "NikolayS/pg_ash",
@@ -121,7 +121,7 @@
 "lukasmartinelli/pgclimb",
 "mchristofides/pg_docs_bot",
 "lukasmartinelli/pgfutter",
-"randoneering/pgFirstAid",
+"randoneeringllc/pgFirstAid",
 "lob/pg_insights",
 "dimitri/pgloader",
 "CrunchyData/pgmonitor",
@@ -190,6 +190,8 @@
 "dropped": [
 ["2026-11-07","commandprompt/Audax-Data-Manager"],
 ["2026-11-07","Intelligent-Internet/psql_bm25s"],
-["2026-11-07","BemiHQ/bemi-io"]
+["2026-11-07","BemiHQ/bemi-io"],
+["2026-12-05","cybertec-postgresql/pgwatch2"],
+["2026-12-05","randoneering/pgFirstAid"]
 ]
 }

@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome MySQL software, libraries, tools and resources","defaultBranch":"master","topics":[],"readmeSha":"bfc6631a33c7f22bcf7247cc4f9c09b9827a807c"},
+"meta": {"description":"A curated list of awesome MySQL software, libraries, tools and resources","defaultBranch":"master","topics":[],"readmeSha":"d2b93b7dea26a5bf01c27d1fa60aaef00498f1b2"},
 "members": [
 "sindresorhus/awesome",
 "box/Anemometer",
@@ -108,6 +108,7 @@
 "StirlingMarketingGroup/swoof",
 "twindb/undrop-for-innodb",
 "XD-DENG/SQL-exercise",
+"PrzemekMalkowski/innodump",
 "masumedb/masume",
 "villagesql/villagesql-server"
 ],

@@ -1,5 +1,5 @@
 {
-"meta": {"description":":video_game: :pencil: A list of Game Development resources to make magic happen.","defaultBranch":"main","topics":["game-development","gamedev","awesome","curated","list","games","frameworks","art","design","game-design"],"readmeSha":"3e0e10e0cc49bb264f509bdf263edd8266bd6fff"},
+"meta": {"description":":video_game: :pencil: A list of Game Development resources to make magic happen.","defaultBranch":"main","topics":["game-development","gamedev","awesome","curated","list","games","frameworks","art","design","game-design"],"readmeSha":"16b1bae6567570a47a901e8bc95e7d2cc6865f33"},
 "members": [
 "sindresorhus/awesome",
 "nidorx/matcaps",
@@ -42,10 +42,11 @@
 "cocoatoucher/Glide",
 "Planimeter/game-engine-2d",
 "horde3d/Horde3D",
-"sbiermanlytle/iioEngine",
+"sbiermanlytle/iioengine",
 "Is-Daouda/is-Engine",
 "jhasse/jngl",
 "rxi/juno",
+"LumioGames/LGUI",
 "nem0/LumixEngine",
 "not-fl3/macroquad",
 "heroiclabs/nakama",
@@ -113,6 +114,7 @@
 ["2026-11-07","Stuyk/meshrig"],
 ["2026-11-07","pixelpixi/spritewright"],
 ["2026-11-07","VGBijpuria/Canvascript"],
-["2026-11-07","Stuyk/slip-sound"]
+["2026-11-07","Stuyk/slip-sound"],
+["2026-12-05","sbiermanlytle/iioEngine"]
 ]
 }

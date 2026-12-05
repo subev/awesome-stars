@@ -1,6 +1,6 @@
 {
-"meta": {"description":"A curation of resources, projects, and communities related to permacomputing.","defaultBranch":"main","topics":["awesome","permacomputing","awesome-list","degrowth","energy-efficiency","green-computing","low-tech","sustainability"],"readmeSha":"fc6d6812133d559f1b0fb16ace5a533090350265"},
+"meta": {"description":"A curation of resources, projects, and communities related to permacomputing.","defaultBranch":"main","topics":["awesome","permacomputing","awesome-list","degrowth","energy-efficiency","green-computing","low-tech","sustainability"],"readmeSha":"3a62f6b97172c68df2d41f3b74c125808ab79324"},
 "members": [
-
+"barterscoreengine/barterscore"
 ]
 }

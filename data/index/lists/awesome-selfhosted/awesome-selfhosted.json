@@ -1,9 +1,10 @@
 {
-"meta": {"description":"A list of Free Software network services and web applications which can be hosted on your own servers","defaultBranch":"master","topics":["selfhosted","awesome","awesome-list","privacy","hosting","cloud","self-hosted","free-software"],"readmeSha":"c6e0e849984e726e7694cd9db882cf9a3100b224"},
+"meta": {"description":"A list of Free Software network services and web applications which can be hosted on your own servers","defaultBranch":"master","topics":["selfhosted","awesome","awesome-list","privacy","hosting","cloud","self-hosted","free-software"],"readmeSha":"258b49ccfc821318790e59f89a468fb1b43533ad"},
 "members": [
 "sindresorhus/awesome",
 "awesome-selfhosted/awesome-selfhosted-data",
 "orangecoloured/analog",
+"apache/superset",
 "aptabase/aptabase",
 "Countly/countly-server",
 "d8a-tech/d8a",
@@ -29,7 +30,6 @@
 "rybbit-io/rybbit",
 "taleshape-com/shaper",
 "Socioboard-developers/Socioboard-5.0",
-"apache/superset",
 "Swetrix/selfhosting",
 "umami-software/umami",
 "iipc/awesome-web-archiving",
@@ -526,6 +526,7 @@
 "ollama/ollama",
 "onyx-dot-app/onyx",
 "open-webui/open-webui",
+"pablocaeg/sloptotal",
 "ItzCrazyKns/Vane",
 "colanode/colanode",
 "cozy/cozy-store",
@@ -849,6 +850,7 @@
 "PrivateBin/PrivateBin",
 "orhun/rustypaste",
 "MohamedElashri/snipo",
+"lukewhrit/spacebin",
 "algolia/sup3rS3cretMes5age",
 "matze/wastebin",
 "jhaals/yopass",
@@ -971,7 +973,7 @@
 "runtipi/runtipi",
 "Websoft9/websoft9",
 "nodiscc/xsrv",
-"voidrunner3074/aastro",
+"capricont/aastro",
 "dreamfactorysoftware/dreamfactory",
 "apioo/fusio",
 "exogee-technology/graphweaver",
@@ -1002,7 +1004,7 @@
 "rstudio/rstudio",
 "mirego/accent",
 "tolgee/tolgee-platform",
-"ever-co/ever-traduora",
+"ever-co/traduora",
 "WeblateOrg/weblate",
 "appsmithorg/appsmith",
 "appwrite/appwrite",
@@ -1071,7 +1073,7 @@
 "zammad/zammad",
 "ActivityWatch/activitywatch",
 "daya0576/beaverhabits",
-"ever-co/ever-gauzy",
+"ever-co/gauzy",
 "kimai/kimai",
 "solidtime-io/solidtime",
 "almarklein/timetagger",
@@ -1177,6 +1179,9 @@
 ["2026-11-28","eldy/AWStats"],
 ["2026-11-28","gp247net/s-cart"],
 ["2026-11-28","HeliumEdu/platform"],
-["2026-11-28","0PandaDEV/Ziit"]
+["2026-11-28","0PandaDEV/Ziit"],
+["2026-12-05","voidrunner3074/aastro"],
+["2026-12-05","ever-co/ever-traduora"],
+["2026-12-05","ever-co/ever-gauzy"]
 ]
 }

@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Curated list of MQTT brokers, clients, tools, resources and more.","defaultBranch":"master","topics":["mqtt","awesome-list","smarthome","internet-of-things","awesome","list"],"readmeSha":"d661ad3550351cebd0e0dd75ca74799b91e1f2d3"},
+"meta": {"description":"Curated list of MQTT brokers, clients, tools, resources and more.","defaultBranch":"master","topics":["mqtt","awesome-list","smarthome","internet-of-things","awesome","list"],"readmeSha":"c0dd233a755259cfc68cb67ed3f25f86aff1e947"},
 "members": [
 "mqtt/mqtt.org",
 "moscajs/aedes",
@@ -23,6 +23,7 @@
 "VoltrusID/voltrus-scada",
 "ForestHubAI/edge-agents",
 "pnoker/iot-dc3",
+"UllrAI/AgentMesh",
 "cortex-docs/cortex",
 "UllrAI/dsh-mqtt",
 "hivemq/hivemq-mqtt-web-client",

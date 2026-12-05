@@ -1,8 +1,9 @@
 {
-"meta": {"description":"A topic-centric list of HQ open datasets.","defaultBranch":"master","topics":["opendata","aaron-swartz","awesome-public-datasets","datasets"],"readmeSha":"c6bf38f59f19d54563125d37291f3f6fb0e57746"},
+"meta": {"description":"A topic-centric list of HQ open datasets.","defaultBranch":"master","topics":["opendata","aaron-swartz","awesome-public-datasets","datasets"],"readmeSha":"d41b37576ab61ed118d15ffbaa606492491ad4e0"},
 "members": [
 "sindresorhus/awesome",
 "awesomedata/apd-core",
+"ranson0318-dot/growspot-light-dataset",
 "softwaremill/lemon-dataset",
 "yumaheymans/robot-lawn-mower-specs",
 "yudumnet/zeytinnet",
@@ -53,6 +54,7 @@
 "ConorsCode/open-jobs-data",
 "nils44344/india-cost-index",
 "mustafa654/profitvana-fee-data",
+"raspberry-tips/rpi-prices-lifecycle",
 "clouddress/recentprofit-official-savings-data",
 "vidneat/regional-price-index-data",
 "ies86/shortlist-price-index",
@@ -120,6 +122,7 @@
 "mindstellar/location-data",
 "BasementRiskCheck/metro-detroit-basement-risk-index",
 "gomflo/codigos-postales-mexico",
+"openplacerules/dataset",
 "kno10/reversegeocode",
 "VIDA-NYU/shadow-accrual-maps",
 "foursquare/twofishes",
@@ -149,6 +152,7 @@
 "perbowl/pet-food-recalls",
 "mixseomin/military-pay-data",
 "kirkwood-justin/park-atlas-data",
+"Gobig2026/national-register-open-data",
 "usacallerlookup/ftc-robocall-dataset",
 "receiptedit/us-sales-tax-2026",
 "odebo/us-traffic-ticket-data",
@@ -209,6 +213,7 @@
 "procom-dev/whatsapp-open-data",
 "data-poems/us-attention-data",
 "bigpipe-agency/agency-ai-terms",
+"christianpure/bible-data",
 "HeTaobaba123/daopath-terms-dataset",
 "NewBegin-gif/droneledger-data",
 "emorisse/FBI-Hate-Crime-Statistics",
@@ -217,13 +222,13 @@
 "lovevalentin-droid/russian-women-matchmaking-dataset",
 "ahmad-khan-97/us-fragrance-trends-2026",
 "data-poems/accessibility-atlas-dataset",
-"data-poems/joshua-project-data",
 "lukeslp/meteorites-ufos-detection-bias",
 "data-poems/us-inequality-dataset",
 "sujeito-operator/ai-contribution-policy",
 "aryansbtloe/apple-device-screen-specs",
 "alexgaoth/awesome-reverse-engineered",
 "PetShopBros/lowdown-data",
+"raspberry-tips/rpi-os-trends",
 "sujeito-operator/vscode-marketplace-data",
 "UNAUTH-ACCESS/pricing-models",
 "UNAUTH-ACCESS/software-pricing-dataset",
@@ -286,7 +291,7 @@
 ["2026-11-14","disclosedcapitol/executive-branch-trades"],
 ["2026-11-14","myjr0629-hue/options-market-structure-daily"],
 ["2026-11-21","kanevu93/us-severe-weather-warning-counts"],
-["2026-11-28","ranson0318-dot/growspot-light-dataset"],
-["2026-11-28","shortformkit/free-remote-mcp-servers"]
+["2026-11-28","shortformkit/free-remote-mcp-servers"],
+["2026-12-05","data-poems/joshua-project-data"]
 ]
 }

@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome things related to FastAPI","defaultBranch":"main","topics":["fastapi","awesome","awesome-list","starlette"],"readmeSha":"595838154ddfdea3d8a85dcae44042e44348ea1e"},
+"meta": {"description":"A curated list of awesome things related to FastAPI","defaultBranch":"main","topics":["fastapi","awesome","awesome-list","starlette"],"readmeSha":"ee763ba188c688cdd5fafc7a91c4b5c82be25544"},
 "members": [
 "sindresorhus/awesome",
 "vsdudakov/fastadmin",
@@ -23,7 +23,7 @@
 "fastapi-users/fastapi-users",
 "cleanenergyexchange/fastapi-zitadel-auth",
 "zitadel/zitadel",
-"rennf93/fastapi-guard",
+"Guard-Core/fastapi-guard",
 "TypeError/secure",
 "dymmond/edgy",
 "mfreeborn/fastapi-sqlalchemy",
@@ -62,6 +62,7 @@
 "sabuhish/fastapi-mail",
 "apitally/apitally-py",
 "snok/asgi-correlation-id",
+"chanx-dev/chanx",
 "comeuplater/fastapi_cache",
 "long2ice/fastapi-cache",
 "mikeckennedy/fastapi-chameleon",
@@ -153,5 +154,8 @@
 "uhavin/slackers",
 "cs01/termpair",
 "ycd/universities"
+],
+"dropped": [
+["2026-12-05","rennf93/fastapi-guard"]
 ]
 }

@@ -1,5 +1,5 @@
 {
-"meta": {"description":"An awesome & curated list of tools and apps for Windows 10/11.","defaultBranch":"main","topics":["awesome","awesome-list","microsoft","windows"],"readmeSha":"cc09351f4aa397be0f1c2b76ae33c830b37c69f9"},
+"meta": {"description":"An awesome & curated list of tools and apps for Windows 10/11.","defaultBranch":"main","topics":["awesome","awesome-list","microsoft","windows"],"readmeSha":"d1d4db848b7654afcfb60b557d91318e2679a628"},
 "members": [
 "sindresorhus/awesome",
 "0PandaDEV/senn",
@@ -89,6 +89,7 @@
 "MoonProxyHQ/moonproxy-desktop",
 "nmap/nmap",
 "GyulyVGC/sniffnet",
+"toeverything/AFFiNE",
 "laurent22/joplin",
 "logseq/logseq",
 "ONLYOFFICE/DesktopEditors",

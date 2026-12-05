@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Curated list of fonts and everything","defaultBranch":"master","topics":["icon-font","free-fonts","google-fonts","programming-fonts","fonts","awesome","awesome-list","list"],"readmeSha":"f22b6b93186f0ad755968afcfd98ce95d9a9a8d0"},
+"meta": {"description":"Curated list of fonts and everything","defaultBranch":"master","topics":["icon-font","free-fonts","google-fonts","programming-fonts","fonts","awesome","awesome-list","list"],"readmeSha":"35713ee82481e788961f8365d2deccb51ad63fe6"},
 "members": [
 "sindresorhus/awesome",
 "ayaanahad/font-contrast",
@@ -21,6 +21,7 @@
 "klepas/open-baskerville",
 "christiannaths/redacted-font",
 "RoelN/SansBullshitSans",
+"excellent-so/sixrow",
 "coreyhu/Urbanist",
 "truthofmatthew/vazirmatn-soft",
 "vigilantkeno/vigilfont",
@@ -47,7 +48,7 @@
 "ded/emojize",
 "github/gemoji",
 "zzarcon/gh-emoji",
-"omnidan/node-emoji",
+"danielbugl/node-emoji",
 "muan/megamoji",
 "muan/mojibar",
 "JuanitoFatas/mojime",
@@ -113,6 +114,7 @@
 ],
 "dropped": [
 ["2026-10-17","googlefonts/amstelvar"],
-["2026-10-17","willianjusten/awesome-svg"]
+["2026-10-17","willianjusten/awesome-svg"],
+["2026-12-05","omnidan/node-emoji"]
 ]
 }

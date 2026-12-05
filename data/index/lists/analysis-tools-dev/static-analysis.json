@@ -1,5 +1,5 @@
 {
-"meta": {"description":"⚙️ A curated list of static analysis (SAST) tools and linters for all programming languages, config files, build tools, and more. The focus is on tools which improve code quality.","defaultBranch":"master","topics":["static-analysis","static-analyzers","linter","code-quality","awesome-list","static-code-analysis","sast","analysis","hacktoberfest"],"readmeSha":"4d93e134b95f2353b6c54e0482378505fa319ff7"},
+"meta": {"description":"⚙️ A curated list of static analysis (SAST) tools and linters for all programming languages, config files, build tools, and more. The focus is on tools which improve code quality.","defaultBranch":"master","topics":["static-analysis","static-analyzers","linter","code-quality","awesome-list","static-code-analysis","sast","analysis","hacktoberfest"],"readmeSha":"1d357fe1756c8f54dfdf13cdc947a61b691357bb"},
 "members": [
 "analysis-tools-dev/dynamic-analysis",
 "KDE/clazy",
@@ -39,7 +39,7 @@
 "google/google-java-format",
 "lisa-analyzer/jlisa",
 "lisa-analyzer/lisa",
-"uber/NullAway",
+"apache/nullaway",
 "refactorfirst/RefactorFirst",
 "tomasbjerre/violations-lib",
 "jslint-org/jslint",
@@ -66,6 +66,7 @@
 "phparkitect/arkitect",
 "povils/phpmnd",
 "jakzal/phpqa",
+"designsecurity/progpilot",
 "phpDocumentor/Reflection",
 "htrgouvea/zarn",
 "PyCQA/autoflake",
@@ -114,7 +115,6 @@
 "rust-secure-code/cargo-auditable",
 "rust-lang/rustfmt",
 "rustviz/rustviz",
-"channable/dbcritic",
 "timescale/pgspot",
 "Goldziher/scythe",
 "purcell/sqlint",
@@ -141,7 +141,6 @@
 "multilang-depends/depends",
 "microsoft/DevSkim",
 "ayarotsky/diesel-guard",
-"dotnet/format",
 "glato/emerge",
 "eslint/eslint",
 "lambdasec/frame",
@@ -156,9 +155,7 @@
 "coderaiser/putout",
 "codingjoe/relint",
 "jayu/rev-dep",
-"dotnet/roslyn-analyzers",
 "Ataraxy-Labs/sem",
-"duriantaco/skylos",
 "houqp/sqlvet",
 "github/super-linter",
 "deepfence/ThreatMapper",
@@ -220,7 +217,6 @@
 ],
 "dropped": [
 ["2026-08-27","gordonklaus/ineffassign"],
-["2026-08-27","designsecurity/progpilot"],
 ["2026-08-27","nrempel/sleek"],
 ["2026-08-27","SAP-archive/credential-digger"],
 ["2026-09-04","MetricsGrimoire/CMetrics"],
@@ -285,6 +281,11 @@
 ["2026-09-25","vlajos/misspell-fixer"],
 ["2026-10-24","mihaeu/dephpend"],
 ["2026-10-31","whyboris/TypeScript-Call-Graph"],
-["2026-11-28","cesar-rodriguez/terrascan"]
+["2026-11-28","cesar-rodriguez/terrascan"],
+["2026-12-05","uber/NullAway"],
+["2026-12-05","channable/dbcritic"],
+["2026-12-05","dotnet/format"],
+["2026-12-05","dotnet/roslyn-analyzers"],
+["2026-12-05","duriantaco/skylos"]
 ]
 }

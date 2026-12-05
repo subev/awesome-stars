@@ -1,5 +1,5 @@
 {
-"meta": {"description":"👔 How to transition from software development to engineering management","defaultBranch":"main","topics":["awesome","awesome-list","management","career","engineering-team","transition","leadership","cto","executive-management","recruitment"],"readmeSha":"a4f0fc72f933390a6f7064c0aa16c43b2aff2909"},
+"meta": {"description":"👔 How to transition from software development to engineering management","defaultBranch":"main","topics":["awesome","awesome-list","management","career","engineering-team","transition","leadership","cto","executive-management","recruitment"],"readmeSha":"e6ab9e6d357f94d4c7b9a0ff981095bb28425430"},
 "members": [
 "sindresorhus/awesome",
 "papers-we-love/papers-we-love",
@@ -19,9 +19,12 @@
 "lukasz-madon/awesome-remote-job",
 "VGraupera/1on1-questions",
 "dend/awesome-product-management",
-"ProductHired/open-product-management",
+"nick-ivanecky/open-product-management",
 "hakluke/how-to-exit-vim",
 "goabstract/Marketing-for-Engineers",
 "domenicosolazzo/awesome-okr"
+],
+"dropped": [
+["2026-12-05","ProductHired/open-product-management"]
 ]
 }

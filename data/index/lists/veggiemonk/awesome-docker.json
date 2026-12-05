@@ -1,12 +1,12 @@
 {
-"meta": {"description":":whale: A curated list of Docker resources and projects","defaultBranch":"master","topics":["docker","awesome","awesome-list","container","tools","dockerfile","list","moby","docker-container","docker-image"],"readmeSha":"332800dafce0092e9807e087d78b3ebfa70cc507"},
+"meta": {"description":":whale: A curated list of Docker resources and projects","defaultBranch":"master","topics":["docker","awesome","awesome-list","container","tools","dockerfile","list","moby","docker-container","docker-image"],"readmeSha":"90a9267f58cc910544161b3ccc6c47b061daf5a3"},
 "members": [
 "moby/moby",
 "docker/compose",
 "abiosoft/colima",
 "containerd/containerd",
 "cri-o/cri-o",
-"google/gvisor",
+"gvisor/gvisor",
 "lxc/lxc",
 "us/mocker",
 "podman-container-tools/podman",
@@ -106,7 +106,7 @@
 "moonbuggy/docker-dnsmasq-updater",
 "docker-flow/docker-flow-proxy",
 "nginx-proxy/acme-companion",
-"Yundera/mesh-router-tunnel",
+"NSL-SH/mesh-router-tunnel",
 "NginxProxyManager/nginx-proxy-manager",
 "Safe3/openresty-manager",
 "flavioaiello/swarm-router",
@@ -146,7 +146,6 @@
 "getgantry/gantry",
 "felixgborrego/simple-docker-ui",
 "slonopotamus/stevedore",
-"psychedelicdevx/bosun",
 "jr-k/d4s",
 "Falldog/dcinja",
 "FabienD/docker-stack",
@@ -273,6 +272,9 @@
 "sindresorhus/awesome"
 ],
 "dropped": [
-["2026-11-07","us/den"]
+["2026-11-07","us/den"],
+["2026-12-05","google/gvisor"],
+["2026-12-05","Yundera/mesh-router-tunnel"],
+["2026-12-05","psychedelicdevx/bosun"]
 ]
 }

@@ -1,5 +1,5 @@
 {
-"meta": {"description":"🤖 A curated list of awesome Internet of Things projects and resources.","defaultBranch":"master","topics":["awesome-list","internet-of-things","iot","embedded-systems","hardware","awesome","hacktoberfest"],"readmeSha":"fddfd8ad8096146a8d29e52e3cd46be3a78075df"},
+"meta": {"description":"🤖 A curated list of awesome Internet of Things projects and resources.","defaultBranch":"master","topics":["awesome-list","internet-of-things","iot","embedded-systems","hardware","awesome","hacktoberfest"],"readmeSha":"638769e61c968a4304eecd31d1929483833a74f8"},
 "members": [
 "sindresorhus/awesome",
 "isystemsautomation/homemaster-dev",
@@ -35,6 +35,7 @@
 "KristianP26/ble-scale-sync",
 "libredb/libredb-studio",
 "visoar/mqtt-acl-linter",
+"pinscope-dev/pinscope-esp",
 "lwmqn/smartobject",
 "mihai-dinculescu/tapo",
 "united-manufacturing-hub/united-manufacturing-hub",

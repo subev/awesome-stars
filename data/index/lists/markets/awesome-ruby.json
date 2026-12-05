@@ -1,5 +1,5 @@
 {
-"meta": {"description":"💎 A collection of awesome Ruby libraries, tools, frameworks and software","defaultBranch":"master","topics":["awesome","ruby","collection","awesome-list","ruby-libraries","curated-list"],"readmeSha":"b34f489a19f2dd29b94b5d61c2b16b1d121e2fcf"},
+"meta": {"description":"💎 A collection of awesome Ruby libraries, tools, frameworks and software","defaultBranch":"master","topics":["awesome","ruby","collection","awesome-list","ruby-libraries","curated-list"],"readmeSha":"59d644f3b0644c0da9286300e13261db6088a19b"},
 "members": [
 "sindresorhus/awesome",
 "activescaffold/active_scaffold",
@@ -222,7 +222,6 @@
 "tilo/smarter_csv",
 "rubycocos/csvreader",
 "thisismydesign/json-streamer",
-"Multiwoven/multiwoven",
 "aurelian/ruby-stemmer",
 "jasonlong/geo_pattern",
 "michelson/lazy_high_charts",
@@ -877,6 +876,7 @@
 ["2026-11-14","CanCanCommunity/cancancan"],
 ["2026-11-14","enjaku4/rabarber"],
 ["2026-11-14","adamcooke/fake-person"],
-["2026-11-21","datastax/ruby-driver"]
+["2026-11-21","datastax/ruby-driver"],
+["2026-12-05","Multiwoven/multiwoven"]
 ]
 }

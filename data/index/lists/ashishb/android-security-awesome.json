@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A collection of android security related resources","defaultBranch":"master","topics":["awesome-list","awesome","list","android","security"],"readmeSha":"4b33b49485b472516bd66368604dd7125b4ded69"},
+"meta": {"description":"A collection of android security related resources","defaultBranch":"master","topics":["awesome-list","awesome","list","android","security"],"readmeSha":"46afa1156e673d424c98bceb946dde41b85fc105"},
 "members": [
 "maaaaz/androwarn",
 "sonyxperiadev/ApkAnalyser",
@@ -121,7 +121,7 @@
 "thomasbuilds/Spectre",
 "muhammedalikcb/securecheck",
 "wlmosv-png/wpaforge",
-"Inforaam/MobShield-Android",
+"nandee-ai/MobShield-Android",
 "Ostorlab/rasp",
 "payatu/diva-android",
 "jaiswalakshansh/Vuldroid",
@@ -141,6 +141,7 @@
 ],
 "dropped": [
 ["2026-10-09","vwww-droid/Mira"],
-["2026-11-21","K4N3CO/Lab-RATS-v1.6"]
+["2026-11-21","K4N3CO/Lab-RATS-v1.6"],
+["2026-12-05","Inforaam/MobShield-Android"]
 ]
 }

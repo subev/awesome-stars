@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curation of WebAssembly (Wasm) resources, projects, and communities.","defaultBranch":"main","topics":["awesome","awesome-list","wasm","webassembly","awesome-wasm","awesome-webassembly","awesome-lists","resources"],"readmeSha":"e15450644ddab28b5a576017d073e29990471003"},
+"meta": {"description":"A curation of WebAssembly (Wasm) resources, projects, and communities.","defaultBranch":"main","topics":["awesome","awesome-list","wasm","webassembly","awesome-wasm","awesome-webassembly","awesome-lists","resources"],"readmeSha":"65f9f2805dee0d7034694a4c0d38a635cdb32959"},
 "members": [
 "WebAssembly/spec",
 "WebAssembly/binaryen",
@@ -12,6 +12,7 @@
 "WebAssembly/wabt",
 "WebAssembly/WASI",
 "arthiqlabs/vedaksha",
+"cri-middleware/SSPlayerForWgpu",
 "aaronaltherr1-png/sqlite-lens",
 "jurecki007/nyxiontech-tools",
 "leptos-rs/leptos",

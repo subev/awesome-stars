@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome things related to Ruby on Rails","defaultBranch":"master","topics":["awesome-list","rails","opensource-apps","awesome"],"readmeSha":"8eeffdfea26fe9964ecf4dbda1173e1e157c26b1"},
+"meta": {"description":"A curated list of awesome things related to Ruby on Rails","defaultBranch":"master","topics":["awesome-list","rails","opensource-apps","awesome"],"readmeSha":"1cdc9e2f2c6c883784737981058e5658d58feb15"},
 "members": [
 "sindresorhus/awesome",
 "lukasz-madon/awesome-remote-job",
@@ -200,6 +200,7 @@
 "enriclluelles/route_translator",
 "rspec/rspec-rails",
 "rubocop/rubocop-rails",
+"crmne/ruby_llm",
 "scenic-views/scenic",
 "ramlaxmanyadav/scryer",
 "ankane/searchkick",

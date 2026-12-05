@@ -1,11 +1,12 @@
 {
-"meta": {"description":"Exploring, organizing, and analysing neuroimages (MR focus)","defaultBranch":"main","topics":["awesome","awesome-list","neuroimaging","neuroimaging-analysis"],"readmeSha":"fd082b2e9fa5a71dcc433c0c27f251aceb26ff96"},
+"meta": {"description":"Exploring, organizing, and analysing neuroimages (MR focus)","defaultBranch":"main","topics":["awesome","awesome-list","neuroimaging","neuroimaging-analysis"],"readmeSha":"d018028651457460e8c293638cf7e9932b0eb38c"},
 "members": [
 "VUIIS/dax",
 "Open-Minds-Lab/mrQA",
 "bids-standard/bids-validator",
 "HALFpipe/HALFpipe",
 "LabNeuroCogDevel/fmri_processing_scripts",
+"AOU-Meyer-IRCCS/EBGTrack",
 "rordenlab/dcm2niix",
 "nipy/heudiconv",
 "lncd/lncdtools",

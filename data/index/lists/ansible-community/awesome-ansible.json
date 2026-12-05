@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Awesome Ansible List","defaultBranch":"main","topics":["awesome","ansible","awesome-list","learning-ansible","hacktoberfest"],"readmeSha":"86cd40355a460a7e2337a227ef5ae54749530eb1"},
+"meta": {"description":"Awesome Ansible List","defaultBranch":"main","topics":["awesome","ansible","awesome-list","learning-ansible","hacktoberfest"],"readmeSha":"35529e7606ba6c5d716c1492c5c899bd963d067f"},
 "members": [
 "leucos/ansible-tuto",
 "geerlingguy/ansible-for-devops",
@@ -26,6 +26,8 @@
 "ansible-community/antsichaut",
 "nbentoumi/ansibledb",
 "anthonyGosme/speedrunner",
+"claude42/tangsible",
+"ammar-hassoun/envmap",
 "pester/Pester",
 "kksat/SOLID-Ansible",
 "ansible/ansible-language-server",

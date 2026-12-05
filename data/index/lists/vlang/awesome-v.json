@@ -1,9 +1,10 @@
 {
-"meta": {"description":"A curated list of awesome V frameworks, libraries, software and resources.","defaultBranch":"master","topics":["v","awesome-list","awesome"],"readmeSha":"a14e5a3ae720d250c0cc413ca7974bee48bc2c0e"},
+"meta": {"description":"A curated list of awesome V frameworks, libraries, software and resources.","defaultBranch":"master","topics":["v","awesome-list","awesome"],"readmeSha":"816eafd7782758bb2d37128cbf930dc631fc9fe9"},
 "members": [
 "EmmaTheMartian/clockwork",
 "vlang/vab",
 "larpon/vab-sdl",
+"elliotchance/amber",
 "l1mey112/crepl",
 "gabytz777/dupfind",
 "gechandesu/fdup",
@@ -63,7 +64,7 @@
 "dariotarantini/vbf",
 "lemoncmd/vcc",
 "Itay2805/Vork",
-"vlang/vinix",
+"vinixorg/vinix",
 "vlang/unikernel",
 "vlang/vpm",
 "Create-Vlang-App/create-vlang-app",
@@ -80,7 +81,7 @@
 "qptorrent/qptorrent",
 "Ddiidev/unix-emulators-win",
 "fanlia/v-nodejs-addon",
-"vlang/gitly",
+"gitlylabs/gitly",
 "davlgd/gitval",
 "zztkm/heroku-buildpack-v",
 "khalyomede/mantis",
@@ -106,6 +107,7 @@
 "ttytm/bartender",
 "thecodrr/boxx",
 "0xLeif/lol",
+"Delta456/libghostty-v",
 "Waqar144/progressbar",
 "rhygg/spinners",
 "serkonda7/termtable",
@@ -293,6 +295,8 @@
 ["2026-08-28","tailsmails/vanadium"],
 ["2026-08-28","tailsmails/vop"],
 ["2026-10-17","siguici/vite"],
-["2026-11-14","Matejsdevelopment/raur"]
+["2026-11-14","Matejsdevelopment/raur"],
+["2026-12-05","vlang/vinix"],
+["2026-12-05","vlang/gitly"]
 ]
 }
