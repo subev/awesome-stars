@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Create, Read, Update and Delete benchmarks at crude hardware speeds for embedded engines and database servers, the Rust successor to UCSB & YCSB","defaultBranch":"main","topics":["benchmark","rocksdb","leveldb","ycsb","wiredtiger","mongodb","lsm-tree","google-benchmark","valgrind","terabyte"],"readmeSha":"74b3903e0f8b2b3f59b8a5e3abcdf80e08a55094"},
+"meta": {"description":"Create, Read, Update and Delete benchmarks at crude hardware speeds for embedded engines and database servers, the Rust successor to UCSB & YCSB","defaultBranch":"main","topics":["benchmark","rocksdb","leveldb","ycsb","wiredtiger","mongodb","lsm-tree","google-benchmark","valgrind","terabyte"],"readmeSha":"f569278a04e2f7e681633984b89a2fd74d00219c"},
 "members": [
 "ashvardanian/ashvardanian",
 "ashvardanian/RetriEval",

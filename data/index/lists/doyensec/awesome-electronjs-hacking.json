@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome resources about Electron.js (in)security","defaultBranch":"master","topics":[],"readmeSha":"45a10fad31b0c9942269184b3fcb65812ed390b4"},
+"meta": {"description":"A curated list of awesome resources about Electron.js (in)security","defaultBranch":"master","topics":[],"readmeSha":"141502a378584f07feaf73fa4f9f96d8f1b55a3b"},
 "members": [
 "doyensec/electronegativity",
 "electron/fiddle",

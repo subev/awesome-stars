@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome open source libraries to deploy, monitor, version and scale your machine learning","defaultBranch":"master","topics":["machine-learning","mlops","interpretability","explainability","responsible-ai","deep-learning","machine-learning-operations","ml-ops","ml-operations","privacy-preserving"],"readmeSha":"07791af6e066d80191110c3df033377f6e8226f0"},
+"meta": {"description":"A curated list of awesome open source libraries to deploy, monitor, version and scale your machine learning","defaultBranch":"master","topics":["machine-learning","mlops","interpretability","explainability","responsible-ai","deep-learning","machine-learning-operations","ml-ops","ml-operations","privacy-preserving"],"readmeSha":"4c160e923f4b919a3bea14c8467ef86d6f7331cb"},
 "members": [
 "EthicalML/awesome-production-agentic-systems",
 "WecoAI/aideml",
@@ -293,6 +293,7 @@
 "Picovoice/speech-to-text-benchmark",
 "tensorflow/model-analysis",
 "pytorch/benchmark",
+"traceroot-ai/traceroot",
 "truera/trulens",
 "HowieHwong/TrustLLM",
 "Vchitect/VBench",

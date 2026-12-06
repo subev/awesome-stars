@@ -1,5 +1,5 @@
 {
-"meta": {"description":":book: A curated list of resources dedicated to Natural Language Processing (NLP)","defaultBranch":"main","topics":["natural-language-processing","deep-learning","machine-learning","language","awesome","awesome-list","nlp","text-mining"],"readmeSha":"478aa449593fd8f3658422ba2921dccf36a7784f"},
+"meta": {"description":":book: A curated list of resources dedicated to Natural Language Processing (NLP)","defaultBranch":"main","topics":["natural-language-processing","deep-learning","machine-learning","language","awesome","awesome-list","nlp","text-mining"],"readmeSha":"0446870823a6539a9fe07e9390b5c87ada017552"},
 "members": [
 "sindresorhus/awesome",
 "keon/awesome-nlp",

@@ -1,5 +1,5 @@
 {
-"meta": {"description":"[mirror] A list of software and resources for professional audio/video/live events production on Linux.","defaultBranch":"master","topics":["linux","audio","software","lv2","ladspa","vst","production","video","lighting","list"],"readmeSha":"2b03fbb012d3fbfefeb66d93e566f25a2a8dacb8"},
+"meta": {"description":"[mirror] A list of software and resources for professional audio/video/live events production on Linux.","defaultBranch":"master","topics":["linux","audio","software","lv2","ladspa","vst","production","video","lighting","list"],"readmeSha":"dc51c09e63441988b5af915bde0f9e48443c8f6d"},
 "members": [
 "BespokeSynth/BespokeSynth",
 "ahlstromcj/sequencer64",
@@ -63,13 +63,16 @@
 "evandelisle/showq",
 "lack/soundcraft-utils",
 "codonaft/sync-audio-tracks",
-"ZhiyuAlexZhang/MultiMeter",
+"bkl2000/chordflask",
+"ZhiyuAlexZhang/Grisey",
 "molke-productions/qloud",
 "wolf-plugins/wolf-spectrum",
 "x42/jack_midi_clock",
 "falkTX/JackAss",
 "brummer10/Mamba",
 "osune/MidiJoystick",
+"ccne4mocc/nelody-seq",
+"ccne4mocc/nrum-seq",
 "gbevin/SendMIDI",
 "raboof/sfarkxtc",
 "WinFF/winff",
@@ -107,7 +110,11 @@
 "luong-komorebi/Awesome-Linux-Software",
 "sudara/awesome-juce",
 "Sangeppato/wine-vst",
-"markc/alsa",
+"markc-attic/alsa",
 "jackaudio/jackaudio.github.com"
+],
+"dropped": [
+["2026-12-06","ZhiyuAlexZhang/MultiMeter"],
+["2026-12-06","markc/alsa"]
 ]
 }

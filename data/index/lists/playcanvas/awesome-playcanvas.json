@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome PlayCanvas assets, resources, and more.","defaultBranch":"main","topics":["awesome","awesome-list","playcanvas","webgl","gaussian-splatting","gltf","webgpu","webxr"],"readmeSha":"f8d8b66dfa0e900e2a9439f13739aefcd546080f"},
+"meta": {"description":"A curated list of awesome PlayCanvas assets, resources, and more.","defaultBranch":"main","topics":["awesome","awesome-list","playcanvas","webgl","gaussian-splatting","gltf","webgpu","webxr"],"readmeSha":"edfbd415ef207aa9d8522ab84e79809df661c3aa"},
 "members": [
 "playcanvas/engine",
 "playcanvas/react",

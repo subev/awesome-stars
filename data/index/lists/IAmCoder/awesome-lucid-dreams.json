@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of lucid dreaming apps, devices, research studies, books, communities, podcasts, games and techniques.","defaultBranch":"main","topics":["awesome-list","awesome","lucid-dreaming","rem-sleep"],"readmeSha":"dd26ac0fc9fa412f1208cdbd420eaade94ca0a55"},
+"meta": {"description":"A curated list of lucid dreaming apps, devices, research studies, books, communities, podcasts, games and techniques.","defaultBranch":"main","topics":["awesome-list","awesome","lucid-dreaming","rem-sleep"],"readmeSha":"86331d2498501bedef69979dc223fb6ece420a5b"},
 "members": [
 "dreamento/dreamento",
 "gitbrent/dream-journal-app",
@@ -9,6 +9,7 @@
 "rmallela26/TLR",
 "raphaelvallat/yasa",
 "coonwg1/ezscore",
+"edhemKod/dream-atlas-app",
 "woop/awesome-quantified-self",
 "nighttimecf/awesome-sleep-tracking",
 "analyticalmonk/awesome-neuroscience"

@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A collection of several hundred online tools for OSINT","defaultBranch":"main","topics":["osint","socmint","geoint","humint","hacking","tools","toolset","cybersecurity","awesome","awesome-list"],"readmeSha":"fb5f1bf5f8c2e242cc2d841c86fb5fcd62e4d3a0"},
+"meta": {"description":"A collection of several hundred online tools for OSINT","defaultBranch":"main","topics":["osint","socmint","geoint","humint","hacking","tools","toolset","cybersecurity","awesome","awesome-list"],"readmeSha":"76c4ea57e803922e02853fef6568db3d3048ea5d"},
 "members": [
 "netlas-io/netlas-cookbook",
 "mcasrom/nearme-osint",
@@ -183,6 +183,7 @@
 "mrh0wl/Cloudmare",
 "greycatz/CloudUnflare",
 "getdomainlists/dataset",
+"Specstreamai/open-web-authority",
 "Nekmo/dirhunt",
 "Lazza/Carbon14",
 "gildas-lormeau/SingleFile",

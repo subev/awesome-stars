@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome resources related to executable packing","defaultBranch":"main","topics":["list","awesome","awesome-list","executable-packing","malware-packers","packers","packing-detection","malware-analysis","malware-research","binary-analysis"],"readmeSha":"19a4e70239a203875aded715352e29fa6810483b"},
+"meta": {"description":"A curated list of awesome resources related to executable packing","defaultBranch":"main","topics":["list","awesome","awesome-list","executable-packing","malware-packers","packers","packing-detection","malware-analysis","malware-research","binary-analysis"],"readmeSha":"f89ddec1ef70e61975880ea3b67448a4e3a46047"},
 "members": [
 "gmh5225/awesome-llvm-security",
 "aidansteele/osx-abi-macho-file-format-reference",

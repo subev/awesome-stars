@@ -1,5 +1,5 @@
 {
-"meta": {"description":"LIEF - Library to Instrument Executable Formats (C++, Python, Rust)","defaultBranch":"main","topics":["reverse-engineering","malware-analysis","binary-analysis","parser","modification","executable-formats","elf","macho","pe","lief"],"readmeSha":"7e5b3a97c5ccd16a9396d0cdc634dbe2e5b7c47b"},
+"meta": {"description":"LIEF - Library to Instrument Executable Formats (C++, Python, Rust)","defaultBranch":"main","topics":["reverse-engineering","malware-analysis","binary-analysis","parser","modification","executable-formats","elf","macho","pe","lief"],"readmeSha":"f152846d2441f4fee2d4640e198a5d4da686e24a"},
 "members": [
 "Piebald-AI/node-lief"
 ]

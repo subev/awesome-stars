@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Collections of awesome WezTerm plugins.","defaultBranch":"main","topics":["awesome","awesome-list","wezterm","wezterm-lua","wezterm-config","wezterm-plugin"],"readmeSha":"1aacade1edb83da0370872b9b91026bc930c15ee"},
+"meta": {"description":"Collections of awesome WezTerm plugins.","defaultBranch":"main","topics":["awesome","awesome-list","wezterm","wezterm-lua","wezterm-config","wezterm-plugin"],"readmeSha":"891c90e6ca4e145afbf4978d4494f1916ab8d18a"},
 "members": [
 "sindresorhus/awesome",
 "wezterm/wezterm",
@@ -23,6 +23,7 @@
 "smart-splits-nvim/smart-splits.nvim",
 "winter-again/wezterm-config.nvim",
 "ChrisGVE/pivot_panes.wezterm",
+"agergec/panes-in-sync.wezterm",
 "bad-noodles/stack.wez",
 "DavidRR-F/quick_domains.wezterm",
 "isseii10/workspace-picker.wezterm",
@@ -34,14 +35,16 @@
 "abidibo/wezterm-sessions",
 "srackham/tabsets.wezterm",
 "ryanmsnyder/workspace-manager.wezterm",
+"sravioli/harbor.wz",
 "adriankarlen/bar.wezterm",
 "michaelbrusegard/tabline.wez",
 "rootiest/battery.wez",
 "yriveiro/wezterm-status",
 "yriveiro/wezterm-tabs",
 "pro-vi/wezterm-attention",
+"sravioli/mosaic.wz",
 "neapsix/wezterm",
-"sravioli/kanagawa.wz",
+"kanagawa-community/wezterm",
 "koh-sh/wezterm-theme-rotator",
 "Tomauskasz/electric-control-room.wez",
 "william-ricchiuti/Wezterm-Window-Tint",
@@ -59,10 +62,14 @@
 "sravioli/sigil.wz",
 "sravioli/warp.wz",
 "btrachey/wezterm-replay",
-"usrivastava92/widgets.wez"
+"usrivastava92/widgets.wez",
+"sravioli/beacon.wz",
+"sravioli/stargaze.wz",
+"sravioli/warden.wz"
 ],
 "dropped": [
 ["2026-09-18","mrjones2014/smart-splits.nvim"],
-["2026-09-18","willytop8/Wezterm-Window-Tint"]
+["2026-09-18","willytop8/Wezterm-Window-Tint"],
+["2026-12-06","sravioli/kanagawa.wz"]
 ]
 }

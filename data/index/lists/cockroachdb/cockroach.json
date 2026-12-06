@@ -1,5 +1,5 @@
 {
-"meta": {"description":"CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement.","defaultBranch":"master","topics":["go","database","sql","distributed-database","cockroachdb","hacktoberfest"],"readmeSha":"0775b368cebb87d552b2dd54b4ffe2408610279d"},
+"meta": {"description":"CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement.","defaultBranch":"master","topics":["go","database","sql","distributed-database","cockroachdb","hacktoberfest"],"readmeSha":"e91aba65d4d2a214c31365fabdd80d41abc53bc0"},
 "members": [
 
 ]

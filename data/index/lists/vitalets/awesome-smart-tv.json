@@ -1,5 +1,5 @@
 {
-"meta": {"description":":zap:A curated list of awesome resources for building Smart TV apps","defaultBranch":"master","topics":["smart-tv","smarttv","tizen","webos-tv","samsung-smart-tv","chromecast","android-tv","apple-tv","awesome","awesome-list"],"readmeSha":"ee16e8f980d2eb7b3f1473e50e52e7d93b12463c"},
+"meta": {"description":":zap:A curated list of awesome resources for building Smart TV apps","defaultBranch":"master","topics":["smart-tv","smarttv","tizen","webos-tv","samsung-smart-tv","chromecast","android-tv","apple-tv","awesome","awesome-list"],"readmeSha":"0791dce241f9a5b971841c2c5ff34ffa4350fd94"},
 "members": [
 "sindresorhus/awesome",
 "Samsung/Wits",
@@ -16,6 +16,7 @@
 "reisxd/TizenBrew",
 "reisxd/TizenTube",
 "TAGISWILD/beam-tv",
+"thellis954/attunetv",
 "ConnectSDK/Connect-SDK-Android",
 "hobbyquaker/lgtv2",
 "hobbyquaker/node-red-contrib-lgtv",

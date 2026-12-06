@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Software for humanities scholars using quantitative or computational methods.","defaultBranch":"main","topics":["awesome-list","awesome","digital-humanities","dh-tools","dh-resources"],"readmeSha":"9d240d9220eba26bc051957de73a130ead89f1c4"},
+"meta": {"description":"Software for humanities scholars using quantitative or computational methods.","defaultBranch":"main","topics":["awesome-list","awesome","digital-humanities","dh-tools","dh-resources"],"readmeSha":"8f2002ab9b4874ac54e690280535cf2147fd8e9b"},
 "members": [
 "vericle/intellyweave",
 "MichailSemoglou/renoir",

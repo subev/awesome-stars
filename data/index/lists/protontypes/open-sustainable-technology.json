@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A directory and analysis of the open source ecosystem in the areas of climate change, sustainable energy, biodiversity and natural resources.  https://docs.getgrist.com/doc/gSscJkc5Rb1Rw45gh1o1Yc","defaultBranch":"main","topics":["sustainability","photovoltaic","energy-consumption","energy","wind-turbine","ocean","renewable-energy","carbon-emissions","awesome","awesome-list"],"readmeSha":"3c4c3d60521a2916e6c90949661a6aadb3625a7b"},
+"meta": {"description":"A directory and analysis of the open source ecosystem in the areas of climate change, sustainable energy, biodiversity and natural resources.  https://docs.getgrist.com/doc/gSscJkc5Rb1Rw45gh1o1Yc","defaultBranch":"main","topics":["sustainability","photovoltaic","energy-consumption","energy","wind-turbine","ocean","renewable-energy","carbon-emissions","awesome","awesome-list"],"readmeSha":"f6f87e33c7b86edce48b44549742f263f33c1353"},
 "members": [
 "ecosyste-ms/ost",
 "pvlib/pvlib-python",
@@ -383,6 +383,7 @@
 "PhilippVerpoort/posted",
 "eigenergy/powerio",
 "EnAccess/digitalization-support-hub",
+"tum-ens/InfDB",
 "EnergyInnovation/eps-us",
 "cityssm/EMILE",
 "grid-parity-exchange/Egret",
@@ -426,6 +427,7 @@
 "upb-lea/openmodelica-microgrid-gym",
 "SonyCSL/APIS",
 "ahalev/python-microgrid",
+"lonaparte/PESLite",
 "CLOVER-energy/CLOVER",
 "robinhenry/gym-anm",
 "Electa-Git/PowerModelsACDC.jl",
@@ -1588,6 +1590,7 @@
 "shom-fr/xoa",
 "suryadheeshjith/Samudra",
 "clawpack/geoclaw",
+"fabm-model/fabm",
 "onaci/leaflet-velocity",
 "OpenDrift/opendrift",
 "passaH2O/dorado",
@@ -1997,7 +2000,7 @@
 "openscm/AR6-WG1-Data-Compilation",
 "cerfacs-globc/icclim",
 "roocs/clisops",
-"Yuanchao-Xu/hyfo",
+"bnycx/hyfo",
 "spencerahill/aospy",
 "nasa/NASAaccess",
 "NCAR/ncl",
@@ -2058,7 +2061,7 @@
 "achristen/Meteobike",
 "cylc/cylc-flow",
 "ruiying-ocean/cgeniepy",
-"QianyeSu/Skyborn",
+"skyborn-org/Skyborn",
 "GeoOcean/BlueMath_tk",
 "ESMValGroup/ESMValCore",
 "NCAR/icar",
@@ -2402,7 +2405,7 @@
 "opentaps/open-climate-investing",
 "NatLabRockies/ssc",
 "os-climate/os_c_data_commons",
-"Yuanchao-Xu/gfer",
+"bnycx/gfer",
 "wikirate/wikirate",
 "open-risk/equinox",
 "RMI-PACTA/pactaverse",
@@ -2577,6 +2580,9 @@
 ["2026-10-31","csiro-hydroinformatics/pybomwater"],
 ["2026-11-14","EnergieID/entsoe-py"],
 ["2026-11-14","freva-org/freva-legacy"],
-["2026-11-14","ONEcampaign/climate-finance-package"]
+["2026-11-14","ONEcampaign/climate-finance-package"],
+["2026-12-06","Yuanchao-Xu/hyfo"],
+["2026-12-06","QianyeSu/Skyborn"],
+["2026-12-06","Yuanchao-Xu/gfer"]
 ]
 }

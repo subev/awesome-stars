@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A categorized collection of awesome opensource Unreal Engine 4 and 5 repos","defaultBranch":"master","topics":[],"readmeSha":"c4035ce4c405b09a82ccc13d1e38b5490d852924"},
+"meta": {"description":"A categorized collection of awesome opensource Unreal Engine 4 and 5 repos","defaultBranch":"master","topics":[],"readmeSha":"28d1d5763466aa4a15d1651dc2abeb40fa910529"},
 "members": [
 "RemRemRemRe/RemAbilityUtility",
 "OversizedSunCoreDev/ArtilleryEco",
@@ -137,6 +137,7 @@
 "proletariatgames/unreal.hx",
 "devcat-studio/SilvervineUE4Lua",
 "MaikKlein/unreal-rust",
+"rfioly/ue-remote-exec",
 "hxhb/ue4-protobuf",
 "slowburn-dev/DataConfig",
 "ArthurBarthur/ArthursAudioBPs",

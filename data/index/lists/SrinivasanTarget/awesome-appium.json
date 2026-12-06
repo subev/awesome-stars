@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of delightful Appium resources.","defaultBranch":"master","topics":["inspector","docker-appium","appium-tests","cloud-solution","appium-tutorials","appium","appium-android","appium-ios","awesome-appium"],"readmeSha":"def02dfe3817c3d4f47672c7824dad60c810e7e4"},
+"meta": {"description":"A curated list of delightful Appium resources.","defaultBranch":"master","topics":["inspector","docker-appium","appium-tests","cloud-solution","appium-tutorials","appium","appium-android","appium-ios","awesome-appium"],"readmeSha":"8758e7b31823561f92ef6b9cea46b11b54e19fc3"},
 "members": [
 "sindresorhus/awesome",
 "appium/appium",

@@ -1,6 +1,9 @@
 {
-"meta": {"description":"Font Awesome swift library for iOS. ","defaultBranch":"master","topics":["swift","font-awesome","cocoapods","swift-3","swift-library","font-icons","font","ios","icons","xcode"],"readmeSha":"8b9eef96798f3707890a18d851a45326adcda668"},
+"meta": {"description":"Font Awesome 7 icons for iOS and macOS in Swift: SwiftUI and UIKit APIs, Swift 6, Swift Package Manager.","defaultBranch":"master","topics":["swift","font-awesome","cocoapods","swift-library","font-icons","ios","icons","font-awesome-7","icon-font","macos"],"readmeSha":"7238781f07895635c004153e990f87b34bd11eb1"},
 "members": [
-"CocoaPods/Specs"
+
+],
+"dropped": [
+["2026-12-06","CocoaPods/Specs"]
 ]
 }

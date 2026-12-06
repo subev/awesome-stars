@@ -1,5 +1,5 @@
 {
-"meta": {"description":"👻 A curated list of awesome FFmpeg resources.","defaultBranch":"master","topics":["ffmpeg","fluent-ffmpeg","awesome","awesome-list"],"readmeSha":"a7307da457b930b965f14c8dc90bcf1b084d3be2"},
+"meta": {"description":"👻 A curated list of awesome FFmpeg resources.","defaultBranch":"master","topics":["ffmpeg","fluent-ffmpeg","awesome","awesome-list"],"readmeSha":"58fbf2f35408b9553f8011dab614acd1db777dfa"},
 "members": [
 "transitive-bullshit/ffmpeg-cli-flags",
 "fluent-ffmpeg/node-fluent-ffmpeg",
@@ -16,6 +16,7 @@
 "eugeneware/ffmpeg-static",
 "NiKlimenko/FFParser",
 "steven-panxd/lottie-render",
+"heygen-com/hyperframes",
 "transitive-bullshit/ffmpeg-gl-transition",
 "leixiaohua1020/simplest_ffmpeg_mobile",
 "bilibili/ijkplayer",

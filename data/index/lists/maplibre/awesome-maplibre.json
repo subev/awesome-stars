@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A collection of awesome things that use or support MapLibre!","defaultBranch":"main","topics":[],"readmeSha":"6fbcdd611ea2ce7f49d5c52badee33a6ad3741a9"},
+"meta": {"description":"A collection of awesome things that use or support MapLibre!","defaultBranch":"main","topics":[],"readmeSha":"7d35a68254c4b6b5ef61f715d1812b601f5c678f"},
 "members": [
 "maplibre/maplibre",
 "maplibre/maplibre-gl-js",
@@ -42,6 +42,7 @@
 "rriemann/jekyll-maplibre",
 "mapcomponents/react-map-components-maplibre",
 "alex3165/react-mapbox-gl",
+"BenjaminLucier/maplibre-solidjs",
 "watergis/sveltekit-maplibre-boilerplate",
 "dimfeld/svelte-maplibre",
 "watergis/svelte-maplibre-components",
@@ -176,6 +177,7 @@
 "klaps-hq/klaps.space",
 "digidem/maplibre-storymap",
 "mindalyze-com/mtl-explorer",
+"ubica-ecuador/pacha",
 "Juliusolsson05/pharos-ai",
 "GeiserX/Pumperly",
 "linz/basemaps",
@@ -184,6 +186,7 @@
 "radical-data/queering-the-map",
 "uplbtools/room-tba",
 "benjddd/fable-build-day-tlv-2026",
+"wangguode/terra-world-travel",
 "wikimedia/apps-android-wikipedia",
 "utopia-os/utopia-map",
 "Jaza/expo-maplibre-native-plus-web-demo",

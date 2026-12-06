@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Awesome IIIF-related resources","defaultBranch":"main","topics":["iiif","iiif-apis","iiif-image","iiif-presentations","community","awesome-list"],"readmeSha":"4139122f2112d528398b81976fddfdb32243004c"},
+"meta": {"description":"Awesome IIIF-related resources","defaultBranch":"main","topics":["iiif","iiif-apis","iiif-image","iiif-presentations","community","awesome-list"],"readmeSha":"c96f4155cf0998f8da304326b469af5392f09967"},
 "members": [
 "sindresorhus/awesome",
 "vt-digital-libraries-platform/aws-batch-iiif-generator",
@@ -47,7 +47,7 @@
 "samvera/node-iiif",
 "Princeton-CDH/piffle",
 "dainst/iiif_image_plug",
-"lovasoa/dezoomify-rs",
+"dezoomify/dezoomify-rs",
 "ClaudioMartino/IIIF-Downloader",
 "ryanfb/iiif-dl",
 "jbhoward-dublin/iiif-imageManipulation",
@@ -116,9 +116,11 @@
 "rsimon/tiny-iiif",
 "open-oni/open-oni",
 "umd-mith/ndnp_iiif",
+"begineri/Paintpane",
 "inveniosoftware/invenio-iiif"
 ],
 "dropped": [
-["2026-10-31","dasch-swiss/sipi"]
+["2026-10-31","dasch-swiss/sipi"],
+["2026-12-06","lovasoa/dezoomify-rs"]
 ]
 }

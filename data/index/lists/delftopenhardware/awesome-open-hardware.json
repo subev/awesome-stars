@@ -1,9 +1,9 @@
 {
-"meta": {"description":"🛠Helpful items for making open source hardware projects.","defaultBranch":"main","topics":["awesome-list","awesome","hardware","open-source-hardware","open-hardware"],"readmeSha":"11386435131d4218da23825d47a7a0fef99350fa"},
+"meta": {"description":"🛠Helpful items for making open source hardware projects.","defaultBranch":"main","topics":["awesome-list","awesome","hardware","open-source-hardware","open-hardware"],"readmeSha":"0673d4f6e4427e191ae18d75bf07c57485969ffe"},
 "members": [
 "tomrodinger/servomotor",
 "nasa-jpl/open-source-rover",
-"roboninecom/SO-ARM-102",
+"roboninecom/SO-ARM102",
 "GeiserX/PiSpot-Show",
 "GeiserX/PiSpot-Watch",
 "SuveenE/tiny-film-camera",
@@ -16,13 +16,19 @@
 "jankae/LibreVNA",
 "OpenGammaProject/Open-Gamma-Detector",
 "openUC2/UC2-GIT",
+"daniil43ru/esp32-acir-meter",
 "ElmerCSC/elmerfem",
 "jumpstarter-dev/jumpstarter",
 "easyw/kicadStepUpMod",
+"emirmrkaljevic/mesh2cad",
+"aazriel/pcbtracemill",
 "google/skywater-pdk",
 "ajaymnk/open-electronics",
 "paulhendricks/awesome-open",
 "kitspace/awesome-electronics",
 "way2pramil/awesome-kicad-projects"
+],
+"dropped": [
+["2026-12-06","roboninecom/SO-ARM-102"]
 ]
 }

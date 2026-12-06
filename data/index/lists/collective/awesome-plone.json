@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Add-ons and resources for the CMS Plone","defaultBranch":"main","topics":["awesome","awesome-list","cms","plone","python","zope"],"readmeSha":"283d5874ac477b5f92fe0a7b1861865261f1db35"},
+"meta": {"description":"Add-ons and resources for the CMS Plone","defaultBranch":"main","topics":["awesome","awesome-list","cms","plone","python","zope"],"readmeSha":"287c620339ea3608282e0cdd515aab2ced2f9926"},
 "members": [
 "collective/awesome-volto",
 "collective/collective.consent",
@@ -121,6 +121,7 @@
 "bluedynamics/plone-registryfromenviron",
 "collective/collective.revisionmanager",
 "collective/collective.sentry",
-"collective/haufe.requestmonitoring"
+"collective/haufe.requestmonitoring",
+"plone/plone-doc-style-skill"
 ]
 }

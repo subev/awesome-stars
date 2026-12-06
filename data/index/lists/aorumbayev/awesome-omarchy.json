@@ -1,5 +1,5 @@
 {
-"meta": {"description":"⚡A curated list of awesome omarchy resources","defaultBranch":"main","topics":["archlinux","hyprland","omarchy","omarchy-theme","walker","waybar","wayland","awesome","awesome-list","awesome-omarchy"],"readmeSha":"7ebf3596b0f53b2a7bd2d9d9e5f44d471641279d"},
+"meta": {"description":"⚡A curated list of awesome omarchy resources","defaultBranch":"main","topics":["archlinux","hyprland","omarchy","omarchy-theme","walker","waybar","wayland","awesome","awesome-list","awesome-omarchy"],"readmeSha":"57b80db2e6b2dc37272aecf92ba17ae8de2eafb5"},
 "members": [
 "omacom/omarchy",
 "nilszeilon/armarchy",
@@ -18,6 +18,7 @@
 "stappmus/omarchy-activity-monitor",
 "akitaonrails/ai-usagebar",
 "thisisgm/omarchy-pods",
+"RidgetopAi/backstory",
 "tmn73/omarchy-calendar",
 "promaaa/sync-calendar-omarchy",
 "mryll/claudebar",
@@ -43,7 +44,7 @@
 "bobby-nicholas/omaland",
 "AlexZeitler/omalibre",
 "huacnlee/omamail",
-"fross100/omaplug",
+"huey-holdings-llc/omaplug",
 "grichard99/omaproton-vpn",
 "onlyVishesh/omarchy-power-manager",
 "stappmus/Omarchy-Spotify",
@@ -80,6 +81,7 @@
 "crmne/hyprmoncfg",
 "t4t5/hypruler",
 "MayberryDT/ibara",
+"ferdousbhai/icloud-for-omarchy",
 "JaimeStill/omarchy-theme-generator",
 "blank-query/lazyVPN-for-Omarchy",
 "daurydicaprio/live-wallpaper-for-omarchy-linux",
@@ -130,6 +132,7 @@
 "omacom/omarchy-site",
 "sheikhlimon/dotfiles",
 "crmne/spotifast",
+"huacnlee/spotish",
 "crmne/zapfast",
 "omacom/omarchy-plugin-marketplace",
 "Wheel-Smith/awesome-omarchy",
@@ -141,7 +144,6 @@
 "Grenish/omarchy-akane-theme",
 "guilhermetk/omarchy-all-hallows-eve-theme",
 "tahfizhabib/omarchy-amberbyte-theme",
-"j4v3l/omarchy-anonymous-theme",
 "vale-c/omarchy-arc-blueberry",
 "CyphrRiot/omarchy-archriot-theme",
 "bjarneo/omarchy-ash-theme",
@@ -277,6 +279,8 @@
 ["2026-08-28","Alexx2/omarchy-themes"],
 ["2026-09-04","basecamp/omarchy"],
 ["2026-09-04","HANCORE-linux/omarchy-plugin-marketplace"],
-["2026-10-24","crmne/omacal"]
+["2026-10-24","crmne/omacal"],
+["2026-12-06","fross100/omaplug"],
+["2026-12-06","j4v3l/omarchy-anonymous-theme"]
 ]
 }

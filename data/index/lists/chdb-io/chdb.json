@@ -1,11 +1,19 @@
 {
-"meta": {"description":"chDB is an in-process OLAP SQL Engine 🚀 powered by ClickHouse ","defaultBranch":"main","topics":["data-science","database","embedded-database","olap","python","sql","chdb","clickhouse","clickhouse-database","clickhouse-server"],"readmeSha":"6e021f043ab770a2f9fb961c28d593bc0d37bd09"},
+"meta": {"description":"chDB is an in-process OLAP SQL Engine 🚀 powered by ClickHouse ","defaultBranch":"main","topics":["data-science","database","embedded-database","olap","python","sql","chdb","clickhouse","clickhouse-database","clickhouse-server"],"readmeSha":"2a257f5afca5e9994c6373a59aa8763cf916800b"},
 "members": [
 "chdb-io/chdb-wasm",
 "chdb-io/llama-index-tools-chdb",
 "chdb-io/pydantic-ai-chdb",
 "ClickHouse/mcp-clickhouse",
 "chdb-io/chdb-node",
+"chdb-io/chdb-core",
+"chdb-io/chdb-bun",
+"chdb-io/chdb-zig",
+"chdb-io/chdb-dotnet",
+"chdb-io/chdb-go",
+"chdb-io/chdb-rust",
+"chdb-io/chdb-java",
+"chdb-io/chdb-ruby",
 "ClickHouse/ClickHouse"
 ]
 }

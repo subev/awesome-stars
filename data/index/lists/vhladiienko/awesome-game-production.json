@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome resources, related to game production process: books, articles, tools, project management stuff etc.","defaultBranch":"main","topics":["gamedev","production","project-management","awesome","awesome-list","game-development"],"readmeSha":"58529a4db69fcd56e5ea58105d4815daf7477681"},
+"meta": {"description":"A curated list of awesome resources, related to game production process: books, articles, tools, project management stuff etc.","defaultBranch":"main","topics":["gamedev","production","project-management","awesome","awesome-list","game-development"],"readmeSha":"30371876e3aa34998d02cb5563a2b2db3323a960"},
 "members": [
 "sindresorhus/awesome",
 "excalidraw/excalidraw",

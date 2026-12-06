@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Don't reverse engineer it twice. 17,000+ open-source tools built by reverse engineering closed apps, APIs, devices, protocols, file formats, games and AI tools. Search site + agent skill + MCP server, refreshed nightly.","defaultBranch":"main","topics":["agent-skills","ai-agents","awesome","awesome-list","claude-code","decompilation","file-formats","game-decompilation","hacktoberfest","home-assistant"],"readmeSha":"db72dcf8ae54e0e7ad85a9235ae69ab1f5cb254a"},
+"meta": {"description":"Don't reverse engineer it twice. 17,000+ open-source tools built by reverse engineering closed apps, APIs, devices, protocols, file formats, games and AI tools. Search site + agent skill + MCP server, refreshed nightly.","defaultBranch":"main","topics":["agent-skills","ai-agents","awesome","awesome-list","claude-code","decompilation","file-formats","game-decompilation","hacktoberfest","home-assistant"],"readmeSha":"b620b3ef2d5babf8513b07db83be6be4e35296a0"},
 "members": [
 "morluto/rea",
 "NationalSecurityAgency/ghidra",

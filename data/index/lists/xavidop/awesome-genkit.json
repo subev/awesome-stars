@@ -1,5 +1,5 @@
 {
-"meta": {"description":"🔥 List of Genkit talks, plugins, tools, examples & articles! Contributions welcome!","defaultBranch":"main","topics":["awesome","awesome-list","firebase","firebase-genkit","genkit","genkit-indexer","genkit-plugin","genkit-retriever","genkitx"],"readmeSha":"3a54965a799aba622162f3417a0b66a6adc172db"},
+"meta": {"description":"🔥 List of Genkit talks, plugins, tools, examples & articles! Contributions welcome!","defaultBranch":"main","topics":["awesome","awesome-list","firebase","firebase-genkit","genkit","genkit-indexer","genkit-plugin","genkit-retriever","genkitx"],"readmeSha":"0111004a99dde2ffbe81c0a6ef709b8585e681ba"},
 "members": [
 "xavidop/genkitx-github",
 "BloomLabsInc/genkit-plugins",

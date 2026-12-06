@@ -1,5 +1,5 @@
 {
-"meta": {"description":"scikit-learn: machine learning in Python","defaultBranch":"main","topics":["machine-learning","python","statistics","data-science","data-analysis"],"readmeSha":"1a518d0e91892bb629daaf815092204cbc60dffc"},
+"meta": {"description":"scikit-learn: machine learning in Python","defaultBranch":"main","topics":["machine-learning","python","statistics","data-science","data-analysis"],"readmeSha":"4689dd29134fb404efccd43cca71a5d452a2c061"},
 "members": [
 "astral-sh/ruff"
 ]

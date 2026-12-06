@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Awesome TensorFlow.js - A curated list of dedicated resources to master TensorFlow.js","defaultBranch":"master","topics":["awesome-list","awesome","tensorflow","tfjs","machine-learning"],"readmeSha":"49d19e7b375805271c6cd0773425b295ecf2e798"},
+"meta": {"description":"Awesome TensorFlow.js - A curated list of dedicated resources to master TensorFlow.js","defaultBranch":"master","topics":["awesome-list","awesome","tensorflow","tfjs","machine-learning"],"readmeSha":"80f9de4e825f9dc4c4cc8ad11c4eded9948fb7bf"},
 "members": [
 "tensorflow/tfjs",
 "tensorflow/tfjs-models",
@@ -8,6 +8,7 @@
 "infinitered/nsfwjs",
 "GantMan/timewarp",
 "GantMan/enjoytheshow",
+"framerslab/safeos",
 "justadudewhohacks/face-api.js",
 "victordibia/handtrack.js"
 ]

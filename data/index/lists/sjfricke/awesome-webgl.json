@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome WebGL libraries, resources and much more","defaultBranch":"master","topics":["webgl-programming","webgl-articles","glsl-editors","webgl-tutorials","webgl","learning-webgl","webgl-references","webgl-spec-sheet","awesome","awesome-list"],"readmeSha":"3e6996d2e26c337d9306fc04a08d4d8044b55e1c"},
+"meta": {"description":"A curated list of awesome WebGL libraries, resources and much more","defaultBranch":"master","topics":["webgl-programming","webgl-articles","glsl-editors","webgl-tutorials","webgl","learning-webgl","webgl-references","webgl-spec-sheet","awesome","awesome-list"],"readmeSha":"0eba4317108e452697f6a8e65d8d6e40fd8e08ea"},
 "members": [
 "WebGLInsights/WebGLInsights.github.io",
 "KhronosGroup/WebGL",
@@ -21,6 +21,7 @@
 "tang-tc/leaflet-webgl-markers",
 "bonguynvan/tradecanvas",
 "alemart/speedy-vision",
+"VaneAi888/dinggao-ui",
 "azakhary/nixie-fx",
 "vaneenige/phenomenon",
 "humanbydefinition/textmode.js",

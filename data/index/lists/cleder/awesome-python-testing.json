@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Collection of awesome 😎️ Python resources for testing ","defaultBranch":"main","topics":["python","testing","awesome-list","python-testing","test-runners","awesome","hacktoberfest"],"readmeSha":"78095fb8f4dd076b2b084273521178a5fdf0f7a7"},
+"meta": {"description":"Collection of awesome 😎️ Python resources for testing ","defaultBranch":"main","topics":["python","testing","awesome-list","python-testing","test-runners","awesome","hacktoberfest"],"readmeSha":"fff9a44756215acddecabc17984b65545729f136"},
 "members": [
 "pkyosx/believe",
 "nyggus/easycheck",
@@ -155,6 +155,7 @@
 "darrenburns/ward",
 "Erotemic/xdoctest",
 "connabyss/bite",
+"taipei49314/checkwash",
 "pschanely/CrossHair",
 "roli-lpci/csv-quality-gate",
 "asottile/detect-test-pollution",

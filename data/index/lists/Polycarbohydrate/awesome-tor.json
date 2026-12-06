@@ -1,6 +1,7 @@
 {
-"meta": {"description":"An awesome list all about Tor (The Onion Router)","defaultBranch":"main","topics":["awesome","awesome-list","onion-routing","tor","awesome-tor"],"readmeSha":"66edd2c1880b2f57dfe9b0210485d49f6cb227d4"},
+"meta": {"description":"An awesome list all about Tor (The Onion Router)","defaultBranch":"main","topics":["awesome","awesome-list","onion-routing","tor","awesome-tor"],"readmeSha":"43daa1a7cf6b5423eb19245df579e20611f4a601"},
 "members": [
+"sindresorhus/awesome",
 "nusenu/ansible-relayor",
 "cretz/bine",
 "DNSCrypt/dnscrypt-proxy",
@@ -35,6 +36,8 @@
 "torps/torps",
 "iCepa/tun2tor",
 "mikeperry-tor/vanguards",
+"HelloZeroNet/ZeroNet",
+"kpdyer/fteproxy",
 "NullHypothesis/scramblesuit",
 "aleff-github/onion-routing-anatomy",
 "AnarchoTechNYC/meta"

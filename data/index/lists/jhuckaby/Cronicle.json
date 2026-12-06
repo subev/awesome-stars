@@ -1,6 +1,8 @@
 {
-"meta": {"description":"A simple, distributed task scheduler and runner with a web based UI.","defaultBranch":"master","topics":["cron","crontab","scheduler","multiserver"],"readmeSha":"72f07f195c358ad18607058aac38aaa15432f48a"},
+"meta": {"description":"A simple, distributed task scheduler and runner with a web based UI.","defaultBranch":"master","topics":["cron","crontab","scheduler","multiserver"],"readmeSha":"7125bbaa2a0d92d2479ca0e138c8768d329b7f6a"},
 "members": [
-"pixlcore/xyops"
+"pixlcore/xyops",
+"pixlcore/xycli",
+"cronicle-edge/cronicle-edge"
 ]
 }

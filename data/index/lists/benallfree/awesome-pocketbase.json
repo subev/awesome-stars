@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A collection of PocketBase community resources.","defaultBranch":"main","topics":["awesome","awesome-list","golang","pocketbase"],"readmeSha":"a6667651450e91dffef751d4a4ca8f51068b3101"},
+"meta": {"description":"A collection of PocketBase community resources.","defaultBranch":"main","topics":["awesome","awesome-list","golang","pocketbase"],"readmeSha":"d1232255c8cc372096e0ed8b00cdaaa8a9eac6e5"},
 "members": [
 "zhenruyan/postgrebase",
 "patmood/pocketbase-typegen",
@@ -10,8 +10,8 @@
 "mrwyndham/pocketbase-stripe",
 "mrwyndham/pocketbase-mcp",
 "magooney-loon/pb-ext",
-"kruschid/refine-pocketbase",
 "pedrozadotdev/pocketblocks",
+"kruschid/refine-pocketbase",
 "benallfree/pocketbase-presigned-urls",
 "litesql/pocketbase-ha",
 "iamelevich/pocketbase-plugin-telegram-auth",

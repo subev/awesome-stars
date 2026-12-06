@@ -1,6 +1,7 @@
 {
-"meta": {"description":"Library of 45+ independent Lua modules improving Neovim experience with minimal effort","defaultBranch":"main","topics":["neovim","lua","neovim-plugin","mini-nvim"],"readmeSha":"dee8c04ddcbaff8ba589597a234a83e9abc7a549"},
+"meta": {"description":"Library of 45+ independent Lua modules improving Neovim experience with minimal effort","defaultBranch":"main","topics":["neovim","lua","neovim-plugin","mini-nvim"],"readmeSha":"5910577e0888c9cd76ef5cf2af11f36072151a95"},
 "members": [
+"nvim-mini/assets",
 "neovim/neovim",
 "folke/lazy.nvim",
 "monaqa/dial.nvim",

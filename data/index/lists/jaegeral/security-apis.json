@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A collective list of public APIs for use in security. Contributions welcome","defaultBranch":"master","topics":["awesome-list","security","siem","json-api","json"],"readmeSha":"d955b402ee8d537de9b3040b56fce8d05e1e762d"},
+"meta": {"description":"A collective list of public APIs for use in security. Contributions welcome","defaultBranch":"master","topics":["awesome-list","security","siem","json-api","json"],"readmeSha":"cf833fb21a65ce80bcecfa6a4eaa84c34a8a5877"},
 "members": [
 "marmelab/awesome-rest",
 "jaegeral/security-apis",

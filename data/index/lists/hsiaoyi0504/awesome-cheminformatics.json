@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of Cheminformatics libraries and software.","defaultBranch":"master","topics":["awesome","awesome-list","cheminformatics","bioinformatics","chemistry"],"readmeSha":"db80050202e32357a46de7a6c275657a9e58e5f4"},
+"meta": {"description":"A curated list of Cheminformatics libraries and software.","defaultBranch":"master","topics":["awesome","awesome-list","cheminformatics","bioinformatics","chemistry"],"readmeSha":"1798c8b67ea1d81fe0ee26bd8ccb5bcde143f7a9"},
 "members": [
 "3D-e-Chem/3D-e-Chem-VM",
 "epam/Indigo",
@@ -25,6 +25,7 @@
 "chainer/chainer-chemistry",
 "jrash/chemmodlab",
 "sustainable-processes/summit",
+"zbc0315/synomega",
 "ropensci/webchem",
 "chembl/chembl_beaker",
 "girke-lab/chemminetools",

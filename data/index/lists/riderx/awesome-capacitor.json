@@ -1,14 +1,16 @@
 {
-"meta": {"description":"😎 Awesome lists of capacitor plugins. Made by Capgo","defaultBranch":"main","topics":["awesome-list","awesome","capacitor","capacitor-plugin","ionic"],"readmeSha":"80610064e854165ac1c179928778777b7ced2c6c"},
+"meta": {"description":"😎 Awesome lists of capacitor plugins. Made by Capgo","defaultBranch":"main","topics":["awesome-list","awesome","capacitor","capacitor-plugin","ionic"],"readmeSha":"2513f3e29d61897c6b20e9e66e9521c9b7709a6a"},
 "members": [
 "ionic-team/capacitor",
 "ionic-team/capacitor-plugins",
+"ionic-team/capacitor-camera",
 "ionic-team/capacitor-filesystem",
 "ionic-team/capacitor-file-transfer",
 "ionic-team/capacitor-file-viewer",
 "ionic-team/capacitor-geolocation",
 "ionic-team/capacitor-haptics",
 "ionic-team/capacitor-keyboard",
+"ionic-team/capacitor-local-notifications",
 "capacitor-community/admob",
 "capacitor-community/app-icon",
 "capacitor-community/apple-sign-in",

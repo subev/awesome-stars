@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A library for efficient similarity search and clustering of dense vectors.","defaultBranch":"main","topics":[],"readmeSha":"3ae259c01bcf92b4f42cf840ff509f5cf61174f8"},
+"meta": {"description":"A library for efficient similarity search and clustering of dense vectors.","defaultBranch":"main","topics":[],"readmeSha":"b423629df89214917acf0b90169c2b30a9cfa16c"},
 "members": [
 "NVIDIA/cuvs"
 ]

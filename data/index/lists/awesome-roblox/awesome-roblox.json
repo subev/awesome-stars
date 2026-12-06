@@ -1,12 +1,10 @@
 {
-"meta": {"description":"A curated list of awesome things related to Roblox OSS.","defaultBranch":"main","topics":["awesome","awesome-list","roblox","list","lists","luau"],"readmeSha":"d30ea48bcdc0ecadb86fa9a558530791bbeca6df"},
+"meta": {"description":"A curated list of awesome things related to Roblox OSS.","defaultBranch":"main","topics":["awesome","awesome-list","roblox","list","lists","luau"],"readmeSha":"2ed0e0b616893a5a539b4bc7cd74aa72320e105e"},
 "members": [
-"selvoxel/corestrap",
 "AntiBoomz/BTRoblox",
+"selvoxel/corestrap",
 "MaximumADHD/Roblox-Studio-Mod-Manager",
 "vinegarhq/vinegar",
-"fizzyhex/price-point",
-"littensy/slither",
 "flipbook-labs/flipbook",
 "MaximumADHD/Roblox-Plugins",
 "PepeElToro41/ui-labs",
@@ -53,6 +51,7 @@
 "osyrisrblx/t",
 "seaofvoices/darklua",
 "lune-org/lune",
+"luau-lang/lute",
 "roblox-ts/roblox-ts",
 "kohltastrophe/luaudocs",
 "evaera/moonwave",
@@ -78,6 +77,8 @@
 ["2026-11-29","loneka/neohotbar"],
 ["2026-11-29","noblox/noblox.js"],
 ["2026-11-29","matter-ecs/matter"],
-["2026-11-29","red-blox/Red"]
+["2026-11-29","red-blox/Red"],
+["2026-12-06","fizzyhex/price-point"],
+["2026-12-06","littensy/slither"]
 ]
 }

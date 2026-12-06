@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A collaborative list of public APIs for developers","defaultBranch":"main","topics":["apis","lists","open-source","public-api","public-apis","resources","awesome","awesome-list","hacktoberfest"],"readmeSha":"724c8dd9c00fe5f765be14754a6d02d9afad63e9"},
+"meta": {"description":"A collaborative list of public APIs for developers","defaultBranch":"main","topics":["apis","lists","open-source","public-api","public-apis","resources","awesome","awesome-list","hacktoberfest"],"readmeSha":"1a814a911e24ad28f5d62d24b85057b35b7d0bb9"},
 "members": [
 "justadudewhohacks/face-api.js",
 "wh-iterabb-it/meowfacts",
@@ -33,6 +33,7 @@
 "macsplit/urltomarkdown",
 "sameerkumar18/corporate-bs-generator-api",
 "TankObliterator/yo-mama-api",
+"trifectasignals/fear-gauge-feed",
 "Real-time-finance/finance-websocket-API",
 "surhud004/Foodish",
 "alxiw/punkapi",
