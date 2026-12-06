@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A Nix flake providing the Awesome Neovim plugins","defaultBranch":"main","topics":["neovim-plugins","nix-flake"],"readmeSha":"0cd037eced9619f04d0ce7f53403c7090262bf5c"},
+"meta": {"description":"A Nix flake providing the Awesome Neovim plugins","defaultBranch":"main","topics":["neovim-plugins","nix-flake"],"readmeSha":"19cedfeaa3e9cbe9b25944774df6fed5fa25d82a"},
 "members": [
 "rockerBOO/awesome-neovim"
 ]

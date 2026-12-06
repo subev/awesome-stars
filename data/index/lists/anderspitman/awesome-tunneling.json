@@ -1,5 +1,5 @@
 {
-"meta": {"description":"List of ngrok, Cloudflare Tunnel, Tailscale, and ZeroTier alternatives and other tunneling software and services. Focus on self-hosting.","defaultBranch":"master","topics":["ngrok","tunneling","self-hosted","ngrok-alternative","ssh","tunnel-proxy","nebula","tailscale","zerotier","tailscale-alternative"],"readmeSha":"12c94a207f73e98fd655b39ab70262b58106ef5d"},
+"meta": {"description":"List of ngrok, Cloudflare Tunnel, Tailscale, and ZeroTier alternatives and other tunneling software and services. Focus on self-hosting.","defaultBranch":"master","topics":["ngrok","tunneling","self-hosted","ngrok-alternative","ssh","tunnel-proxy","nebula","tailscale","zerotier","tailscale-alternative"],"readmeSha":"4db8ef6e779d64b243bbd468a65c87835f433c0d"},
 "members": [
 "fosrl/pangolin",
 "fatedier/frp",
@@ -73,6 +73,11 @@
 "josephdove/netmask",
 "aurelg/ephemeral-hidden-service",
 "vijaypurohit322/api-response-manager",
+"ngrok/ngrok-go",
+"ngrok/ngrok-rust",
+"ngrok/ngrok-python",
+"ngrok/ngrok-javascript",
+"ngrok/ngrok-java",
 "cloudflare/cloudflared",
 "playit-cloud/playit-agent",
 "openportio/openport-go",

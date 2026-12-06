@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A collaborative list of awesome Zig libraries and resources. ","defaultBranch":"main","topics":["zig","ziglang","bun","mach","andrew-kelley","awesome-list","zig-lib","zig-library","zig-package","awesome"],"readmeSha":"d14ca444ae699901ff4faf12fdbad8d6bfe452e4"},
+"meta": {"description":"A collaborative list of awesome Zig libraries and resources. ","defaultBranch":"main","topics":["zig","ziglang","bun","mach","andrew-kelley","awesome-list","zig-lib","zig-library","zig-package","awesome"],"readmeSha":"797a7a09f4421d8b271c2a0441afa750239edcd2"},
 "members": [
 "Zigistry/Zigistry",
 "jinzhongjia/znvim",
@@ -17,6 +17,7 @@
 "ryo-zen/zig-docs-mcp",
 "sb2bg/marionette",
 "newmathphys/kern",
+"okcontract/zean",
 "mlugg/setup-zig",
 "asdf-community/asdf-zig",
 "asdf-vm/asdf",
@@ -65,6 +66,8 @@
 "lkraider/keywise",
 "ensky0/tildaz",
 "aikoschurmann/jsift",
+"BRATAN-CORP/clap",
+"im-ng/zf",
 "kubkon/bold",
 "zackradisic/rust-vs-zig",
 "lucascompython/zigXrustXc",
@@ -291,6 +294,9 @@
 "zig-nostr/deed",
 "guanchzhou/zig-telegram",
 "ANODs/blackwall",
+"ip2location/ip2location-zig",
+"ip2location/ip2proxy-zig",
+"ip2location/ip2location-io-zig",
 "lightpanda-io/browser",
 "zigzap/zap",
 "karlseguin/websocket.zig",
@@ -388,7 +394,7 @@
 "cgbur/llama2.zig",
 "clebert/llama2.zig",
 "CogitatorTech/zigformer",
-"cognisoc/zigllm",
+"local-llm-net/zigllm",
 "ddalcu/mlx-serve",
 "EugenHotaj/zig_gpt2",
 "karpathy/nanoGPT",
@@ -583,6 +589,7 @@
 "happystraw/libui-ng"
 ],
 "dropped": [
-["2026-11-29","aikoschurmann/zog"]
+["2026-11-29","aikoschurmann/zog"],
+["2026-12-06","cognisoc/zigllm"]
 ]
 }

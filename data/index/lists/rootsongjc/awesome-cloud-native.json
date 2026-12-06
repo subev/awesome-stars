@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list for awesome cloud native tools, software and tutorials.","defaultBranch":"main","topics":["cloud-native","microservices","devops","containers","awesome","awesome-list"],"readmeSha":"3593b424cbcffb0be4bd61ca4db68f3781e69c99"},
+"meta": {"description":"A curated list for awesome cloud native tools, software and tutorials.","defaultBranch":"main","topics":["cloud-native","microservices","devops","containers","awesome","awesome-list"],"readmeSha":"33b0a011fdc15a810c4438d1f3f999b87d7a952d"},
 "members": [
 "sindresorhus/awesome",
 "allenai/allennlp",
@@ -553,6 +553,7 @@
 "thanos-io/thanos",
 "agenttier/agenttier",
 "banzaicloud/bank-vaults",
+"ClickHouse/clickhouse-operator",
 "KohlsTechnology/eunomia",
 "FabEdge/fabedge",
 "Kong/kong-operator",

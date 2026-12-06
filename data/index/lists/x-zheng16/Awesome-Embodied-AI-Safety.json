@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Safety in Embodied AI: A Survey of Risks, Attacks, and Defenses | 500+ Papers | Perception, Cognition, Planning, Interaction, Agentic System","defaultBranch":"main","topics":["adversarial-attacks","ai-safety","autonomous-driving","backdoor-attacks","embodied-agents","embodied-ai","jailbreak","large-language-models","robotics","survey"],"readmeSha":"ef36bfb0bb38b0a7908562b80cef08ccda75e1f6"},
+"meta": {"description":"Safety in Embodied AI: A Survey of Risks, Attacks, and Defenses | 500+ Papers | Perception, Cognition, Planning, Interaction, Agentic System","defaultBranch":"main","topics":["adversarial-attacks","ai-safety","autonomous-driving","backdoor-attacks","embodied-agents","embodied-ai","jailbreak","large-language-models","robotics","survey"],"readmeSha":"87894be8f03c4f0458480c07c93d27b639253b8b"},
 "members": [
 "wuyoscar/Internal-Safety-Collapse",
 "xingjunm/Awesome-Large-Model-Safety",

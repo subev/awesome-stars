@@ -1,13 +1,15 @@
 {
-"meta": {"description":"A list of publicly available datasets with real-time data maintained by the team at bytewax.io","defaultBranch":"main","topics":["data","streaming","awesome-list","data-science","data-visualization","datasets","real-time"],"readmeSha":"24dbe8a1ad7e9953fce4dd1585ed13cda1fce3d1"},
+"meta": {"description":"A list of publicly available datasets with real-time data maintained by the team at bytewax.io","defaultBranch":"main","topics":["data","streaming","awesome-list","data-science","data-visualization","datasets","real-time"],"readmeSha":"3c78eb7f81abf088f6d050e2fb89bbb44eeb2f46"},
 "members": [
 "awesomedata/awesome-public-datasets",
 "oanda/py-api-streaming",
 "james-brand/korea-market-data",
+"theluckystrike/sec-edgar-filings-10k-8k-mcp",
 "MobilityData/gbfs",
 "glidernet/python-ogn-client",
 "dayu2333-jinyul/enso-historical-data",
 "ryansherby/RedfinScraper",
+"proxmint/free-proxy-list",
 "lensesio/datagen",
 "tinybirdco/mockingbird",
 "toddrob99/MLB-StatsAPI",

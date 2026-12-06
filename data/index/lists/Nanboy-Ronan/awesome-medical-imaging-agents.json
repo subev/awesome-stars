@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Awesome list for medical imaging agents: radiology agents, pathology agents, segmentation agents, medical VLM agents, self-evolving agents, benchmarks, datasets, tools, and papers.","defaultBranch":"main","topics":["agents","ai-agents","awesome","deep-learning","healthcare","medical-image-analysis","medical-imaging","radiology","trustworth-ai","awesome-list"],"readmeSha":"425b1b2012c656699366d384844db2c609c65f4d"},
+"meta": {"description":"Awesome list for medical imaging agents: radiology agents, pathology agents, segmentation agents, medical VLM agents, self-evolving agents, benchmarks, datasets, tools, and papers.","defaultBranch":"main","topics":["agents","ai-agents","awesome","deep-learning","healthcare","medical-image-analysis","medical-imaging","radiology","trustworth-ai","awesome-list"],"readmeSha":"df5a0a5b4910346e00c28f881dbdcfa8b368cce2"},
 "members": [
 "Nanboy-Ronan/awesome-medical-ai-papers",
 "bowang-lab/MedRAX",
@@ -8,6 +8,7 @@
 "Wangyixinxin/MMedAgent",
 "jinlab-imvr/MedAgent-Pro",
 "SamuelSchmidgall/AgentClinic",
+"miaot-usc/RadOncGym",
 "MIC-DKFZ/LesionAgent",
 "CaoYue2004/CAG-WM",
 "Haitao-Lee/SeedPro",
@@ -22,6 +23,7 @@
 "G14nTDo4/AdaptivePath",
 "bryanwong17/BEACON",
 "winston52/HistoSelect",
+"xy-liang22/EchoMERIT",
 "CMME-Lab/SMILE",
 "Swecamellia/RACA",
 "wulalago/AgentSPL",
@@ -38,6 +40,7 @@
 "arco-group/Multi-Agent-TTA",
 "gml16/rl-medical",
 "thanosvlo/MARL-for-Anatomical-Landmark-Detection",
+"AImageLab-zip/yggdrasil4",
 "MIC-DKFZ/nninteractive-agent",
 "TianyuZhang-hdu/RaMA",
 "znshje/TSegAgent",
@@ -90,7 +93,7 @@
 "ibrarad/radiology-agent-safeguards",
 "Yangxinyee/cxr-vlm-routing",
 "XLIAaron/CRC-Router",
-"Agentic-CliniAI/CounterVHD",
+"TrustClinAI/CounterVHD",
 "UTSA-VIRLab/AgreeOrRight",
 "gersteinlab/MedAgents",
 "MAXNORM8650/MedAgentSim",
@@ -101,6 +104,7 @@
 "G14nTDo4/Awesome-Pathology-Agents"
 ],
 "dropped": [
-["2026-11-22","Tyyds-ai/EndoAgent"]
+["2026-11-22","Tyyds-ai/EndoAgent"],
+["2026-12-06","Agentic-CliniAI/CounterVHD"]
 ]
 }

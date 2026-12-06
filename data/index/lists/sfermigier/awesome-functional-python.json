@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome things related to functional programming in Python.","defaultBranch":"main","topics":["python","awesome","functional-programming"],"readmeSha":"2483e1237ce995938993437e5549faf03d22c518"},
+"meta": {"description":"A curated list of awesome things related to functional programming in Python.","defaultBranch":"main","topics":["python","awesome","functional-programming"],"readmeSha":"acf11bb9d7e7f7715dae1b5669aae0b639f23036"},
 "members": [
 "pytoolz/toolz",
 "more-itertools/more-itertools",
@@ -28,6 +28,7 @@
 "mentalisttraceur/python-compose",
 "MartinBernstorff/iterpy",
 "samedit66/enumerio",
+"kaliv0/pyrio",
 "dry-python/returns",
 "rustedpy/result",
 "MaT1g3R/option",

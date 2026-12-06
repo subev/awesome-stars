@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A list of AI autonomous agents","defaultBranch":"main","topics":["agent","ai","artificial-intelligence","autogpt","autonomous-agents","awesome","babyagi","gpt-4","openai","python"],"readmeSha":"5222fdf5827ab9f57dbaefbac3d5340ea1adc1f8"},
+"meta": {"description":"A list of AI autonomous agents","defaultBranch":"main","topics":["agent","ai","artificial-intelligence","autogpt","autonomous-agents","awesome","babyagi","gpt-4","openai","python"],"readmeSha":"12f7e78d94588ca9245b393aba1c39d1de5821f6"},
 "members": [
 "e2b-dev/awesome-ai-sdks",
 "e2b-dev/E2B",
@@ -99,7 +99,7 @@
 "microsoft/UFO",
 "vanna-ai/vanna",
 "MineDojo/Voyager",
-"Markeljan/web3gpt",
+"markeljan/web3gpt",
 "TheoLvs/westworldjs",
 "TheoLvs/westworld",
 "team-openpm/workgpt",
@@ -116,5 +116,8 @@
 "linyiLYi/street-fighter-ai",
 "dzoba/gptrpg",
 "fjrdomingues/autopilot"
+],
+"dropped": [
+["2026-12-06","Markeljan/web3gpt"]
 ]
 }

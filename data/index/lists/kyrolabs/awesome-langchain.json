@@ -1,5 +1,5 @@
 {
-"meta": {"description":"😎 Awesome list of tools and projects with the awesome LangChain framework","defaultBranch":"main","topics":["ai","awesome","awesome-list","langchain","llm"],"readmeSha":"d86b5e9b39883eafb6b4b7e97c1c7c950e828743"},
+"meta": {"description":"😎 Awesome list of tools and projects with the awesome LangChain framework","defaultBranch":"main","topics":["ai","awesome","awesome-list","langchain","llm"],"readmeSha":"48e3b81bf7b3f8aa89b0e48ce82a67888d00b7d1"},
 "members": [
 "langchain-ai/langchain",
 "langchain-ai/langchainjs",
@@ -57,6 +57,7 @@
 "samugit83/redamon",
 "bytedance/deer-flow",
 "cuga-project/cuga-agent",
+"langchain-ai/design-agent",
 "vercel/ai",
 "zckly/create-t3-turbo-ai",
 "hwchase17/langchain-streamlit-template",
@@ -65,6 +66,7 @@
 "a16z-infra/ai-getting-started",
 "mem0ai/mem0",
 "vstorm-co/full-stack-ai-agent-template",
+"alphasecio/langchain-examples",
 "traceloop/openllmetry",
 "future-agi/traceAI",
 "pixeltable/pixeltable",
@@ -81,6 +83,7 @@
 "AI-Citizen/SolidGPT",
 "Minima-AI-Inc/minima",
 "NameetP/pdfmux",
+"SourceWeft/SourceWeft",
 "eosphoros-ai/DB-GPT",
 "AIGC-Audio/AudioGPT",
 "Future-House/paper-qa",
@@ -160,7 +163,7 @@
 "Ironclad/rivet",
 "promptfoo/promptfoo",
 "Yifan-Song793/RestGPT",
-"LangStream/langstream",
+"datastax-archive/LangStream--langstream",
 "jackmpcollins/magentic",
 "microsoft/autogen",
 "OpenBMB/AgentVerse",
@@ -208,6 +211,7 @@
 ],
 "dropped": [
 ["2026-09-26","QuivrHQ/quivr"],
-["2026-11-14","dust-tt/dust"]
+["2026-11-14","dust-tt/dust"],
+["2026-12-06","LangStream/langstream"]
 ]
 }

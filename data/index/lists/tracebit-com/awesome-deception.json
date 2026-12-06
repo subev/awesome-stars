@@ -1,7 +1,8 @@
 {
-"meta": {"description":"An awesome collection of articles, papers, conferences, guides, and tools relating to deception in cybersecurity.","defaultBranch":"main","topics":["awesome","awesome-list","awesome-lists","cybersecurity","deception","honeypot","honeypots","deception-technology"],"readmeSha":"87cccd4adf2b7a571d1c19ef58063ad202b438ab"},
+"meta": {"description":"An awesome collection of articles, papers, conferences, guides, and tools relating to deception in cybersecurity.","defaultBranch":"main","topics":["awesome","awesome-list","awesome-lists","cybersecurity","deception","honeypot","honeypots","deception-technology"],"readmeSha":"453b1a5d2242040cbf7a00250ecf2ace8d5b1ecc"},
 "members": [
 "paralax/awesome-honeypots",
+"anthropics/honeytokens",
 "SAP/cloud-active-defense",
 "DataDog/HASH",
 "nccgroup/KilledProcessCanary",

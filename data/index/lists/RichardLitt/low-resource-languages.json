@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of resources for the conservation, development, and documentation of low resource (human) languages.","defaultBranch":"main","topics":["endangered-languages","natural-language","language-resources","human-language","natural-language-processing","language-learning","language-documentation","resourced-languages","awesome-list","awesome"],"readmeSha":"9c821b943619508d5f3ed8229025f021ae13a4f5"},
+"meta": {"description":"A curated list of resources for the conservation, development, and documentation of low resource (human) languages.","defaultBranch":"main","topics":["endangered-languages","natural-language","language-resources","human-language","natural-language-processing","language-learning","language-documentation","resourced-languages","awesome-list","awesome"],"readmeSha":"4a63af83724694c1d79d8cd99713691c8543c2e3"},
 "members": [
 "thlorenz/doctoc",
 "apertium/apertium-languages",
@@ -69,6 +69,7 @@
 "recski/HunTag",
 "sillsdev/icu-dotnet",
 "sillsdev/icu4c-svn",
+"ruoyuxie/interpretable_dialect_classifier",
 "sillsdev/ipa-help",
 "kscanne/itweets-geodata",
 "wikimedia/jquery.ime",
@@ -99,6 +100,7 @@
 "paradisec-archive/nabu",
 "NaturalNode/natural",
 "longnow/node-panlex",
+"ruoyuxie/noisy_parallel_data_alignment",
 "comphist/norma",
 "moses-smt/nplm",
 "FieldDB/octothorpe",
@@ -344,6 +346,8 @@
 "amir-zeldes/hausa",
 "FieldDB/hindi-morph",
 "hrafnl/icenlp",
+"paydadosh/ingush-frequency",
+"paydadosh/paydadosh-mcp",
 "cmesher/InuktitutAlignerData",
 "LowResourceLanguages/InuktitutComputing",
 "kscanne/aimsigh",

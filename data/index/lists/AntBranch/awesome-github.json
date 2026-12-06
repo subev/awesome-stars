@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome GitHub guides, articles, sites, tools, projects and resources.  收集这个列表，只是为了更好地使用GitHub,欢迎提交pr和issue。","defaultBranch":"master","topics":["github","awesome-github","git","github-rank","github-card","github-stars","github-pages","gitbook","github-api","travis-ci"],"readmeSha":"65f54d9b7e1a4219b3ef1b821405eee54a80d785"},
+"meta": {"description":"A curated list of awesome GitHub guides, articles, sites, tools, projects and resources.  收集这个列表，只是为了更好地使用GitHub,欢迎提交pr和issue。","defaultBranch":"master","topics":["github","awesome-github","git","github-rank","github-card","github-stars","github-pages","gitbook","github-api","travis-ci"],"readmeSha":"d48c1375e63af9f1ba2f251d0db9ea77c5adbc2b"},
 "members": [
 "waylau/github-help",
 "tiimgreen/github-cheat-sheet",
@@ -192,7 +192,9 @@
 "stefanbuck/awesome-browser-extensions-for-github",
 "devspace/awesome-github-templates",
 "Kikobeats/awesome-github",
-"planetjekyll/awesome-jekyll",
-"sulfureux/make-color-for-profile-rightside"
+"planetjekyll/awesome-jekyll"
+],
+"dropped": [
+["2026-12-06","sulfureux/make-color-for-profile-rightside"]
 ]
 }

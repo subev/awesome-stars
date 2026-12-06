@@ -1,5 +1,5 @@
 {
-"meta": {"description":"The usual list of links to interesting resources for Google Apps Script","defaultBranch":"master","topics":["google-apps-script","lists","gas","snippets","awesome-list","google-appsscript","awesome-lists"],"readmeSha":"ce4ff4f22181e90ecc0118c4b0e6504174d57fd7"},
+"meta": {"description":"The usual list of links to interesting resources for Google Apps Script","defaultBranch":"master","topics":["google-apps-script","lists","gas","snippets","awesome-list","google-appsscript","awesome-lists"],"readmeSha":"afd5da9aef05f3e4280c99d892b72fae1005c90b"},
 "members": [
 "jc324x/google-apps-script-cheat-sheet",
 "oshliaer/google-apps-script-snippets",
@@ -70,7 +70,7 @@
 "classroomtechtools/ObjectStore",
 "yinonavraham/GoogleAppsScripts",
 "tanaikech/ProcessApp",
-"MaksymStoianov/apps-script-utils",
+"bootgs/utils",
 "scriptit-fr/GenAIApp",
 "Spencer-Easton/Apps-Script-htmlparser2-library",
 "tani/cheeriogs",
@@ -99,6 +99,7 @@
 "gauravgrover95/woocommerce-smartsheets",
 "sajacy/google-sheets-what-if-analysis",
 "zmandel/timeline-jira-google-sheets",
+"combsmith/google-app-scripts",
 "scrthq/GoogleAppsScriptSheetMQ",
 "JZL/Facebook-bot-Google-Apps-Script",
 "william-reed/GroupMe-Bots-With-Google-Apps-Script",
@@ -115,6 +116,7 @@
 "peterherrmann/BetterLog",
 "andrewroberts/BBLog",
 "benlcollins/apps_script_apis",
+"bulldo-gs/apps-script-snippets",
 "rgertenbach/Reshape",
 "Spencer-Easton/Apps-Script-Gmail-Push-Notifications-v2",
 "ahochsteger/gmail-processor",
@@ -132,5 +134,8 @@
 "andrewroberts/Assert",
 "sudtanj/AutoSteamGifts",
 "bkper/bkper-gs"
+],
+"dropped": [
+["2026-12-06","MaksymStoianov/apps-script-utils"]
 ]
 }

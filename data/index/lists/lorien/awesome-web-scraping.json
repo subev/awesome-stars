@@ -1,5 +1,5 @@
 {
-"meta": {"description":"List of libraries, tools and APIs for web scraping and data processing.","defaultBranch":"master","topics":["web-scraping","captcha-bypass","captcha-recaptcha","crawling","crawling-framework","crawling-python","crawling-tool","scraping","scraping-framework","scraping-python"],"readmeSha":"e8a9f08d04223e244798512eba785e43c9dce228"},
+"meta": {"description":"List of libraries, tools and APIs for web scraping and data processing.","defaultBranch":"master","topics":["web-scraping","crawling","crawling-framework","crawling-python","crawling-tool","scraping","scraping-framework","scraping-python","scraping-tool","webscraping"],"readmeSha":"8ea93bd2557ce64fbc07c4d7bc4c8c78017b4942"},
 "members": [
 "lorien/awesome-web-scraping",
 "dhamaniasad/HeadlessBrowsers",

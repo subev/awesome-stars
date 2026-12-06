@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Community-curated list of software packages and data resources for single-cell, including RNA-seq, ATAC-seq, etc.","defaultBranch":"master","topics":["rna-seq-data","gene-expression","scrna-seq-data","bioinformatics","awesome-list","dimensionality-reduction","atac-seq","cell-differentiation","python","clustering"],"readmeSha":"b33560ee31a83f6eb53ad3ada653fe657a2d00fa"},
+"meta": {"description":"Community-curated list of software packages and data resources for single-cell, including RNA-seq, ATAC-seq, etc.","defaultBranch":"master","topics":["rna-seq-data","gene-expression","scrna-seq-data","bioinformatics","awesome-list","dimensionality-reduction","atac-seq","cell-differentiation","python","clustering"],"readmeSha":"ca04945e963e242a99d007dd9242db614e562da7"},
 "members": [
 "COMBINE-lab/alevin-fry",
 "YeoLab/anchor",
@@ -344,6 +344,7 @@
 "maximilianh/cellBrowser",
 "mohanbolisetty/CellView",
 "hms-dbmi/dseqr",
+"theluckystrike/mygene-human-genomics-mcp",
 "Single-Cell-Genomics-Group-CNAG-CRG/Tumor-Immune-Cell-Atlas",
 "nlawlor/V-SVA",
 "KirstLab/asc_seurat",

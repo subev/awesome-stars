@@ -1,5 +1,5 @@
 {
-"meta": {"description":"The curated hub for migrating to Rust and eliminating memory-safety vulnerabilities: AI-assisted rewrites, C2Rust case studies, production adoptions at scale, interop tooling, and the evidence behind it. Originally based on malisper/awesome-ai-rust-rewrites (CC0).","defaultBranch":"main","topics":["awesome","awesome-list","c2rust","memory-safety","migration","rust","security"],"readmeSha":"b2657f8dc10cd1005454487e72a88bc4882ef32c"},
+"meta": {"description":"The curated hub for migrating to Rust and eliminating memory-safety vulnerabilities: AI-assisted rewrites, C2Rust case studies, production adoptions at scale, interop tooling, and the evidence behind it. Originally based on malisper/awesome-ai-rust-rewrites (CC0).","defaultBranch":"main","topics":["awesome","awesome-list","c2rust","memory-safety","migration","rust","security"],"readmeSha":"d7bb8636666d2424ffef6e295e1f621600b964b7"},
 "members": [
 "oven-sh/bun",
 "gitbutlerapp/grit",
@@ -17,6 +17,7 @@
 "Skyvern-AI/rustwright",
 "tursodatabase/turso",
 "signalapp/libsignal",
+"openai/codex",
 "astral-sh/ty",
 "astral-sh/uv",
 "astral-sh/ruff",

@@ -1,10 +1,14 @@
 {
-"meta": {"description":"A collection of useful link and tool for Sega #Dreamcast development","defaultBranch":"master","topics":[],"readmeSha":"bfde6c4e5382f3205a52786b92203d21a7f0c470"},
+"meta": {"description":"A collection of useful link and tool for Sega #Dreamcast development","defaultBranch":"master","topics":[],"readmeSha":"c3dc3e837499a01fbd6b01a433e81fa003bff961"},
 "members": [
 "dreamcastdevs/dreamcast_tutorial",
 "ClassiCube/ClassiCube",
 "mrneo240/sm64-port",
 "raycasted/fnf-raylib",
+"BrianBGamblin/devilutionx-dreamcast-ultimate",
+"BrianBGamblin/resident-evil-dreamcast-edition",
+"ecruells/resident-evil-pc-decomp",
+"BrianBGamblin/golden-axe-revenge-of-death-adder-dreamcast",
 "DC-SWAT/DreamShell",
 "ArtemioUrbina/240pTestSuite",
 "pcercuei/bloom",
@@ -33,10 +37,13 @@
 "Candle-Electric/Monaco_GP",
 "Dreamcast-Projects/libfatfs",
 "CaptainDreamcast/prism",
-"KallistiOS/dcload-ip",
+"sizious/dcload-ip",
 "Protofall/Homebrew-Tests",
 "OrangeFox86/DreamPicoPort",
 "mackieks/MaplePad",
 "Xerxes3rd/libmaple"
+],
+"dropped": [
+["2026-12-06","KallistiOS/dcload-ip"]
 ]
 }

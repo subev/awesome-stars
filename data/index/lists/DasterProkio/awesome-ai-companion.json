@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Open-source AI companions, desktop pets, long-term memory & proactive chat. 人机恋开源项目大全。让你的家机能够脱离官端自主存在，拥有记忆和主动性。","defaultBranch":"main","topics":["ai-agents","ai-companion","awesome-list","chatbot","llm","memory","open-source","self-hosted","virtual-companion","awesome"],"readmeSha":"e8a7a51e12c50123b9f2677ecd4e6d0c19d36f1a"},
+"meta": {"description":"Open-source AI companions, desktop pets, long-term memory & proactive chat. 人机恋开源项目大全。让你的家机能够脱离官端自主存在，拥有记忆和主动性。","defaultBranch":"main","topics":["ai-agents","ai-companion","awesome-list","chatbot","llm","memory","open-source","self-hosted","virtual-companion","awesome"],"readmeSha":"20653970dd1a05c71b182819e7f39671116bdddc"},
 "members": [
 "sindresorhus/awesome",
 "rikkahub/rikkahub",
@@ -96,6 +96,7 @@
 "LucieEveille/kiwi-mem",
 "garan0613/pawwake",
 "Dataojitori/nocturne_memory",
+"Dataojitori/horon",
 "Qizhan7/imprint-memory",
 "lxfight-s-Astrbot-Plugins/astrbot_plugin_livingmemory",
 "NickCharlie/astrbot_plugin_self_learning",
@@ -103,7 +104,7 @@
 "ceniran/moraine-home",
 "VITASID57/dudulove-memory",
 "VictorTaelin/OptMem",
-"vectorize-io/hindsight",
+"hindsightai/hindsight",
 "A1batr055/Drivesoid",
 "tianyupaipai-cmd/xinchao-nian",
 "CyberSealNull/chord-affect-anchors",
@@ -263,6 +264,7 @@
 ["2026-11-07","winter-bit-cry/YSClaude"],
 ["2026-11-07","wusaki0723/Aelios"],
 ["2026-11-29","xiflow0328/context-slim"],
-["2026-11-29","xiflow0328/output-guard"]
+["2026-11-29","xiflow0328/output-guard"],
+["2026-12-06","vectorize-io/hindsight"]
 ]
 }

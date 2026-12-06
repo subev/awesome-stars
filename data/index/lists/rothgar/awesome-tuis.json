@@ -1,5 +1,5 @@
 {
-"meta": {"description":"List of projects that provide terminal user interfaces","defaultBranch":"main","topics":[],"readmeSha":"0b5466adf22db89662c82bca28eb74c28a2c0eab"},
+"meta": {"description":"List of projects that provide terminal user interfaces","defaultBranch":"main","topics":[],"readmeSha":"21d6574603fabb3122c000d68241c671d1a46919"},
 "members": [
 "tetsuo-ai/agenc-core",
 "asheshgoplani/agent-deck",
@@ -18,6 +18,7 @@
 "Mattbusel/llm-cost-dashboard",
 "reyamira/models",
 "RAHUL-DevelopeRR/neuron-v2",
+"dmae97/omk",
 "anomalyco/opencode",
 "Quality-Max/qmax-code",
 "Detrol/quorum-cli",
@@ -157,6 +158,7 @@
 "tconbeer/harlequin",
 "wcampbell0x2a/heretek",
 "noahgorstein/jqp",
+"karlssonsimon/lazyaz",
 "jesseduffield/lazygit",
 "Lifailon/lazyjournal",
 "rshelekhov/lazymake",
@@ -204,7 +206,7 @@
 "thebsdbox/vctui",
 "braheezy/violet",
 "BryanCE/wikit",
-"kanywst/y509",
+"dyokto/y509",
 "yetidevworks/ygrep",
 "vandot/zlodev",
 "darksworm/argonaut",
@@ -290,7 +292,7 @@
 "WPTK/bell-system-sim",
 "jifunks/botany",
 "ilyakurdyukov/brickgame-4bit",
-"tmewett/BrogueCE",
+"BrogueCE/BrogueCE",
 "Mattbusel/chaos-rpg",
 "thomas-mauran/chess-tui",
 "trb346/cli-chess",
@@ -634,6 +636,7 @@
 "mfontanini/presenterm",
 "napisani/procmux",
 "h-sifat/productivity-timer",
+"zhh2001/rote",
 "andmarti1424/sc-im",
 "zaphar/sheetsui",
 "maaslalani/slides",
@@ -732,6 +735,8 @@
 ["2026-11-29","wolfpld/vv"],
 ["2026-11-29","hanebox/ekphos"],
 ["2026-11-29","mrusme/canard"],
-["2026-11-29","mrusme/journalist"]
+["2026-11-29","mrusme/journalist"],
+["2026-12-06","kanywst/y509"],
+["2026-12-06","tmewett/BrogueCE"]
 ]
 }

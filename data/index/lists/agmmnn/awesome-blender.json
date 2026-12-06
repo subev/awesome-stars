@@ -1,8 +1,7 @@
 {
-"meta": {"description":"🪐 A curated list of awesome Blender add-ons, AI/MCP tools, tutorials, and 3D resources.","defaultBranch":"master","topics":["blender","awesome","awesome-list","blender-addon","3d","list","3d-models","blender-extension","blender3d","gamedev"],"readmeSha":"cf88f391f29f09997afbd2e753eceac55d604bb7"},
+"meta": {"description":"🪐 A curated list of awesome Blender add-ons, AI/MCP tools, tutorials, and 3D resources.","defaultBranch":"master","topics":["blender","awesome","awesome-list","blender-addon","3d","list","3d-models","blender-extension","blender3d","gamedev"],"readmeSha":"b2b394cf54655a85f9dea28c2f6fe0b2678a0ac6"},
 "members": [
-"apekshik/anymachine",
-"patch-gg/anymove",
+"gokayfem/glsl-studies",
 "maxivz/interactivetoolsblender",
 "Dangry98/PolyQuilt-for-Blender-4.0",
 "perarnia/fSpy-Blender",
@@ -114,6 +113,7 @@
 "EL4CTEO/blender-skills",
 "jangtrinh/design-os-3d-blender",
 "apekshik/anyscene",
+"apekshik/anymachine",
 "Justin-sky/ai-art-engine",
 "rtmandreyev/construct",
 "Mixar-AI/mixar-app",
@@ -137,6 +137,7 @@
 "Tencent-Hunyuan/Hunyuan3D-2.1",
 "sakalond/ComfyUI-LATO2",
 "Bingeljell/image-to-3dlab",
+"patch-gg/anymove",
 "patch-gg/trompe",
 "wrong-nebula/potemkin3D",
 "carson-katri/dream-textures",
