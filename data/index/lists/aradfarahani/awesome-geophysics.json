@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Awesome Geophysics is a community-curated resource offering essential tools, datasets, and educational materials for geophysical exploration. It’s designed to empower students, researchers, and professionals to analyze data, model Earth processes, and stay connected with the latest industry trends.","defaultBranch":"main","topics":["geoelectrics","geophysics","gravitomagnetism","magnetometer","seismic","seismology","awesome","awesome-list","gpr","ground-penetrating-radar"],"readmeSha":"c76ba6d07e285aeafb2662587339bd56871fbab5"},
+"meta": {"description":"Awesome Geophysics is a community-curated resource offering essential tools, datasets, and educational materials for geophysical exploration. It’s designed to empower students, researchers, and professionals to analyze data, model Earth processes, and stay connected with the latest industry trends.","defaultBranch":"main","topics":["geoelectrics","geophysics","gravitomagnetism","magnetometer","seismic","seismology","awesome","awesome-list","gpr","ground-penetrating-radar"],"readmeSha":"6d384db9c1a36c337bcee235c4533ef19c99a3be"},
 "members": [
 "sindresorhus/awesome",
 "whamlyn/auralib",
@@ -43,6 +43,7 @@
 "subsurface4d/SWIT",
 "jpvantassel/swprocess",
 "sede-open/synthoseis",
+"theluckystrike/usgs-earthquakes-water-hazards-mcp",
 "team-ocean/veros",
 "DIG-Kaust/Seismology",
 "daniel-koehn/Theory-of-seismic-waves-II",

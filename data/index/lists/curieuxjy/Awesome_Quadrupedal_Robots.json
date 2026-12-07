@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Awesome Quadrupedal Robots","defaultBranch":"main","topics":["awesome","awesome-list","quadruped","quadruped-robot","quadruped-robots"],"readmeSha":"d734cd175a40834ce14a8e3520d2f5f08a9e39f0"},
+"meta": {"description":"Awesome Quadrupedal Robots","defaultBranch":"main","topics":["awesome","awesome-list","quadruped","quadruped-robot","quadruped-robots"],"readmeSha":"ec21089159dc29ee499ed85018c47ca033288669"},
 "members": [
 "sindresorhus/awesome",
 "Greg-Aster/Ainekio-bot",
@@ -65,6 +65,7 @@
 "unitreerobotics/unitree_mujoco",
 "unitreerobotics/unitree_sdk2",
 "unitreerobotics/unitree_sdk2_python",
+"zbrteamo/unitree-sdk2-dds-doctor",
 "darshmenon/quadruped-robotics-stack",
 "Argo-Robot/quadrupeds_locomotion",
 "lupinjia/LeggedGym-Ex",
@@ -210,6 +211,7 @@
 "podgorki/TANGO",
 "leggedrobotics/unity_ros_teleoperation",
 "leggedrobotics/radiance_field_ros",
+"fendouai/awesome-embodied-ai",
 "jonyzhang2023/awesome-humanoid-learning",
 "yanming03/awesome-humanoid-manipulation",
 "BDX-R/BDX-R-IsaacLab",

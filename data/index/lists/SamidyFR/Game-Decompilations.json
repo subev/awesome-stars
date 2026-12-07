@@ -1,9 +1,8 @@
 {
-"meta": {"description":"List of Game Decompilations i could gather from around the internet.","defaultBranch":"main","topics":["awesome-list","game-decompilation","game-decomps","games","list","megathread","decompilations","game-decompilations"],"readmeSha":"2572dff52297838d8fbb1fb78e79410424425f2b"},
+"meta": {"description":"List of Game Decompilations i could gather from around the internet.","defaultBranch":"main","topics":["awesome-list","game-decompilation","game-decomps","games","list","megathread","decompilations","game-decompilations"],"readmeSha":"d97931dc15ea07157276dc4fa292a6e075b2f9ee"},
 "members": [
 "x86matthew/Playable3DMaze",
 "ToolAssisted-run/Open4DBoxing",
-"sal063/AC6_recomp",
 "Eebit/aw2bhr",
 "LLONSIT/AeroGauge",
 "Llamaware/age-of-speed2",
@@ -97,7 +96,6 @@
 "Rinnegatamante/Crash-Team-Racing-High-Octane",
 "CTR-tools/CTR-ModSDK",
 "consolesplayingconsoles/crazy-taxi-decomp",
-"LimitedStopSoftware/Creatures-2-Decompilation",
 "banteg/crimson",
 "Xeeynamo/croc",
 "crystalisdisassembly/crystalisdisassembly",
@@ -150,6 +148,7 @@
 "NiyaDev/DWM",
 "nmikstas/dragon-warrior-disassembly",
 "cScarletter/Drakan-The-Ancient-Gates-Decompilation-",
+"CipherForgex/Native-Windows-x64-port-DRIVER",
 "OpenDriver2/REDRIVER2",
 "TheFlyingFoool/DuckGameRebuilt",
 "NBlood/Duke64-RE",
@@ -691,6 +690,8 @@
 ["2026-11-08","bluisblu/pvz"],
 ["2026-11-15","adamcolquhoun/Creatures-2-Decompilation"],
 ["2026-11-29","evaa-01/adam"],
-["2026-11-29","noema-lands/power-strike-teardown"]
+["2026-11-29","noema-lands/power-strike-teardown"],
+["2026-12-07","sal063/AC6_recomp"],
+["2026-12-07","LimitedStopSoftware/Creatures-2-Decompilation"]
 ]
 }

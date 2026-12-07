@@ -1,5 +1,5 @@
 {
-"meta": {"description":"🎁 A collection of utilities for LeRobot.","defaultBranch":"main","topics":["openx","rlds","robomind","utils","agibot","robotics","lerobot","awesome","libero","robocasa"],"readmeSha":"b196ab8fdb1b03ad76a257bf0fb6b01c16bd2af7"},
+"meta": {"description":"🎁 A collection of utilities for LeRobot.","defaultBranch":"main","topics":["openx","rlds","robomind","utils","agibot","robotics","lerobot","awesome","libero","robocasa"],"readmeSha":"ab32860bcb8a59e994a3ef0b3057536bdc4896f5"},
 "members": [
 "huggingface/lerobot",
 "EO-Robotics/EO1",
@@ -38,6 +38,7 @@
 "RoboticsData/score_lerobot_episodes",
 "masato-ka/lero",
 "huggingface/lerobot-dataset-visualizer",
+"KalanosAI/kalanos",
 "noteflowai/robot-reel",
 "liorbenhorin/lerobot_so101_teleop",
 "fracapuano/robot-learning-tutorial",

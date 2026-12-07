@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Mutation testing resources: how to make better code by introducing bugs","defaultBranch":"main","topics":["mutation-testing","mutation-analysis","awesome","awesome-list"],"readmeSha":"90f9ff205b92ab5ba19ee9e1a7eeb6ae58028d6f"},
+"meta": {"description":"Mutation testing resources: how to make better code by introducing bugs","defaultBranch":"main","topics":["mutation-testing","mutation-analysis","awesome","awesome-list"],"readmeSha":"d9d3f8f1ba933332b81cc0c8b5d14401b7901348"},
 "members": [
 "kaiyuanw/MuAlloy",
 "gpetiot/Frama-C-Mutation",
@@ -31,10 +31,12 @@
 "stryker-mutator/stryker-js",
 "T4LEL/testtruth",
 "ofri-peretz/burgee",
+"azat-io/mootant",
 "JosueMolinaMorales/mutant-kraken",
 "anschnapp/mutflow",
 "sixty-north/cosmic-ray",
 "boxed/mutmut",
+"gal-a/qikly",
 "PRL-PRG/mutator",
 "jakubsob/muttest",
 "mbj/mutant",
@@ -62,6 +64,7 @@
 "keyboardsamurai/mutagate",
 "clean99/delivery-verifier",
 "connabyss/bite",
+"luckystore1/mutantgate",
 "nicojs/presentations",
 "mbj/developers-bicycles",
 "hcoles/slides",

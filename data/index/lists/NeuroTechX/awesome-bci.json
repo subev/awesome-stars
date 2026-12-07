@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Curated Collection of BCI resources","defaultBranch":"master","topics":[],"readmeSha":"66dacea6e0c6a727134911927d8cdce240c7b35e"},
+"meta": {"description":"Curated Collection of BCI resources","defaultBranch":"master","topics":["neurotechx"],"readmeSha":"f65d99ef8b06f7d8fc53d6297dd2f997caa7dd4c"},
 "members": [
 "sindresorhus/awesome",
 "adam-p/markdown-here",
@@ -32,7 +32,6 @@
 "sccn/labstreaminglayer",
 "shiva16/Adam-EEG",
 "carlos-lorenzo/neurodaq",
-"OpenEIT/EIT_EE",
 "meagmohit/EEG-Datasets",
 "NeuroTechX/bci-workshop",
 "shrut10/intentlab-bci",
@@ -44,6 +43,7 @@
 "okbalefthanded/awesome-bci-reviews"
 ],
 "dropped": [
-["2026-11-15","nmc-costa/neuroprime"]
+["2026-11-15","nmc-costa/neuroprime"],
+["2026-12-07","OpenEIT/EIT_EE"]
 ]
 }

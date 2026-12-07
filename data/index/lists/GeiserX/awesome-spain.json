@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Una selección de software open source que da soporte específico a España","defaultBranch":"main","topics":["awesome-list","curated-list","espana","spain","aeat","autofirma","catastro","datos-abiertos","facturacion","open-data"],"readmeSha":"e5077c297cc66ab374b11d3ab2d6015cf11e0289"},
+"meta": {"description":"Una selección de software open source que da soporte específico a España","defaultBranch":"main","topics":["awesome-list","curated-list","espana","spain","aeat","autofirma","catastro","datos-abiertos","facturacion","open-data"],"readmeSha":"40e3e2152a970bb27bf9dca6d44061f59625dc05"},
 "members": [
 "geomatico/qgis-sigpac",
 "dan96ct/sigpac-client",

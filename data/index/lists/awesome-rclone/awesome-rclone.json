@@ -1,5 +1,5 @@
 {
-"meta": {"description":"The awesome list for everything rclone.","defaultBranch":"main","topics":["awesome","awesome-list","rclone"],"readmeSha":"b07d2e11ed041955b0e8a22668166bf1e057024d"},
+"meta": {"description":"The awesome list for everything rclone.","defaultBranch":"main","topics":["awesome","awesome-list","rclone"],"readmeSha":"e11dbf93b577e47aa17b8a7b3e7f53a1450c4a86"},
 "members": [
 "rclone/rclone",
 "rclone/rclone-ui",

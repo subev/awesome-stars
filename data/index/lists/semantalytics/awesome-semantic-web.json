@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of various semantic web and linked data resources.","defaultBranch":"master","topics":["semantic-web","sparql","owl","rdf","r2rml","awesome","awesome-list"],"readmeSha":"2a9fc4fa23911ebda2f969a9d3a5ecbdc3ac838c"},
+"meta": {"description":"A curated list of various semantic web and linked data resources.","defaultBranch":"master","topics":["semantic-web","sparql","owl","rdf","r2rml","awesome","awesome-list"],"readmeSha":"1879d53bd351eb32bdc08c56bdd3e24f9f3d7a7c"},
 "members": [
 "rollxx/manchester-syntax-owl2",
 "ontola/hextuples",
@@ -186,6 +186,7 @@
 "sparql-generate/sparql-generate",
 "SPARQL-Anything/sparql.anything",
 "cefriel/mapping-template",
+"NeverBlink-OSS/ohi",
 "smiy/orderedlistonto",
 "daedafusion/cyber-ontology",
 "ewilderj/doap",

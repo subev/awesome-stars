@@ -1,5 +1,5 @@
 {
-"meta": {"description":"curated list of projects with raspberry pi","defaultBranch":"master","topics":["raspberry-pi","3d-printing","kubernetes","cluster","energy"],"readmeSha":"e0026bacb494935590a3dc13a990feef7166f101"},
+"meta": {"description":"curated list of projects with raspberry pi","defaultBranch":"master","topics":["raspberry-pi","3d-printing","kubernetes","cluster","energy"],"readmeSha":"5bddac66f6e8278bbacfc1d8be2a7f024a9931e7"},
 "members": [
 "LorenzoRogai/RaspberryRemoteControl",
 "gajjartejas/PiGo",
@@ -76,6 +76,7 @@
 "davidferguson/pibakery",
 "initialstate/pi-process-dashboard",
 "WiringPi/WiringPi",
+"jizzzzz/PiRemote",
 "GeiserX/PiSpot-Watch",
 "Manoj-nathwani/raspberry-pi-timelapse-camera"
 ]

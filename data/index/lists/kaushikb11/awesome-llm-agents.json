@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome LLM agents frameworks.","defaultBranch":"main","topics":["agents","langchain","llm"],"readmeSha":"3623e5252e6ad0b75d8998f3fbd0e5b207df35af"},
+"meta": {"description":"A curated list of awesome LLM agents frameworks.","defaultBranch":"main","topics":["agents","langchain","llm"],"readmeSha":"926f87a114b6b11bf47693e9f28dedfb7fbe219b"},
 "members": [
 "sindresorhus/awesome",
 "openclaw/openclaw",
@@ -13,8 +13,8 @@
 "aden-hive/hive",
 "accomplish-ai/coworker",
 "Upsonic/Upsonic",
-"Eigenwise/atomic-agents",
 "rlaope/oh-my-hermes",
+"Eigenwise/atomic-agents",
 "the-open-agent/openagent",
 "ag2ai/ag2",
 "Josh-XT/AGiXT",
@@ -69,7 +69,7 @@
 "heymrun/heym",
 "run-llama/llama_index",
 "deepset-ai/haystack",
-"vectorize-io/hindsight",
+"hindsightai/hindsight",
 "caura-ai/caura",
 "xuiltul/animaworks",
 "omega-memory/omega-memory",
@@ -87,8 +87,8 @@
 "ASCIT31/Dark-Moon",
 "RobotecAI/rai",
 "SureScaleAI/cleverbee",
-"Text2SqlAgent/text2sql-framework",
 "wq19901103wq/wechat-mac-rpa",
+"Text2SqlAgent/text2sql-framework",
 "Liu-Hy/GenoMAS",
 "WayneJin0918/Omni-Rewriter",
 "shmlkv/dna-claude-analysis",
@@ -114,6 +114,7 @@
 "dropped": [
 ["2026-08-29","EvoAgentX/EvoAgentX"],
 ["2026-09-12","Perseus-Computing-LLC/perseus"],
-["2026-11-15","sagiyaacoby/TeamHero"]
+["2026-11-15","sagiyaacoby/TeamHero"],
+["2026-12-07","vectorize-io/hindsight"]
 ]
 }

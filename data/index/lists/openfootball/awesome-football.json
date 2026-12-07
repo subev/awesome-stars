@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A collection of awesome football (national teams, clubs, match schedules, players, stadiums, etc.) datasets","defaultBranch":"master","topics":[],"readmeSha":"ecde4d031c090c21e1e9e8001fa2e309496e65c7"},
+"meta": {"description":"A collection of awesome football (national teams, clubs, match schedules, players, stadiums, etc.) datasets","defaultBranch":"master","topics":[],"readmeSha":"4ed9a2f4c87fe024b54d27f278a26d3276161a5c"},
 "members": [
 "planetopendata/awesome-world",
 "openfootball/awesome-football",
@@ -28,6 +28,7 @@
 "llimllib/soccerdata",
 "phuongfi91/sport_db.Football",
 "orlandoaleman/FootballAppResources",
+"ponkratenkodenis-dot/sports-data-platform-python-examples",
 "openfootball/sandbox",
 "henrypoydar/worldcup-2014",
 "jameswilliamiii/world_cup_cli",

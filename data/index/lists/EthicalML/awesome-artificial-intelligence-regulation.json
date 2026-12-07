@@ -1,5 +1,5 @@
 {
-"meta": {"description":"This repository aims to map the ecosystem of artificial intelligence guidelines, principles, codes of ethics, standards, regulation and beyond.","defaultBranch":"master","topics":["ethics-frameworks","machine-learning","data-protection","principles","regulation","institute-for-ethical-ai","ethical-ai","ai-ethics","data-ethics","privacy"],"readmeSha":"73a2a62be245be087b958b56f1a026c8011f9744"},
+"meta": {"description":"This repository aims to map the ecosystem of artificial intelligence guidelines, principles, codes of ethics, standards, regulation and beyond.","defaultBranch":"master","topics":["ethics-frameworks","machine-learning","data-protection","principles","regulation","institute-for-ethical-ai","ethical-ai","ai-ethics","data-ethics","privacy"],"readmeSha":"28207682ae9c6757eee0677d0e0572649738f377"},
 "members": [
 "sindresorhus/awesome",
 "EthicalML/awesome-artificial-intelligence-regulation",
@@ -18,6 +18,7 @@
 "Myr-Aya/darr-deployer-ai-risk-register",
 "michalszymanski-ai/ai-regulation-deadlines",
 "adhit-r/fairmind",
+"theluckystrike/federal-register-regulations-mcp",
 "OpenEthicsAI/OEDP",
 "OpenEthicsAI/OEL",
 "Continuum-AI-Corp/Orca-AI-Incident-Archive",

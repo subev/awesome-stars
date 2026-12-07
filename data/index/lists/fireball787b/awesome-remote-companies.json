@@ -1,7 +1,9 @@
 {
-"meta": {"description":"Awesome remote companies with values and work-life balance culture","defaultBranch":"main","topics":[],"readmeSha":"f96506b87c74820a3242417f92357af3cc659cc8"},
+"meta": {"description":"Awesome remote companies with values and work-life balance culture","defaultBranch":"main","topics":[],"readmeSha":"2514ea36700afdda13f4bcb7687350af0cbab502"},
 "members": [
 "sindresorhus/awesome",
-"MarsBased/handbook"
+"MarsBased/handbook",
+"ParseForge/latam-software-engineer-salary-dataset-2026",
+"Tivrin/awesome-direct-career-portals"
 ]
 }

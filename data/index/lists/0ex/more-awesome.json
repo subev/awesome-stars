@@ -1,5 +1,5 @@
 {
-"meta": {"description":"An extensive list of \"awesome\" lists to help you find resources and starting points on every topic.","defaultBranch":"main","topics":["awesome","awesome-list","lists","resources"],"readmeSha":"d53193d500d45d58b3309e83c080d85e18715f8e"},
+"meta": {"description":"An extensive list of \"awesome\" lists to help you find resources and starting points on every topic.","defaultBranch":"main","topics":["awesome","awesome-list","lists","resources"],"readmeSha":"8f5642068c63ad889a56a5370536e809f7df339b"},
 "members": [
 "bayandin/awesome-awesomeness",
 "emijrp/awesome-awesome",
@@ -47,7 +47,6 @@
 "dreispt/awesome-odoo",
 "JesseTG/awesome-qt",
 "thibmaek/awesome-raspberry-pi",
-"fkromer/awesome-ros2",
 "vitalets/awesome-smart-tv",
 "justjavac/wechat-miniapp-radar",
 "fritx/awesome-wechat",
@@ -81,7 +80,6 @@
 "nix-community/awesome-nix",
 "rjoydip/awesome-snapcraft",
 "sirredbeard/awesome-unix",
-"fkromer/awesome-yocto-project",
 "balintkissdev/awesome-dos",
 "quozd/awesome-dotnet",
 "mehdihadeli/awesome-dotnet-core-education",
@@ -566,6 +564,7 @@
 "hkirat/awesome-chess",
 "tobiasvl/awesome-chip-8",
 "ConstructCommunity/awesome-construct",
+"bestdailygames/bestdailygames",
 "jacc/awesome-discord",
 "mhxion/awesome-discord-communities",
 "Strift/awesome-esports",
@@ -711,6 +710,7 @@
 "Jolg42/awesome-typography",
 "johnjago/awesome-uncopyright",
 "mfkl/awesome-vlc",
+"grades2018/awesome-worldbuilding-lore-tools",
 "sfischer13/awesome-guitar",
 "olilarkin/awesome-musicdsp",
 "noteflakes/awesome-music",
@@ -836,6 +836,7 @@
 "joamatab/awesome_photonics",
 "beardicus/awesome-plotters",
 "kyleterry/awesome-radio",
+"fendouai/awesome-embodied-ai",
 "andrewda/awesome-frc",
 "Ly0n/awesome-robotic-tooling",
 "kiloreux/awesome-robotics",
@@ -1018,7 +1019,7 @@
 "iJackUA/awesome-yii",
 "luvit/awesome-luvit",
 "hitenpratap/awesome-grails",
-"mrsinguyen/awesome-drupal",
+"tiensixyz/awesome-drupal",
 "mishbahr/awesome-django-cms",
 "serradura/awesome-activeadmin",
 "KittyGiraudel/awesome-sass",
@@ -1166,6 +1167,9 @@
 ],
 "dropped": [
 ["2026-10-25","godotengine/awesome-godot"],
-["2026-11-01","matter-labs/awesome-zero-knowledge-proofs"]
+["2026-11-01","matter-labs/awesome-zero-knowledge-proofs"],
+["2026-12-07","fkromer/awesome-ros2"],
+["2026-12-07","fkromer/awesome-yocto-project"],
+["2026-12-07","mrsinguyen/awesome-drupal"]
 ]
 }
