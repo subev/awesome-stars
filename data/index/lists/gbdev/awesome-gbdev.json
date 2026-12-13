@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of Game Boy development resources such as tools, docs, emulators, related projects and open-source ROMs.","defaultBranch":"master","topics":["gameboy","gameboy-emulator","documentation","retrogaming","nintendo","dmg","gameboy-color-emulator","resources","tools","awesome-list"],"readmeSha":"419a620e93c2e34e20a5950c9b69bc50ec380ae7"},
+"meta": {"description":"A curated list of Game Boy development resources such as tools, docs, emulators, related projects and open-source ROMs.","defaultBranch":"master","topics":["gameboy","gameboy-emulator","documentation","retrogaming","nintendo","dmg","gameboy-color-emulator","resources","tools","awesome-list"],"readmeSha":"e8f906fae0c6e2a02d27fbaf2a70cb796ee17249"},
 "members": [
 "sindresorhus/awesome",
 "gbadev-org/awesome-gbadev",
@@ -30,6 +30,7 @@
 "gbdk-2020/gbdk-2020",
 "mrombout/gbdk_playground",
 "llvm-z80/llvm-z80",
+"z88dk/z88dk",
 "wiz-lang/wiz",
 "ams-hackers/gbforth",
 "BonsaiDen/gbasm",
@@ -42,6 +43,8 @@
 "binji/binjgb",
 "gb-archive/gambatte",
 "aappleby/metroboy",
+"bsnes-emu/bsnes",
+"higan-emu/higan",
 "Zal0/ZGB",
 "ProGM/gbdk-lib-extension",
 "mattcurrie/mgbdis",
@@ -51,6 +54,8 @@
 "evie-calico/evscript",
 "evie-calico/evunit",
 "rondnelson99/opcode_count",
+"gbdev/rgbenv",
+"gbdev/rgbobj",
 "chrisantonellis/gbtdg",
 "bashaus/gbtiles",
 "gitendo/bmp2cgb",

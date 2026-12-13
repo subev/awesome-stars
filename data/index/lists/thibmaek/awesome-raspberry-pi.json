@@ -1,5 +1,5 @@
 {
-"meta": {"description":"📝 A curated list of awesome Raspberry Pi tools, projects, images and resources","defaultBranch":"main","topics":["awesome","raspberry-pi","resources","list","awesome-list","rpi"],"readmeSha":"e7a41bb81017c2402d684f74fb1074e4d1c87044"},
+"meta": {"description":"📝 A curated list of awesome Raspberry Pi tools, projects, images and resources","defaultBranch":"main","topics":["awesome","raspberry-pi","resources","list","awesome-list","rpi"],"readmeSha":"6c38966514d0f07e74917087510199d34320db1c"},
 "members": [
 "sindresorhus/awesome",
 "jareware/chilipie-kiosk",
@@ -94,6 +94,7 @@
 "GeiserX/PiSpot-Show",
 "GeiserX/PiSpot-Watch",
 "samyk/poisontap",
+"Aditya123130/PulseBridge-Community",
 "femto-code/Raspberry-Pi-Dashboard",
 "atao/raspberrypi-setup",
 "Scottcjn/Rustchain",

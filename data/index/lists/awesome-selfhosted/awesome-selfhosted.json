@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A list of Free Software network services and web applications which can be hosted on your own servers","defaultBranch":"master","topics":["selfhosted","awesome","awesome-list","privacy","hosting","cloud","self-hosted","free-software"],"readmeSha":"258b49ccfc821318790e59f89a468fb1b43533ad"},
+"meta": {"description":"A list of Free Software network services and web applications which can be hosted on your own servers","defaultBranch":"master","topics":["selfhosted","awesome","awesome-list","privacy","hosting","cloud","self-hosted","free-software"],"readmeSha":"d3fc3548049cd997b65c02f9469d5a53301a1ab0"},
 "members": [
 "sindresorhus/awesome",
 "awesome-selfhosted/awesome-selfhosted-data",
@@ -12,6 +12,7 @@
 "dreeveapp/dreeve",
 "apache/druid",
 "jortilles/EDA",
+"vladkens/ghstats",
 "allinurl/goaccess",
 "arp242/goatcounter",
 "HitKeep/hitkeep",
@@ -966,7 +967,7 @@
 "mother-of-all-self-hosting/mash-playbook",
 "nextcloud/nextcloudpi",
 "openmediavault/openmediavault",
-"sandstorm-io/sandstorm",
+"sandstorm-org/sandstorm",
 "ibizaman/selfhostblocks",
 "Start9Labs/start-technologies",
 "syncloud/platform",
@@ -1078,7 +1079,6 @@
 "solidtime-io/solidtime",
 "almarklein/timetagger",
 "DRYTRIX/TimeTracker",
-"traggo/server",
 "muety/wakapi",
 "0PandaDEV/ziit",
 "rohitkumbhar/surmai",
@@ -1086,7 +1086,7 @@
 "sjdonado/bit",
 "SinTan1729/chhoto-url",
 "thedevs-network/kutt",
-"shlinkio/shlink",
+"getshlink/shlink",
 "azlux/Simple-URL-Shortener",
 "YOURLS/YOURLS",
 "bluecherrydvr/bluecherry-apps",
@@ -1182,6 +1182,9 @@
 ["2026-11-28","0PandaDEV/Ziit"],
 ["2026-12-05","voidrunner3074/aastro"],
 ["2026-12-05","ever-co/ever-traduora"],
-["2026-12-05","ever-co/ever-gauzy"]
+["2026-12-05","ever-co/ever-gauzy"],
+["2026-12-13","sandstorm-io/sandstorm"],
+["2026-12-13","traggo/server"],
+["2026-12-13","shlinkio/shlink"]
 ]
 }

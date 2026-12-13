@@ -1,5 +1,5 @@
 {
-"meta": {"description":":leaves: A curated list of awesome MongoDB resources, libraries, tools and applications","defaultBranch":"master","topics":["awesome","awesome-list","list","mongodb","mongodb-resources"],"readmeSha":"b4c555d1ff37f22c1c3b522721e97607f74b33fb"},
+"meta": {"description":":leaves: A curated list of awesome MongoDB resources, libraries, tools and applications","defaultBranch":"master","topics":["awesome","awesome-list","list","mongodb","mongodb-resources"],"readmeSha":"995890cd50b3e92e6cf8c9589261ebf5f46001d9"},
 "members": [
 "sindresorhus/awesome",
 "mongodb-developer/the-little-mongodb-book",
@@ -85,7 +85,7 @@
 "EnterpriseDB/mongo_fdw",
 "mongodb/mongo-hadoop",
 "ozlerhakan/mongolastic",
-"datazip-inc/olake",
+"datazip-inc/olake-go",
 "UnderGreen/ansible-role-mongodb",
 "edelight/chef-mongodb",
 "helm/charts",
@@ -131,7 +131,7 @@
 "Countly/countly-server",
 "errbit/errbit",
 "fictionco/fiction",
-"grandnode/grandnode",
+"grandnode/grandnode2",
 "metavert-io/lastsaas",
 "leanote/leanote",
 "NodeBB/NodeBB",
@@ -142,6 +142,8 @@
 "zone-eu/wildduck"
 ],
 "dropped": [
-["2026-10-17","jonradoff/lastsaas"]
+["2026-10-17","jonradoff/lastsaas"],
+["2026-12-13","datazip-inc/olake"],
+["2026-12-13","grandnode/grandnode"]
 ]
 }

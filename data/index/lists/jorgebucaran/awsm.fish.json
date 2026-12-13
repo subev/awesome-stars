@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curation of prompts, plugins & other Fish treasures 🐚💎","defaultBranch":"main","topics":["awesome","fish-plugin","fish"],"readmeSha":"39b918c64fb570499c98d15e798ac2e2f97f42d2"},
+"meta": {"description":"A curation of prompts, plugins & other Fish treasures 🐚💎","defaultBranch":"main","topics":["awesome","fish-plugin","fish"],"readmeSha":"120d83f0ad8e2d455c28fd2d1eff2d7bd0ab8539"},
 "members": [
 "jorgebucaran/awsm.fish",
 "fish-shell/fish-shell",
@@ -24,7 +24,6 @@
 "meaningful-ooo/sponge",
 "jorgebucaran/autopair.fish",
 "laughedelic/pisces",
-"jorgebucaran/getopts.fish",
 "jorgebucaran/fishtape",
 "nickeb96/puffer-fish",
 "paldepind/projectdo",
@@ -36,5 +35,8 @@
 "FabioAntunes/base16-fish-shell",
 "Veirt/web-search.fish",
 "ohmyzsh/ohmyzsh"
+],
+"dropped": [
+["2026-12-13","jorgebucaran/getopts.fish"]
 ]
 }

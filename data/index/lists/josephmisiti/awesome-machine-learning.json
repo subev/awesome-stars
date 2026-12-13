@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome Machine Learning frameworks, libraries and software.","defaultBranch":"master","topics":[],"readmeSha":"3fa0bf0a043585a148e4c7c051b139a643d276f8"},
+"meta": {"description":"A curated list of awesome Machine Learning frameworks, libraries and software.","defaultBranch":"master","topics":[],"readmeSha":"5d681a75a1f921e7c70e26ac32c1ca854054a7fc"},
 "members": [
 "sindresorhus/awesome",
 "mattcunningham/naive-apl",
@@ -452,6 +452,7 @@
 "bibinprathap/VeritasGraph",
 "speedyk-005/yasbd-lib",
 "pablocaeg/sloptotal",
+"A35-777/lipi",
 "aimhubio/aim",
 "AstraZeneca/rexmex",
 "AstraZeneca/chemicalx",
@@ -590,6 +591,7 @@
 "MAIF/eurybia",
 "hpcaitech/ColossalAI",
 "skrub-data/skrub",
+"rodrigo-arenas/scikit-link",
 "upgini/upgini",
 "Western-OC2-Lab/AutoML-Implementation-for-Static-and-Dynamic-Data-Analytics",
 "robinthibaut/skbel",
@@ -863,7 +865,6 @@
 "chaos-genius/chaos_genius",
 "iterative/mlem",
 "matifali/dockerdl",
-"RunLLM/aqueduct",
 "reactorsh/ambrosia",
 "promptfoo/promptfoo",
 "splx-ai/agentic-radar",
@@ -880,6 +881,7 @@
 "Bread-Technologies/Bread-Dataset-Viewer",
 "Bread-Technologies/Bread-WandB-Viewer",
 "lightly-ai/lightly-studio",
+"GitsSaikat/SpontAlign-Autoresearch",
 "terrytangyuan/distributed-ml-patterns",
 "vinta/awesome-python",
 "gopherdata/resources"
@@ -887,6 +889,7 @@
 "dropped": [
 ["2026-10-24","NeuraLegion/crystal-fann"],
 ["2026-11-07","hissain/jscipy"],
-["2026-11-07","Terminay/leanpass"]
+["2026-11-07","Terminay/leanpass"],
+["2026-12-13","RunLLM/aqueduct"]
 ]
 }

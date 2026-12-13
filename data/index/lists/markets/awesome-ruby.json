@@ -1,5 +1,5 @@
 {
-"meta": {"description":"💎 A collection of awesome Ruby libraries, tools, frameworks and software","defaultBranch":"master","topics":["awesome","ruby","collection","awesome-list","ruby-libraries","curated-list"],"readmeSha":"59d644f3b0644c0da9286300e13261db6088a19b"},
+"meta": {"description":"💎 A collection of awesome Ruby libraries, tools, frameworks and software","defaultBranch":"master","topics":["awesome","ruby","collection","awesome-list","ruby-libraries","curated-list"],"readmeSha":"1b9badedcf9b8013b91dd07d2dd74476f6eb8773"},
 "members": [
 "sindresorhus/awesome",
 "activescaffold/active_scaffold",
@@ -660,6 +660,7 @@
 "aasmith/feed-normalizer",
 "feedjira/feedjira",
 "rubycocos/feedparser",
+"html2rss/html2rss",
 "cardmagic/simple-rss",
 "stringer-rss/stringer",
 "rubyonjets/jets",
@@ -673,7 +674,7 @@
 "javan/whenever",
 "red-data-tools/pycall.rb",
 "ruby-opencv/ruby-opencv",
-"jekyll/classifier-reborn",
+"cardmagic/classifier",
 "SciRuby/daru",
 "SciRuby/daru-view",
 "ankane/ruby-polars",
@@ -877,6 +878,7 @@
 ["2026-11-14","enjaku4/rabarber"],
 ["2026-11-14","adamcooke/fake-person"],
 ["2026-11-21","datastax/ruby-driver"],
-["2026-12-05","Multiwoven/multiwoven"]
+["2026-12-05","Multiwoven/multiwoven"],
+["2026-12-13","jekyll/classifier-reborn"]
 ]
 }

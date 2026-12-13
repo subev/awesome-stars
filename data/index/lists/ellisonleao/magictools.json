@@ -1,5 +1,5 @@
 {
-"meta": {"description":":video_game: :pencil: A list of Game Development resources to make magic happen.","defaultBranch":"main","topics":["game-development","gamedev","awesome","curated","list","games","frameworks","art","design","game-design"],"readmeSha":"16b1bae6567570a47a901e8bc95e7d2cc6865f33"},
+"meta": {"description":":video_game: :pencil: A list of Game Development resources to make magic happen.","defaultBranch":"main","topics":["game-development","gamedev","awesome","curated","list","games","frameworks","art","design","game-design"],"readmeSha":"f966e05f4590d3707a2d5390628980a13a62ceb1"},
 "members": [
 "sindresorhus/awesome",
 "nidorx/matcaps",
@@ -65,6 +65,7 @@
 "ObEngine/ObEngine",
 "Justin-sky/ai-art-engine",
 "IvanMurzak/Unity-MCP",
+"jangtrinh/design-os-3d-blender",
 "ashleydavis/Fluent-Behaviour-Tree",
 "genex-games/genex-desktop",
 "mgerhardy/simpleai",

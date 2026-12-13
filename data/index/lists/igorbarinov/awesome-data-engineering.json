@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of data engineering tools for software developers","defaultBranch":"master","topics":["awesome","awesome-list"],"readmeSha":"d0265673bceabc4c7a5275f9299aebea38f4402d"},
+"meta": {"description":"A curated list of data engineering tools for software developers","defaultBranch":"master","topics":["awesome","awesome-list"],"readmeSha":"8d3246bce9d59383180a2aeb016d18157a2d88fc"},
 "members": [
 "sindresorhus/awesome",
 "rqlite/rqlite",
@@ -34,6 +34,7 @@
 "reductstore/reductstore",
 "manticoresoftware/manticoresearch",
 "pixeltable/pixeltable",
+"beekeeper-studio/beekeeper-studio",
 "capitalone/datacompy",
 "GoogleCloudPlatform/professional-services-data-validator",
 "godalida/koala-diff",
@@ -159,7 +160,8 @@
 "rbmuller/scherlok",
 "vertti/daffy",
 "nnnkkk7/snowflake-emulator",
-"sealandseacat/dbmask"
+"sealandseacat/dbmask",
+"kishanraj41/autolineage"
 ],
 "dropped": [
 ["2026-11-28","datazip-inc/olake"],

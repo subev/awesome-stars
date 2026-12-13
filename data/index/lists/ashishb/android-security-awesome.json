@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A collection of android security related resources","defaultBranch":"master","topics":["awesome-list","awesome","list","android","security"],"readmeSha":"46afa1156e673d424c98bceb946dde41b85fc105"},
+"meta": {"description":"A collection of android security related resources","defaultBranch":"master","topics":["awesome-list","awesome","list","android","security"],"readmeSha":"6625467787c571b81e4172a3e6860258507fcfa5"},
 "members": [
 "maaaaz/androwarn",
 "sonyxperiadev/ApkAnalyser",
@@ -22,6 +22,7 @@
 "rafosw/APKdevastate",
 "Mobile-IoT-Security-Lab/LLMObfuscDetection",
 "morluto/rea",
+"moAbdulqader/dexsect",
 "linkedin/qark",
 "AndroBugs/AndroBugs_Framework",
 "google/nogotofail",
@@ -92,6 +93,7 @@
 "giacomoferretti/odex-patcher",
 "AzeemIdrisi/PhoneSploit-Pro",
 "APKLab/APKLab",
+"Gyoonus/deoptfuscator",
 "anestisb/radamsa-android",
 "google/honggfuzz",
 "anestisb/melkor-android",

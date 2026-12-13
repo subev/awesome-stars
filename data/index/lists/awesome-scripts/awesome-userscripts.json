@@ -1,16 +1,12 @@
 {
-"meta": {"description":"📖  A curated list of Awesome Userscripts.","defaultBranch":"master","topics":["userscripts","greasemonkey","youtube","awesome","privacy","awesome-list","list","ad-blocking","chatgpt","chrome"],"readmeSha":"b14589c0e593d8276e0973858241940d78547eef"},
+"meta": {"description":"📖  A curated list of Awesome Userscripts.","defaultBranch":"master","topics":["userscripts","greasemonkey","youtube","awesome","privacy","awesome-list","list","ad-blocking","chatgpt","chrome"],"readmeSha":"ad5f210000c499f41a336f8f0e7adf573dc34452"},
 "members": [
 "sindresorhus/awesome",
 "fork-maintainers/iceraven-browser",
 "AdguardTeam/AdGuardExtra",
 "adsbypasser/adsbypasser",
 "jhyland87/userscript-amazon-wishlist-search",
-"KudoAI/amazongpt",
-"KudoAI/bravegpt",
 "pionxzh/chatgpt-exporter",
-"KudoAI/duckduckgpt",
-"KudoAI/googlegpt",
 "xcanwin/KeepChatGPT",
 "victornpb/undiscord",
 "F9y4ng/GreasyFork-Scripts",
@@ -34,5 +30,11 @@
 "Black0S/Youtube-Loop-UserScript",
 "RobertWesner/YouTube-Play-All",
 "lisonge/vite-plugin-monkey"
+],
+"dropped": [
+["2026-12-13","KudoAI/amazongpt"],
+["2026-12-13","KudoAI/bravegpt"],
+["2026-12-13","KudoAI/duckduckgpt"],
+["2026-12-13","KudoAI/googlegpt"]
 ]
 }

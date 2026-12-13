@@ -1,5 +1,5 @@
 {
-"meta": {"description":"🤖 A curated list of awesome Internet of Things projects and resources.","defaultBranch":"master","topics":["awesome-list","internet-of-things","iot","embedded-systems","hardware","awesome","hacktoberfest"],"readmeSha":"638769e61c968a4304eecd31d1929483833a74f8"},
+"meta": {"description":"🤖 A curated list of awesome Internet of Things projects and resources.","defaultBranch":"master","topics":["awesome-list","internet-of-things","iot","embedded-systems","hardware","awesome","hacktoberfest"],"readmeSha":"ac7f37c57ff15946c904fb37bd90b59bdbe8605c"},
 "members": [
 "sindresorhus/awesome",
 "isystemsautomation/homemaster-dev",
@@ -45,6 +45,7 @@
 "volkanalkilic/ThingsOn.MQTT.Bench",
 "keyp-dev/mqttkit",
 "reductstore/reductstore",
+"tdslite/tdslite",
 "tphakala/birdnet-go",
 "ierolsen/coffee-edition-kit",
 "yoelf22/electrum",

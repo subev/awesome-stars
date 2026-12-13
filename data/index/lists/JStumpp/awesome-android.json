@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome Android packages and resources.","defaultBranch":"main","topics":["android-library","android-development","awesome-list-awesome-list","android-tutorial","awesome-list","awesome","list"],"readmeSha":"5018c60539aceffbebab20ece804d1cfcc5d008e"},
+"meta": {"description":"A curated list of awesome Android packages and resources.","defaultBranch":"main","topics":["android-library","android-development","awesome-list-awesome-list","android-tutorial","awesome-list","awesome","list"],"readmeSha":"73d7c5c1fe71eb2088ac01c1babc67b188331949"},
 "members": [
 "sindresorhus/awesome",
 "akullpp/awesome-java",
@@ -40,6 +40,8 @@
 "apollographql/apollo-kotlin",
 "amitshekhariitbhu/Fast-Android-Networking",
 "square/wire",
+"lysine-dev/okio",
+"Foso/Ktorfit",
 "JakeWharton/timber",
 "touchlab/Kermit",
 "orhanobut/logger",
@@ -61,6 +63,7 @@
 "ghost-in-the-droid/android-agent",
 "KnifeLemon/Droidline",
 "e2e-inc/e2e",
+"mobile-next/mobile-mcp",
 "googlemaps/android-maps-utils",
 "googlemaps/android-maps-compose",
 "square/leakcanary",
@@ -72,6 +75,7 @@
 "elliotgao2/handsets",
 "JakeWharton/pidcat",
 "Genymobile/scrcpy",
+"barry-ran/QtScrcpy",
 "JuulLabs/kable",
 "nordicsemi/Android-BLE-Library",
 "Kotlin/kotlinx-datetime",
@@ -103,7 +107,10 @@
 "Tencent-TDS/KuiklyUI",
 "igorwojda/kotlin-coding-challenges",
 "JetBrains/compose-hot-reload",
+"touchlab/SKIE",
+"JetBrains/koog",
 "didi/booster",
+"terrakok/kmp-awesome",
 "bayandin/awesome-awesomeness"
 ],
 "dropped": [

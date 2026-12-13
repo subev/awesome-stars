@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of useful Elm tutorials, libraries and software. Inspired by awesome list. Feel free to contribute. :rocket:","defaultBranch":"master","topics":["elm","awesome-list","awesome","elm-tutorial","elm-language","elm-videos","elm-news","elm-apps"],"readmeSha":"fa4a65220865c6297720e6b172a43f7c1274ede8"},
+"meta": {"description":"A curated list of useful Elm tutorials, libraries and software. Inspired by awesome list. Feel free to contribute. :rocket:","defaultBranch":"master","topics":["elm","awesome-list","awesome","elm-tutorial","elm-language","elm-videos","elm-news","elm-apps"],"readmeSha":"4c4282e4e5b8eafb7530a9d1143e691ebf592180"},
 "members": [
 "sindresorhus/awesome",
 "evancz/elm-architecture-tutorial",
@@ -44,6 +44,7 @@
 "janwirth/elm-webpack-starter-kid",
 "ashellwig/generator-elm-mdl",
 "rogeriochaves/spades",
+"bazylhorsey/jorn",
 "stil4m/elm-analyse",
 "jfmengels/elm-review",
 "lucamug/elm-starter",

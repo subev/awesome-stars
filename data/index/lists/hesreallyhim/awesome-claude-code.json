@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins","defaultBranch":"main","topics":["anthropic","anthropic-claude","awesome","awesome-list","awesome-lists","awesome-resources","claude","claude-code","agentic-code","agentic-coding"],"readmeSha":"89b2ac8ba57a28dd49431fb799c76975676da6bd"},
+"meta": {"description":"A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins","defaultBranch":"main","topics":["anthropic","anthropic-claude","awesome","awesome-list","awesome-lists","awesome-resources","claude","claude-code","agentic-code","agentic-coding"],"readmeSha":"25cc02142c5abfdbaaf8139c709432162e05b61f"},
 "members": [
 "anthropics/claude-code",
 "multica-ai/andrej-karpathy-skills",
@@ -171,6 +171,7 @@
 "cooklang/cooklang-skills",
 "dailydotdev/daily",
 "mrtooher/fable-mode",
+"samber/cc-skills-golang",
 "aklofas/kicad-happy",
 "sergebulaev/linkedin-skills",
 "gilles-g/localpr",
@@ -181,6 +182,7 @@
 "serpro69/capy",
 "lukaszraczylo/claude-mnemonic",
 "egorfedorov/claude-context-optimizer",
+"BayramAnnakov/claude-reflect",
 "NeoLabHQ/context-engineering-kit",
 "grooverLab/fable",
 "Wolfe-Jam/faf-cli",

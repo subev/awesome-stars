@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome things related to Ruby on Rails","defaultBranch":"master","topics":["awesome-list","rails","opensource-apps","awesome"],"readmeSha":"1cdc9e2f2c6c883784737981058e5658d58feb15"},
+"meta": {"description":"A curated list of awesome things related to Ruby on Rails","defaultBranch":"master","topics":["awesome-list","rails","opensource-apps","awesome"],"readmeSha":"d9a1a5155b36849fb658f6bafc4bece20a61d807"},
 "members": [
 "sindresorhus/awesome",
 "lukasz-madon/awesome-remote-job",
@@ -172,6 +172,7 @@
 "LogBrewCo/sdk",
 "roidrage/lograge",
 "ankane/mailkick",
+"mailtrap/mailtrap-ruby",
 "basecamp/marginalia",
 "metka-ruby/metka",
 "RubyMoney/money-rails",

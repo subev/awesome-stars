@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome Bioinformatics libraries and software.","defaultBranch":"master","topics":["bioinformatics","awesome","awesome-list"],"readmeSha":"b3d9b43f2431a34291b24b51ee6a0b9e9703d89c"},
+"meta": {"description":"A curated list of awesome Bioinformatics libraries and software.","defaultBranch":"master","topics":["bioinformatics","awesome","awesome-list"],"readmeSha":"7d02da502d6382de8bf34497ee56fc6a02969d5f"},
 "members": [
 "sindresorhus/awesome",
 "bioperl/bioperl-live",
@@ -55,7 +55,7 @@
 "BenLangmead/bowtie2",
 "lh3/bwa",
 "zzhofict/BWA-FastAlign",
-"smarco/WFA2-lib",
+"Marco-Sola-Lab/WFA2-lib",
 "jeffdaily/parasail",
 "mummer4/mummer",
 "bbuchfink/diamond",
@@ -132,5 +132,8 @@
 "crazyhottommy/RNA-seq-analysis",
 "crazyhottommy/ChIP-seq-analysis",
 "jtleek/genomicspapers"
+],
+"dropped": [
+["2026-12-13","smarco/WFA2-lib"]
 ]
 }

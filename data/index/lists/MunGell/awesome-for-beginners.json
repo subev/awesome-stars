@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A list of awesome beginners-friendly projects.","defaultBranch":"main","topics":["awesome","beginner-project","awesome-list","list","beginners-friendly"],"readmeSha":"6166a6e1d87f87d5ad69c8de55c1ee91ad9d2c52"},
+"meta": {"description":"A list of awesome beginners-friendly projects.","defaultBranch":"main","topics":["awesome","beginner-project","awesome-list","list","beginners-friendly"],"readmeSha":"e024831b0c853222f278a20214749e092c91a765"},
 "members": [
 "sindresorhus/awesome",
 "szabgab/awesome-for-non-programmers",
@@ -18,7 +18,7 @@
 "godotengine/godot",
 "Ryan-Millard/Img2Num",
 "oceanbase/miniob",
-"moveit/moveit",
+"moveit/moveit1",
 "projectM-visualizer/projectm",
 "roc-streaming/roc-toolkit",
 "tensorflow/tensorflow",
@@ -232,6 +232,7 @@
 ["2026-10-02","twitter/util"],
 ["2026-10-02","mnfst/manifest"],
 ["2026-11-28","Multiwoven/multiwoven"],
-["2026-11-28","facebook/pyrefly"]
+["2026-11-28","facebook/pyrefly"],
+["2026-12-13","moveit/moveit"]
 ]
 }

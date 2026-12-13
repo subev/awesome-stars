@@ -1,5 +1,5 @@
 {
-"meta": {"description":"The definitive list that answers \"I want to do X in Python, which tool should I use?\"","defaultBranch":"master","topics":["awesome","python","python-frameworks","python-libraries","python-tools","awesome-list"],"readmeSha":"eaee867712fbaa9e50ad85eb9c534b0cda368c24"},
+"meta": {"description":"The definitive list that answers \"I want to do X in Python, which tool should I use?\"","defaultBranch":"master","topics":["awesome","python","python-frameworks","python-libraries","python-tools","awesome-list"],"readmeSha":"3e8f0171b6d871739b03a322c8fd9c914741a810"},
 "members": [
 "vintasoftware/django-ai-plugins",
 "K-Dense-AI/scientific-agent-skills",
@@ -145,7 +145,7 @@
 "browser-use/browser-use",
 "scrapy/scrapy",
 "unclecode/crawl4ai",
-"browserbase/stagehand",
+"firecrawl/firecrawl",
 "D4Vinci/Scrapling",
 "matthewwithanm/python-markdownify",
 "kurtmckee/feedparser",
@@ -295,6 +295,7 @@
 "wntrblm/nox",
 "microsoft/playwright-python",
 "SeleniumHQ/selenium",
+"browserbase/stagehand",
 "seleniumbase/SeleniumBase",
 "locustio/locust",
 "ionelmc/pytest-benchmark",

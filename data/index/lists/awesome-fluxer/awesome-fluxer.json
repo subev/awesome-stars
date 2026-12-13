@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A community-maintained list of Fluxer projects, libraries, utilities, and more.","defaultBranch":"main","topics":["awesome","awesome-list","bots","bridges","fluxer","libraries","list","tools"],"readmeSha":"7a1e5321c0d06beac9fb8a18fa35b5a983943d1b"},
+"meta": {"description":"A community-maintained list of Fluxer projects, libraries, utilities, and more.","defaultBranch":"main","topics":["awesome","awesome-list","bots","bridges","fluxer","libraries","list","tools"],"readmeSha":"2ee7b9f6bea2b01b42c2089e1039a3b5f862afe0"},
 "members": [
 "Fluxer-py/fluxer.py",
 "beennnii/fluxerpy3",
@@ -31,6 +31,7 @@
 "GiveMeTheButter/fluxer-rpc-reader-linux",
 "KetaLP-hub/Fluxer-Spotify",
 "KorryKatti/fluxer-forge",
+"KorryKatti/nameplate",
 "AIVirtuoso/fluxter",
 "Patrosi73/Fluxtop",
 "RoxyBoxxy/BetterFluxer",
@@ -40,6 +41,7 @@
 "3urobeat/fluxer-bitwig",
 "KartoffelChipss/bifrost",
 "bizojs/fluxer-selfhost-pangolin",
+"mvandenbulcke/fluxer-unraid",
 "bizojs/fluxer-dev-cheatsheet"
 ],
 "dropped": [

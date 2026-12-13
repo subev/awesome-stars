@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome developer-first tools products.","defaultBranch":"main","topics":["awesome-list","awesome","developer-tools","developer-first"],"readmeSha":"c83554f2b3d84c1cf3c76c0c44b24d274c927978"},
+"meta": {"description":"A curated list of awesome developer-first tools products.","defaultBranch":"main","topics":["awesome-list","awesome","developer-tools","developer-first"],"readmeSha":"f96801cae011ef207cf4c419ea9a4e4662192772"},
 "members": [
 "Aider-AI/aider",
 "Asymptote-Labs/agent-beacon",
@@ -39,6 +39,7 @@
 "panoratech/Panora",
 "revertinc/revert",
 "novuhq/novu",
+"textbee/textbee",
 "dailydotdev/daily",
 "getanteon/anteon",
 "future-agi/future-agi",

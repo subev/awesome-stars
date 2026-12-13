@@ -1,8 +1,9 @@
 {
-"meta": {"description":"A curated list of awesome places to learn and/or practice algorithms.","defaultBranch":"master","topics":[],"readmeSha":"d0364b8dc65539a0c5ead16cc3f5e068a2bf9675"},
+"meta": {"description":"A curated list of awesome places to learn and/or practice algorithms.","defaultBranch":"master","topics":[],"readmeSha":"f1fb0667c88c6de04510c07b11a05d52e5fbd014"},
 "members": [
 "bayandin/awesome-awesomeness",
 "wislertt/leetcode-py",
+"GritHat/pseudoscope",
 "tsiege/Tech-Interview-Cheat-Sheet",
 "teivah/algodeck",
 "mostafatouny/awesome-theoretical-computer-science",

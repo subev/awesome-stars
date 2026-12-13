@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome mathematics resources","defaultBranch":"master","topics":["awesome-list","mathematics","awesome","lecture-notes","list"],"readmeSha":"5982d6916ed842ca5bc61cfef5ad1f9a1c5241a0"},
+"meta": {"description":"A curated list of awesome mathematics resources","defaultBranch":"master","topics":["awesome-list","mathematics","awesome","lecture-notes","list"],"readmeSha":"27c315357a1506ae9b6e1aaa49b8db7917472d13"},
 "members": [
 "ossu/math",
 "leanprover-community/mathlib4",

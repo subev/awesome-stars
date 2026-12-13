@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Awesome list of GraphQL","defaultBranch":"master","topics":["awesome-list","awesome","list","graphql"],"readmeSha":"cec423cb769c680a800bd6ff44e66c0fc0c5fa83"},
+"meta": {"description":"Awesome list of GraphQL","defaultBranch":"master","topics":["awesome-list","awesome","list","graphql"],"readmeSha":"5c922adf0af87247b20b843923947561df22486c"},
 "members": [
 "graphql/graphql-spec",
 "graphql/graphql-over-http",
@@ -203,6 +203,7 @@
 "Zaid-Ajaj/Snowflaqe",
 "EntityGraphQL/EntityGraphQL",
 "byme8/ZeroQL",
+"LeanMeanCleanApps/CleanGraphQLApi",
 "absinthe-graphql/absinthe",
 "graphql-elixir/graphql",
 "graphql-elixir/plug_graphql",
@@ -267,6 +268,7 @@
 "Escape-Technologies/graphman",
 "eerimoq/gqt",
 "kunalgoesbyken/gostman",
+"VoidenHQ/voiden",
 "wbaldoumas/graphql-to-karate",
 "APIs-guru/graphql-faker",
 "getmockd/mockd",

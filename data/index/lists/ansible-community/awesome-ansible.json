@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Awesome Ansible List","defaultBranch":"main","topics":["awesome","ansible","awesome-list","learning-ansible","hacktoberfest"],"readmeSha":"35529e7606ba6c5d716c1492c5c899bd963d067f"},
+"meta": {"description":"Awesome Ansible List","defaultBranch":"main","topics":["awesome","ansible","awesome-list","learning-ansible","hacktoberfest"],"readmeSha":"b116c8795ec2810c68dd41964d3a04d9cea2d219"},
 "members": [
 "leucos/ansible-tuto",
 "geerlingguy/ansible-for-devops",

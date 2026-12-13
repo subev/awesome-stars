@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Curated list of MQTT brokers, clients, tools, resources and more.","defaultBranch":"master","topics":["mqtt","awesome-list","smarthome","internet-of-things","awesome","list"],"readmeSha":"c0dd233a755259cfc68cb67ed3f25f86aff1e947"},
+"meta": {"description":"Curated list of MQTT brokers, clients, tools, resources and more.","defaultBranch":"master","topics":["mqtt","awesome-list","smarthome","internet-of-things","awesome","list"],"readmeSha":"5524ce7ca1f23aaa932aa96fec1f5bd27b9c1b21"},
 "members": [
 "mqtt/mqtt.org",
 "moscajs/aedes",
@@ -58,6 +58,7 @@
 "EdJoPaTo/mqttui",
 "bluegrassiot/mqttprobe",
 "bapowell/python-mqtt-client-shell",
+"tethrio/rtu2mqtt",
 "visoar/mqtt-acl-linter",
 "unipsycho/topicbench",
 "RainerGewalt/trailtransfer",
@@ -116,6 +117,7 @@
 "hobbyquaker/nodemcu-gpiomqtt",
 "xoseperez/espurna",
 "1technophile/OpenMQTTGateway",
+"Isno-Open/OpenProfalux",
 "arendst/Tasmota",
 "stefandreyer/CODESYS-MQTT",
 "mbs38/spicierModbus2mqtt",

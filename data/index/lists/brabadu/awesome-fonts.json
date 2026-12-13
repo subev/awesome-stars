@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Curated list of fonts and everything","defaultBranch":"master","topics":["icon-font","free-fonts","google-fonts","programming-fonts","fonts","awesome","awesome-list","list"],"readmeSha":"35713ee82481e788961f8365d2deccb51ad63fe6"},
+"meta": {"description":"Curated list of fonts and everything","defaultBranch":"master","topics":["icon-font","free-fonts","google-fonts","programming-fonts","fonts","awesome","awesome-list","list"],"readmeSha":"0d72ff88b94bcb979c873b37a6d41cd5dcaeaf88"},
 "members": [
 "sindresorhus/awesome",
 "ayaanahad/font-contrast",
@@ -86,6 +86,7 @@
 "haithium/iconic-fonts",
 "microsoft/cascadia-code",
 "tonsky/FiraCode",
+"partrita/FiraD2",
 "kika/fixedsys",
 "i-tu/Hasklig",
 "be5invis/Iosevka",

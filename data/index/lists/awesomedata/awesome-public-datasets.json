@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A topic-centric list of HQ open datasets.","defaultBranch":"master","topics":["opendata","aaron-swartz","awesome-public-datasets","datasets"],"readmeSha":"d41b37576ab61ed118d15ffbaa606492491ad4e0"},
+"meta": {"description":"A topic-centric list of HQ open datasets.","defaultBranch":"master","topics":["opendata","aaron-swartz","awesome-public-datasets","datasets"],"readmeSha":"504b28dbde4e128c51a777904c83a0a4e402a79d"},
 "members": [
 "sindresorhus/awesome",
 "awesomedata/apd-core",
@@ -40,6 +40,7 @@
 "AMPM-AIOPS-HQ/awesome-ai-tools-pricing",
 "Genie-Artificiel/ai-video-price-history",
 "leadgenro/caen-romania",
+"poirot1226/aihardwaredb-open-data",
 "AlonDrilich/tld-renewal-prices",
 "marfa77/dubai-dld-monthly-stats",
 "bilaliftikhar2430-ux/equipment-financing-rate-data",
@@ -180,6 +181,7 @@
 "errorcorrectionzoo/eczoo_data",
 "extremal-values-registry/supremum",
 "w1372068887-pixel/longze-fastener-data",
+"joelp22-maker/referencesource-data",
 "chronicle-ai-history/ai-history-timeline",
 "techa-ai/ai-timeline-dataset",
 "JingchunCheng/All-Age-Faces-Dataset",
@@ -227,6 +229,7 @@
 "sujeito-operator/ai-contribution-policy",
 "aryansbtloe/apple-device-screen-specs",
 "alexgaoth/awesome-reverse-engineered",
+"cristiangguasch/everyversion",
 "PetShopBros/lowdown-data",
 "raspberry-tips/rpi-os-trends",
 "sujeito-operator/vscode-marketplace-data",
@@ -260,6 +263,7 @@
 "GeiserX/radares-anunciados-ha",
 "vzolot/machine-record-data",
 "bzsasson/traffic-camera-sources",
+"Loggableim/world-airports-db",
 "Flightmussy/trainrouter-atlas"
 ],
 "dropped": [

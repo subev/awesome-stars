@@ -1,5 +1,5 @@
 {
-"meta": {"description":"a curated list of awesome streaming frameworks, applications, etc","defaultBranch":"master","topics":["awesome-list","stream-processing","awesome","list"],"readmeSha":"0d4ff512f64013d721e030cc193c83c6b066e5af"},
+"meta": {"description":"a curated list of awesome streaming frameworks, applications, etc","defaultBranch":"master","topics":["awesome-list","stream-processing","awesome","list"],"readmeSha":"ca6ba873d92200ddaec12ecd42293218126304fd"},
 "members": [
 "sindresorhus/awesome",
 "aeron-io/aeron",
@@ -37,6 +37,7 @@
 "walmartlabs/mupd8",
 "nats-io/nats-streaming-server",
 "nebulastream/nebulastream",
+"ai-2070/net",
 "nsqio/nsq",
 "numaproj/numaflow",
 "onyx-platform/onyx",
@@ -103,6 +104,7 @@
 "bruin-data/bruin",
 "LinkedInAttic/camus",
 "cocoindex-io/cocoindex",
+"contrastdata/flow",
 "linkedin/databus",
 "faucet-hq/faucet-stream",
 "galaxy-io/filament",
