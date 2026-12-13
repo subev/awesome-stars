@@ -1,0 +1,19 @@
+{
+"meta": {"description":" Skills for AI coding agents: code review, debugging, security audits, refactoring, cleaning up AI-written code and text, and more.","defaultBranch":"main","topics":["ai","chatgpt","claude","cursor","skills","codex","agent","agent-skills","ai-skill","claude-skill"],"readmeSha":"23cbb7b32c670ed201fabaee59c4bee06464e409"},
+"members": [
+"vercel-labs/skills",
+"khasky/awesome-agents-md",
+"khasky/agent-mcp-integrations",
+"khasky/claude-code-token-optimization",
+"khasky/claude-code-security-audit",
+"Vladimir-Human/humanizer-ru",
+"Nanako0129/sepia",
+"AgriciDaniel/claude-seo",
+"AgriciDaniel/on-page-seo",
+"soyenriquerocha/claude-seo-ai",
+"Bhanunamikaze/Agentic-SEO-Skill",
+"avinshe/agentseed",
+"calchiwo/ExplainThisRepo",
+"TrySita/AutoDocs"
+]
+}

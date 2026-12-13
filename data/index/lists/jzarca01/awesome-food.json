@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of food related projects on Github","defaultBranch":"master","topics":["awesome","awesome-list"],"readmeSha":"d03f3480625b0a969cb8dba941fbd6368b1175f4"},
+"meta": {"description":"A curated list of food related projects on Github","defaultBranch":"master","topics":["awesome","awesome-list"],"readmeSha":"3b97d0726819a8688df394db8890d57fb659b47a"},
 "members": [
 "hmontazeri/is-vegan",
 "prakhar1989/FoodTrucks",
@@ -27,6 +27,7 @@
 "frontendnetwork/veganify",
 "steve71/RasPiBrew",
 "SaschaHeyer/doughplan",
+"codeaustral-oss/delivery-app-photo-specs",
 "douvy/tasty-cooking",
 "hendricius/the-bread-code",
 "pale-shadow/1337-Noms-The-Hacker-Cookbook",

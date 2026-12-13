@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A categorized collection of awesome opensource Unreal Engine 4 and 5 repos","defaultBranch":"master","topics":[],"readmeSha":"28d1d5763466aa4a15d1651dc2abeb40fa910529"},
+"meta": {"description":"A categorized collection of awesome opensource Unreal Engine 4 and 5 repos","defaultBranch":"master","topics":[],"readmeSha":"164ebd720f6862562b3f9db6f695a0653aa0b1d9"},
 "members": [
 "RemRemRemRe/RemAbilityUtility",
 "OversizedSunCoreDev/ArtilleryEco",
@@ -48,6 +48,7 @@
 "RemRemRemRe/RemEditorUtilities",
 "JanSeliv/FunctionPicker",
 "CarlxsMG/UEAgent",
+"Kazama-Suichiku/Houdini-Agent",
 "Andicraft/UE4-AuroraEffect",
 "SourySK/NiagaraUIRenderer",
 "ymt3d/UE5-StylizedPostProcess",
@@ -61,6 +62,7 @@
 "GDi4K/unreal-openland",
 "orfeasel/DungeonGenerator",
 "BenPyton/ProceduralDungeon",
+"khanglvm/terrakit",
 "HoussineMehnik/UE4-CustomGravityPlugin",
 "bw2012/UnrealSandboxTerrain",
 "ufna/VaFogOfWar",
@@ -169,6 +171,7 @@
 "JanSeliv/CustomShapeButton",
 "RemRemRemRe/RemWidgetComponent",
 "RemRemRemRe/RemWidgetComponentEditor",
+"ichenpipi/UMGOutliner",
 "getnamo/ZipUtility-Unreal",
 "EverNewJoy/VictoryPlugin",
 "sideeffects/HoudiniEngineForUnreal",

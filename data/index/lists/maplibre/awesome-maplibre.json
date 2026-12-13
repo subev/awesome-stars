@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A collection of awesome things that use or support MapLibre!","defaultBranch":"main","topics":[],"readmeSha":"7d35a68254c4b6b5ef61f715d1812b601f5c678f"},
+"meta": {"description":"A collection of awesome things that use or support MapLibre!","defaultBranch":"main","topics":[],"readmeSha":"364d9cf6276ac19857e149c56947d7513b6cd7cf"},
 "members": [
 "maplibre/maplibre",
 "maplibre/maplibre-gl-js",
@@ -164,6 +164,7 @@
 "muimsd/tilefeed",
 "spider-hand/vector-tile-lab",
 "CodeStorm-Hub/maplibre_mcp",
+"ignaciofagian/gisbuilder",
 "GeiserX/biblical-atlas",
 "stemanfredi/earth-plotter",
 "geolens-io/geolens",
@@ -175,6 +176,7 @@
 "vria-consulting/vria-fire-detect",
 "elastic/kibana",
 "klaps-hq/klaps.space",
+"xls101/lifeline",
 "digidem/maplibre-storymap",
 "mindalyze-com/mtl-explorer",
 "ubica-ecuador/pacha",
@@ -185,6 +187,7 @@
 "britishlibrary/peripleo",
 "radical-data/queering-the-map",
 "uplbtools/room-tba",
+"ACoci86/roughMaps",
 "benjddd/fable-build-day-tlv-2026",
 "wangguode/terra-world-travel",
 "wikimedia/apps-android-wikipedia",

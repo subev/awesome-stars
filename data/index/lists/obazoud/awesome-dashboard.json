@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of amazingly awesome dashboards/visualization resources.","defaultBranch":"master","topics":["awesome","awesome-list","dashboard"],"readmeSha":"397b4acb6be81375c549c85e07eb8b6aa8601452"},
+"meta": {"description":"A curated list of amazingly awesome dashboards/visualization resources.","defaultBranch":"master","topics":["awesome","awesome-list","dashboard"],"readmeSha":"682caf6a5fa769d014506e160cd72b638e5f9635"},
 "members": [
 "Smashing/smashing",
 "Freeboard/freeboard",
@@ -20,6 +20,7 @@
 "SikamikanikoBG/homelab-monitor",
 "turpentieqe/gitvitals",
 "klar-run/klar",
+"nicklaunches/youtube-advanced-suite",
 "obfuscurity/descartes",
 "obfuscurity/dusk",
 "ripienaar/gdash",

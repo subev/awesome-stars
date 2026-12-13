@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Python tools, libraries, and frameworks with Rust under the hood.","defaultBranch":"main","topics":["awesome","awesome-list","curated-list","python","python-rust","rust"],"readmeSha":"44d04d6612b907bb82bddb841e66bd6c69429bd8"},
+"meta": {"description":"Python tools, libraries, and frameworks with Rust under the hood.","defaultBranch":"main","topics":["awesome","awesome-list","curated-list","python","python-rust","rust"],"readmeSha":"998662f95944f33d3bdac808d60b6bc8a141351f"},
 "members": [
 "kylebarron/arro3",
 "fastlmm/bed-reader",
@@ -26,7 +26,7 @@
 "fastuuid/fastuuid",
 "samuelcolvin/watchfiles",
 "milesgranger/cramjam",
-"Nnamdi-sys/finalytics",
+"sigmafieldlabs/finalytics",
 "attack68/rateslib",
 "georust/geo-index",
 "ringsaturn/tzfpy",
@@ -39,7 +39,7 @@
 "astral-sh/ty",
 "zubanls/zuban",
 "mtshiba/pylyzer",
-"meta/pyrefly",
+"pyrefly-org/pyrefly",
 "rvben/rumdl",
 "y-crdt/pycrdt",
 "kitao/pyxel",
@@ -73,6 +73,7 @@
 "pydantic/pydantic-core",
 "Stranger6667/jsonschema",
 "rerun-io/rerun",
+"citry-dev/citry",
 "emmett-framework/granian",
 "sparckles/Robyn",
 "Stranger6667/css-inline",
@@ -80,5 +81,9 @@
 "deedy5/html2text_rs",
 "SimonSapin/html5ever-python",
 "awolverp/markupever"
+],
+"dropped": [
+["2026-12-13","Nnamdi-sys/finalytics"],
+["2026-12-13","meta/pyrefly"]
 ]
 }

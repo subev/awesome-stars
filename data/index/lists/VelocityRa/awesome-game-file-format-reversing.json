@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Collection of docs/tools/resources for reverse engineering and working with video game file formats.","defaultBranch":"master","topics":["awesome","awesome-list","awesome-lists","curated-list","file-format","file-format-library","file-formats","files","game","list"],"readmeSha":"a9faf8133abe46056c7ee2a7fb97350986d2dddc"},
+"meta": {"description":"Collection of docs/tools/resources for reverse engineering and working with video game file formats.","defaultBranch":"master","topics":["awesome","awesome-list","awesome-lists","curated-list","file-format","file-format-library","file-formats","files","game","list"],"readmeSha":"556065fe3330907828e6e0ae9916ef21b07bc323"},
 "members": [
 "XeNTaXBackup/XeNTaXBackup.github.io",
 "RetroReversing/retroReversing",

@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome Fuzzing(or Fuzz Testing) for software security","defaultBranch":"master","topics":["awesome-list","awesome","fuzzing","fuzz-testing","cpuu"],"readmeSha":"56831ba3787684d2f2b8d748367aa82192f673ce"},
+"meta": {"description":"A curated list of awesome Fuzzing(or Fuzz Testing) for software security","defaultBranch":"master","topics":["awesome-list","awesome","fuzzing","fuzz-testing","cpuu"],"readmeSha":"f7440bfba6b12dd968f77961ebdcf1f83713a6c7"},
 "members": [
 "antonio-morales/Fuzzing101",
 "purseclab/fuzzusb",

@@ -1,6 +1,7 @@
 {
-"meta": {"description":"A curated list of awesome open source projects for creating agentic operating systems, AI agents, and tools for the future of autonomous computing.","defaultBranch":"main","topics":["agent-frameworks","agentic-os","agentos","ai-agents","ai-agents-automation","ai-agents-framework","autonomous-agents","awesome","awesome-list","llm"],"readmeSha":"a93fa9d68cfdce93adca30a3ee4b05d6941fd5a7"},
+"meta": {"description":"A curated list of awesome open source projects for creating agentic operating systems, AI agents, and tools for the future of autonomous computing.","defaultBranch":"main","topics":["agent-frameworks","agentic-os","agentos","ai-agents","ai-agents-automation","ai-agents-framework","autonomous-agents","awesome","awesome-list","llm"],"readmeSha":"6f364b1896fa8434acdc751ddb64a26be950b120"},
 "members": [
+"aohp-os/aohp",
 "aaif-goose/goose",
 "elizaOS/eliza",
 "n8n-io/n8n",
@@ -51,6 +52,7 @@
 "browserless/browserless",
 "monteslu/vibe-eyes",
 "browser-use/browser-harness",
+"masakaai/jet-browser",
 "Panniantong/Agent-Reach",
 "feder-cr/Jobs_Applier_AI_Agent",
 "browser-use/browser-use",
@@ -153,6 +155,8 @@
 "xzf-thu/VoiceMem",
 "x1xhlol/system-prompts-and-models-of-ai-tools",
 "lopopolo/harness-engineering",
+"TIGER-AI-Lab/ClawBench",
+"yagobski/agentleak",
 "LibreChat-AI/LibreChat",
 "moeru-ai/airi",
 "openclaw/openclaw",
@@ -168,13 +172,15 @@
 "cloudflare/agentic-inbox",
 "elie222/rakazo",
 "Companion-Inc/feynman",
+"maxkxd/extremely-autonomous-agents",
 "johnbean393/Sidekick",
 "n8n-io/nod",
 "zilliztech/claude-context",
 "metorial/metorial",
 "vercel-labs/json-render",
 "opensandbox-group/OpenSandbox",
-"monid-ai/monid"
+"monid-ai/monid",
+"waynehamadi/datacircle"
 ],
 "dropped": [
 ["2026-12-06","dot-agent/nextpy"],

@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A visualization grammar.","defaultBranch":"main","topics":["visualization-grammar","visualization","canvas","svg","vega","d3"],"readmeSha":"503f95f94697ddfd047081cd8c46af8915203869"},
+"meta": {"description":"A visualization grammar.","defaultBranch":"main","topics":["visualization-grammar","visualization","canvas","svg","vega","d3"],"readmeSha":"a56245719e2fc0ea3acdbc15724c1d4297a7a7a9"},
 "members": [
 "vega/logos",
 "vega/.github"

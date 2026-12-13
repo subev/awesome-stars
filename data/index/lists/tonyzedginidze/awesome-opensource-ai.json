@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Curated list of the best truly open-source AI projects, models, tools, and infrastructure. Daily updated.","defaultBranch":"main","topics":["agents","ai","artificial-intelligence","awesome","awesome-list","generative-ai","llm","machine-learning","mlops","open-source"],"readmeSha":"45bcaa19736f24ad58c0914219873dd4ddc28e02"},
+"meta": {"description":"Curated list of the best truly open-source AI projects, models, tools, and infrastructure. Daily updated.","defaultBranch":"main","topics":["agents","ai","artificial-intelligence","awesome","awesome-list","generative-ai","llm","machine-learning","mlops","open-source"],"readmeSha":"8e3b955fc6b6cf2bcce3862ca8ceecde7c5342db"},
 "members": [
 "pytorch/pytorch",
 "tensorflow/tensorflow",
@@ -183,7 +183,6 @@
 "kvcache-ai/ktransformers",
 "mozilla-ai/llamafile",
 "xorbitsai/inference",
-"alibaba/rtp-llm",
 "Lightning-AI/LitServe",
 "ModelTC/LightLLM",
 "theroyallab/tabbyAPI",
@@ -316,6 +315,8 @@
 "dualverse-ai/station",
 "optimiware/kodema",
 "sarthakguptadev/AppuBot",
+"AixleHQ/flow",
+"splashxmoon/friday-code",
 "agentgateway/agentgateway",
 "superradcompany/microsandbox",
 "agent-substrate/substrate",
@@ -523,7 +524,6 @@
 "superlinear-ai/raglite",
 "Azure/agent-landing-zone",
 "langchain4j/langchain4j",
-"dluc/kernel-memory",
 "neuml/txtai",
 "RUC-NLPIR/FlashRAG",
 "arc53/DocsGPT",
@@ -614,7 +614,6 @@
 "bilibili/GPT-SoVITS",
 "jamiepine/voicebox",
 "abus-aikorea/voice-pro",
-"debpalash/VoiceStudio",
 "lightningpixel/modly",
 "nerfstudio-project/gsplat",
 "MrNeRF/LichtFeld-Studio",
@@ -756,6 +755,7 @@
 "solvi-ai/solvi",
 "karmendra8386/argus",
 "Cygnux-Labs/Tracekit",
+"trustabl/agent-network-access-probe",
 "LiveBench/LiveBench",
 "EleutherAI/lm-evaluation-harness",
 "stanford-crfm/helm",
@@ -976,7 +976,6 @@
 "ColinGPT9/clips-studio",
 "quietbin/voz-mac",
 "yynxxxxx/Codex-X",
-"Dodaios/Dodaios",
 "conrader/plainsay",
 "vadimchernets/poly-duo",
 "itsdestin/youcoded",
@@ -1128,6 +1127,7 @@
 "tokenwatt/tokenwatt-verify",
 "runledger/Runledger",
 "neurophant/punchtape",
+"trustabl/agent-reliability-analyzer",
 "gepa-ai/gepa",
 "juyterman1000/entroly",
 "KhazP/vibe-coding-prompt-template",
@@ -1163,5 +1163,11 @@
 "archestack/best-of-ai",
 "ianwieds/awesome-ai-agents",
 "pacocartones/free-llm-api-hub"
+],
+"dropped": [
+["2026-12-13","alibaba/rtp-llm"],
+["2026-12-13","dluc/kernel-memory"],
+["2026-12-13","debpalash/VoiceStudio"],
+["2026-12-13","Dodaios/Dodaios"]
 ]
 }

@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome JSON Schema resources, tutorials, tools, and more","defaultBranch":"master","topics":["awesome","awesome-list","json","json-schema","jsonschema","openapi","openapi3","asyncapi","schema-registry","jsonapi"],"readmeSha":"475b2bd1ddd87cc27e351ecd880a804f98a74d76"},
+"meta": {"description":"A curated list of awesome JSON Schema resources, tutorials, tools, and more","defaultBranch":"master","topics":["awesome","awesome-list","json","json-schema","jsonschema","openapi","openapi3","asyncapi","schema-registry","jsonapi"],"readmeSha":"6a088e1630517a15f9f11939fc1d4167bb4dc41d"},
 "members": [
 "sindresorhus/awesome",
 "sourcemeta/jsonschema",

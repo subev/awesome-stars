@@ -1,11 +1,12 @@
 {
-"meta": {"description":"Wardley maps community hub. Useful Wardley mapping resources","defaultBranch":"main","topics":["wardley-maps","awesome","awesome-list","wardleymaps","simon-wardley","strategy"],"readmeSha":"888b451fcaf2c89be97435ce5ea9ef7e6b5b55cd"},
+"meta": {"description":"Wardley maps community hub. Useful Wardley mapping resources","defaultBranch":"main","topics":["wardley-maps","awesome","awesome-list","wardleymaps","simon-wardley","strategy"],"readmeSha":"6d1be6bed143650b585834ec8304f624dac8ad06"},
 "members": [
 "andrewharmellaw/wardley-maps-book",
 "damonsk/onlinewardleymaps",
 "damonsk/obsidian-wardley-maps",
 "anjackson/ipywardley",
 "DavidGamba/go-wardley",
+"Miragon/modeler-suite",
 "cdaniel/doctrine",
 "monkeypants/cli-owm",
 "harrylove/wardley-omnigraffle",

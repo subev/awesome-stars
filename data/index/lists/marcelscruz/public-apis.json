@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A collaborative list of public APIs for developers","defaultBranch":"main","topics":["apis","lists","open-source","public-api","public-apis","resources","awesome","awesome-list","hacktoberfest"],"readmeSha":"1a814a911e24ad28f5d62d24b85057b35b7d0bb9"},
+"meta": {"description":"A collaborative list of public APIs for developers","defaultBranch":"main","topics":["apis","lists","open-source","public-api","public-apis","resources","awesome","awesome-list","hacktoberfest"],"readmeSha":"4e7d0e3e2e6800487998f78c79b0236266a38888"},
 "members": [
 "justadudewhohacks/face-api.js",
 "wh-iterabb-it/meowfacts",
@@ -20,6 +20,7 @@
 "EverexIO/Ethplorer",
 "btcid/indodax-official-api-docs",
 "fawazahmed0/currency-api",
+"azeemkafridi/bulkpublish-api",
 "polarspetroll/ciprand",
 "fawazahmed0/cloudflare-trace-api",
 "burhanuday/cors-proxy",

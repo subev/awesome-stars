@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Curated list of kubectl plugins","defaultBranch":"master","topics":["kubectl-plugins","awesome-list","kubectl","kubernetes"],"readmeSha":"64284aa9a4abcd86a38d5cbdccbae0b55a189b22"},
+"meta": {"description":"Curated list of kubectl plugins","defaultBranch":"master","topics":["kubectl-plugins","awesome-list","kubectl","kubernetes"],"readmeSha":"f3c0cfda148b0749827c67a96e8fcc395bc9e1eb"},
 "members": [
 "sindresorhus/awesome",
 "kubernetes-sigs/krew",
@@ -110,6 +110,9 @@
 "Shoalcheck/shoalcheck",
 "BodhiSatvik/kubectl-audit-tenant",
 "runtimez-com/kube-upgrade-check",
+"somaz94/kube-diff",
+"andronaft/kube-belay",
+"mochiwright/can-i-lose-data",
 "jordanwilson230/kubectl-plugins",
 "ahmetb/kubectl-extras",
 "FikaWorks/kubectl-plugins",

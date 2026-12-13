@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome Steam Deck software, resources and more.","defaultBranch":"main","topics":["awesome","awesome-list","steam","steam-deck","valve","airscript","airscripts","hacktoberfest","handheld","sindresorhus"],"readmeSha":"da2519019b4f2f7841eb6d7719aa2f49392711f9"},
+"meta": {"description":"A curated list of awesome Steam Deck software, resources and more.","defaultBranch":"main","topics":["awesome","awesome-list","steam","steam-deck","valve","airscript","airscripts","handheld","sindresorhus"],"readmeSha":"f8ec2e08f829601015c771dfbd173744e9e237fc"},
 "members": [
 "89luca89/distrobox",
 "ValShaped/rwfus",
@@ -45,7 +45,7 @@
 "localsend/localsend",
 "unknownskl/greenlight",
 "moonlight-stream/moonlight-qt",
-"LizardByte/Sunshine",
+"SunshineStream/Sunshine",
 "syncthing/syncthing",
 "DavidDeSimone/OpenCloudSaves",
 "mcarlucci/decky-storage-cleaner",
@@ -62,5 +62,8 @@
 "SteamGridDB/decky-steamgriddb",
 "jurassicplayer/decky-autosuspend",
 "hulkrelax/hltb-for-deck"
+],
+"dropped": [
+["2026-12-13","LizardByte/Sunshine"]
 ]
 }

@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome things related to Suricata","defaultBranch":"main","topics":["awesome","awesome-list","ids","ips","lists","nsm","suricata"],"readmeSha":"62a08059331dc786ff8c793fe7bcc4671221138a"},
+"meta": {"description":"A curated list of awesome things related to Suricata","defaultBranch":"main","topics":["awesome","awesome-list","ids","ips","lists","nsm","suricata"],"readmeSha":"1ad6cdb1fa9e1d3e978602ad5e89f235d20fe652"},
 "members": [
 "deepfence/PacketStreamer",
 "Center-Sun/suricata-kafka-output",
@@ -40,6 +40,7 @@
 "StamusNetworks/suricata-analytics",
 "cisagov/Malcolm",
 "jasonish/evebox",
+"MRFrazer25/Auto-Defender",
 "klingerko/nids-rule-library",
 "quadrantsec/suricata-rules",
 "Cluster25/detection",
@@ -61,6 +62,7 @@
 "StamusNetworks/Amsterdam",
 "dtouzeau/artica-suricata",
 "FCSC-FR/shovel",
+"matijazezelj/nib",
 "jasonish/experimental-suricata-training",
 "ccdcoe/CDMCS",
 "ReversecLabs/leonidas",

@@ -1,7 +1,6 @@
 {
-"meta": {"description":"A curated list of awesome things related to Framer prototyping tool","defaultBranch":"master","topics":["framer-prototype","framer-studio","framerjs","prototype","framer","framer-resources","awesome","awesome-list","autocode","video-course"],"readmeSha":"9068c7a8a4438f5d5e5da8915435d81a951f0ca5"},
+"meta": {"description":"A curated list of awesome things related to Framer prototyping tool","defaultBranch":"master","topics":["framer-prototype","framer-studio","framerjs","prototype","framer","framer-resources","awesome","awesome-list","autocode","video-course"],"readmeSha":"6f59afa71c0f50fdea3d8fffb9042462ef210c80"},
 "members": [
-"sindresorhus/awesome",
 "peteschaffner/framer-googlefonts",
 "petterheterjag/TabBarModule",
 "isaacw/framer-animation-collections",
@@ -89,5 +88,8 @@
 "robotdestroy/Framer-Snippets-Library",
 "mattsjohnston/Stitch",
 "alexchantastic/framer-seed"
+],
+"dropped": [
+["2026-12-13","sindresorhus/awesome"]
 ]
 }

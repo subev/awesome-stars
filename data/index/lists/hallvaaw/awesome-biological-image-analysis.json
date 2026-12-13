@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of software, tools, pipelines, plugins etc. for image analysis related to biological questions.","defaultBranch":"main","topics":["biology","imaging","microscopy","segmentation","imagej","cellprofiler","image-analysis","awesome","awesome-list","bioimage-analysis"],"readmeSha":"e82da63eddeef04e385c7613fd50ae94cf0449c8"},
+"meta": {"description":"A curated list of software, tools, pipelines, plugins etc. for image analysis related to biological questions.","defaultBranch":"main","topics":["biology","imaging","microscopy","segmentation","imagej","cellprofiler","image-analysis","awesome","awesome-list","bioimage-analysis"],"readmeSha":"0fe87aac0cb148828e0d87b4ad86781b21da6201"},
 "members": [
 "Slicer/Slicer",
 "SchmollerLab/Cell_ACDC",
@@ -78,6 +78,7 @@
 "ocampor/image-quality",
 "tlambert03/LLSpy",
 "HuanglabPurdue/NCS",
+"Xinzhe99/OpenFocus",
 "quantixed/CellMigration",
 "trackmate-sc/TrackMate",
 "quantixed/TrackMateR",
@@ -88,7 +89,6 @@
 "HistoCleanQUB/HistoClean",
 "labsyspharm/minerva-story",
 "Dana-Farber-AIOS/pathml",
-"Bayer-Group/paquo",
 "Olament/DeepMushroom",
 "hsueh-lab/FFT",
 "vrrenske/BactMAP",
@@ -99,6 +99,7 @@
 "CBICA/CaPTk",
 "Jhsmit/ColiCoords",
 "davidbhr/CompactionAnalyzer",
+"vishal9045/fiji-confocal-workflows",
 "cytomining/cytominer-database",
 "gcharvin/DetecDiv",
 "mianalysis/mia",
@@ -119,6 +120,7 @@
 "HohlbeinLab/OpenMicroscopy"
 ],
 "dropped": [
-["2026-09-04","PreibischLab/RS-FISH"]
+["2026-09-04","PreibischLab/RS-FISH"],
+["2026-12-13","Bayer-Group/paquo"]
 ]
 }

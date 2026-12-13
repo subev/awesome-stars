@@ -1,10 +1,13 @@
 {
-"meta": {"description":"TiDB is built for agentic workloads that grow unpredictably, with ACID guarantees and native support for transactions, analytics, and vector search. No data silos. No noisy neighbors. No infrastructure ceiling.","defaultBranch":"master","topics":["distributed-database","distributed-transactions","tidb","database","scale","mysql","htap","sql","cloud-native","serverless"],"readmeSha":"af96c39633d38d5e62f635756db7a4110e3f2d83"},
+"meta": {"description":"TiDB is built for agentic workloads that grow unpredictably, with ACID guarantees and native support for transactions, analytics, and vector search. No data silos. No noisy neighbors. No infrastructure ceiling.","defaultBranch":"master","topics":["distributed-database","distributed-transactions","tidb","database","scale","mysql","htap","sql","cloud-native","serverless"],"readmeSha":"b3249315d2c762427ce282b1506aa0a5eac044e3"},
 "members": [
 "pingcap/community",
-"pingcap/tidb-map",
 "syndtr/goleveldb",
 "boltdb/bolt",
-"facebook/rocksdb"
+"meta/rocksdb"
+],
+"dropped": [
+["2026-12-13","pingcap/tidb-map"],
+["2026-12-13","facebook/rocksdb"]
 ]
 }

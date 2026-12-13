@@ -1,5 +1,5 @@
 {
-"meta": {"description":"List of awesome GTK (3/4) applications","defaultBranch":"trunk","topics":["gtk","gtk3","gnome","awesome-list","gtk4","awesome"],"readmeSha":"301207fa0fb9e254347551ea5917ef27884baf58"},
+"meta": {"description":"List of awesome GTK (3/4) applications","defaultBranch":"trunk","topics":["gtk","gtk3","gnome","awesome-list","gtk4","awesome"],"readmeSha":"e005f5848aacda993939598da2108b424ba88d76"},
 "members": [
 "sindresorhus/awesome",
 "elementary/music",
@@ -128,6 +128,7 @@
 "lakinduakash/linux-wifi-hotspot",
 "johnfactotum/foliate",
 "futurepress/epub.js",
+"gagafes/malferma-libro",
 "elementary/calculator",
 "cassidyjames/dippi",
 "parnoldx/nasc",
@@ -158,6 +159,7 @@
 "Philip-Scott/Spice-up",
 "Nokse22/teleprompter",
 "phase1geo/Actioneer",
+"gagafes/blind-pew",
 "StreamController/StreamController",
 "emmanueltouzery/cigale",
 "ranfdev/Notify",
@@ -298,6 +300,7 @@
 "elementary/monitor",
 "jorchube/monitorets",
 "greatscottgadgets/packetry",
+"themechanic-dev/server-controller",
 "sigmaSd/Stimulator",
 "fsobolev/timeswitch",
 "an-anime-team/an-anime-game-launcher",

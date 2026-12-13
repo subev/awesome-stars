@@ -1,5 +1,5 @@
 {
-"meta": {"description":"This repo includes Claude prompt curation to use Claude better.","defaultBranch":"main","topics":["anthropic","anthropic-claude","chatgpt","chatgpt-4","chatgpt3","claude","claude-ai","openai","openai-chatgpt","prompt"],"readmeSha":"57d815568a507f9beffecee5bfd69729337b7852"},
+"meta": {"description":"This repo includes Claude prompt curation to use Claude better.","defaultBranch":"main","topics":["anthropic","anthropic-claude","chatgpt","chatgpt-4","chatgpt3","claude","claude-ai","openai","openai-chatgpt","prompt"],"readmeSha":"4b3998e183cfde0513e74c8f394845840369c5bd"},
 "members": [
 "EmbraceAGI/awesome-chatgpt-zh",
 "anthropics/prompt-eng-interactive-tutorial",

@@ -1,6 +1,7 @@
 {
-"meta": {"description":"An awesome list of complex systems science resources","defaultBranch":"main","topics":["complex-systems","awesome","awesome-list"],"readmeSha":"1a2798d6a969f54b6594174e33d1e756af03a507"},
+"meta": {"description":"An awesome list of complex systems science resources","defaultBranch":"main","topics":["complex-systems","awesome","awesome-list"],"readmeSha":"112848e4c45ea8375421302aea5499fa80179731"},
 "members": [
+"Kypaku/cellular-automata-explorer",
 "MathOnco/HAL",
 "briatte/awesome-network-analysis"
 ]

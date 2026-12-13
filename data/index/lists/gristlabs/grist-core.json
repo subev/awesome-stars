@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Grist is the evolution of spreadsheets.","defaultBranch":"main","topics":["awesome","database","spreadsheet"],"readmeSha":"11eab7e740a0077710bad0597a357d73c257e4d3"},
+"meta": {"description":"Grist is the evolution of spreadsheets.","defaultBranch":"main","topics":["awesome","database","spreadsheet"],"readmeSha":"408d3e20e172645fb2fa1526c342c4bc1ec3f4e5"},
 "members": [
 "gristlabs/grist-desktop",
 "gristlabs/grist-static",

@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of battle-tested tools, frameworks, and best practices for building scalable, production-grade Retrieval-Augmented Generation (RAG) systems.","defaultBranch":"main","topics":["python","rag","awesome","awesome-list","curated-list","generative-ai","llm","llmops","mlops","retrieval-augmented-generation"],"readmeSha":"d6c4e824a94b57dd18f54bc13b01ddf4c8a6625f"},
+"meta": {"description":"A curated list of battle-tested tools, frameworks, and best practices for building scalable, production-grade Retrieval-Augmented Generation (RAG) systems.","defaultBranch":"main","topics":["python","rag","awesome","awesome-list","curated-list","generative-ai","llm","llmops","mlops","retrieval-augmented-generation"],"readmeSha":"d23766f6c0e4f9a1cd3da3848fb4814feb975fc8"},
 "members": [
 "sindresorhus/awesome",
 "steven2358/awesome-generative-ai",
@@ -12,7 +12,7 @@
 "agentset-ai/agentset",
 "stanfordnlp/dspy",
 "pathwaycom/pathway",
-"SciPhi-AI/R2R",
+"ehl-markets/R2R",
 "infiniflow/ragflow",
 "unclecode/crawl4ai",
 "docling-project/docling",
@@ -97,6 +97,7 @@
 "BerriAI/litellm",
 "Portkey-AI/gateway",
 "maximhq/bifrost",
+"mnfst/llm-gateway",
 "Helicone/helicone",
 "AgentOps-AI/tokencost",
 "openmeterio/openmeter",
@@ -111,6 +112,7 @@
 ["2026-11-07","truefoundry/cognita"],
 ["2026-11-07","weaviate/Verba"],
 ["2026-11-07","tonydzi/verbatim-citation-gate"],
-["2026-11-07","protectai/llm-guard"]
+["2026-11-07","protectai/llm-guard"],
+["2026-12-13","SciPhi-AI/R2R"]
 ]
 }

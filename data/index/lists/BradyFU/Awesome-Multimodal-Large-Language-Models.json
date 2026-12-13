@@ -1,5 +1,5 @@
 {
-"meta": {"description":":sparkles::sparkles:Latest Advances on Multimodal Large Language Models","defaultBranch":"main","topics":["instruction-tuning","instruction-following","large-vision-language-model","visual-instruction-tuning","multi-modality","in-context-learning","large-language-models","large-vision-language-models","multimodal-chain-of-thought","multimodal-in-context-learning"],"readmeSha":"01376356129cf81ab912dd6bc1a3ebe1f251cfe6"},
+"meta": {"description":":sparkles::sparkles:Latest Advances on Multimodal Large Language Models","defaultBranch":"main","topics":["instruction-tuning","instruction-following","large-vision-language-model","visual-instruction-tuning","multi-modality","in-context-learning","large-language-models","large-vision-language-models","multimodal-chain-of-thought","multimodal-in-context-learning"],"readmeSha":"cc492ed91a43befe857cf1358ff0a65867b966bd"},
 "members": [
 "VITA-MLLM/VITA",
 "VITA-MLLM/VITA-Audio",
@@ -25,7 +25,7 @@
 "deepseek-ai/DeepSeek-OCR",
 "NVlabs/OmniVinci",
 "SenseTime-FVG/InteractiveOmni",
-"EvolvingLMMs-Lab/LLaVA-OneVision-2",
+"EvolvingLMMs-Lab/LLaVA-OneVision-2.5",
 "QwenLM/Qwen3-Omni",
 "OpenGVLab/InternVL",
 "yfzhang114/Thyme",
@@ -146,7 +146,7 @@
 "NExT-GPT/NExT-GPT",
 "UCSC-VLAA/Sight-Beyond-Text",
 "OpenGVLab/LLaMA-Adapter",
-"InternRobotics/PointLLM",
+"Sage-PhysicalAI/PointLLM",
 "HYPJUDY/Sparkles",
 "opendatalab/MLLM-DataEngine",
 "PVIT-official/PVIT",
@@ -324,7 +324,6 @@
 "ncsoft/cap2qa",
 "OpenM3D/M3DBench",
 "OpenGVLab/InternVideo",
-"Danielxu0208/MultiHaystack",
 "shreshthsaini/Beyond8Bits",
 "LightChen233/M3CoT",
 "alenai97/MiCEval",
@@ -343,6 +342,9 @@
 "dropped": [
 ["2026-09-19","apple/ml-ferret"],
 ["2026-10-03","DCDmllm/Momentor"],
-["2026-10-03","DCDmllm/Cheetah"]
+["2026-10-03","DCDmllm/Cheetah"],
+["2026-12-13","EvolvingLMMs-Lab/LLaVA-OneVision-2"],
+["2026-12-13","InternRobotics/PointLLM"],
+["2026-12-13","Danielxu0208/MultiHaystack"]
 ]
 }

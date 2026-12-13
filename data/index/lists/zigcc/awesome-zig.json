@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A collaborative list of awesome Zig libraries and resources. ","defaultBranch":"main","topics":["zig","ziglang","bun","mach","andrew-kelley","awesome-list","zig-lib","zig-library","zig-package","awesome"],"readmeSha":"797a7a09f4421d8b271c2a0441afa750239edcd2"},
+"meta": {"description":"A collaborative list of awesome Zig libraries and resources. ","defaultBranch":"main","topics":["zig","ziglang","bun","mach","andrew-kelley","awesome-list","zig-lib","zig-library","zig-package","awesome"],"readmeSha":"f75d058ed392dde635f34cf1945c5e6a127f2cf1"},
 "members": [
 "Zigistry/Zigistry",
 "jinzhongjia/znvim",
@@ -68,6 +68,8 @@
 "aikoschurmann/jsift",
 "BRATAN-CORP/clap",
 "im-ng/zf",
+"im-ng/cronz",
+"im-ng/failsafe.zig",
 "kubkon/bold",
 "zackradisic/rust-vs-zig",
 "lucascompython/zigXrustXc",
@@ -248,6 +250,7 @@
 "squeek502/zua",
 "Vexu/toy-lang",
 "rotkonetworks/zish",
+"kamalogudah/fola",
 "Ronsor/riscv-zig",
 "leecannon/zriscv",
 "jtgoen/zig-chip-8",
@@ -374,6 +377,9 @@
 "lispking/kvdb",
 "pedronaugusto/chronicle",
 "antflydb/antfly",
+"im-ng/cassandra.zig",
+"im-ng/mongodb.zig",
+"im-ng/mysql.zig",
 "kooparse/zalgebra",
 "ziglibs/zlm",
 "omaraaa/VecFns",
@@ -414,6 +420,7 @@
 "h0rv/openai.zig",
 "h0rv/anthropic.zig",
 "h0rv/openresponses.zig",
+"efesozen/codebale",
 "zerotech-studio/zack",
 "Thomvanoorschot/zigma",
 "gernest/base32",
@@ -586,7 +593,8 @@
 "kassane/range-v3",
 "kassane/benchmark",
 "Thomvanoorschot/boring_tls",
-"happystraw/libui-ng"
+"happystraw/libui-ng",
+"asciimoth/zpg"
 ],
 "dropped": [
 ["2026-11-29","aikoschurmann/zog"],

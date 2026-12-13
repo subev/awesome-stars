@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Directory of open source tools for online trust and safety","defaultBranch":"main","topics":["online-safety","safety","trust-and-safety","roost","roost-tools"],"readmeSha":"f8b5dae68c449341a8588020e0bfca5ba4a97e6a"},
+"meta": {"description":"Directory of open source tools for online trust and safety","defaultBranch":"main","topics":["online-safety","safety","trust-and-safety","roost","roost-tools"],"readmeSha":"ed0ab4d4290fc0f5350e575fb9b638a7760272cd"},
 "members": [
 "yeyintminthuhtut/Awesome-Red-Teaming",
 "PhishyAlice/awesome-phishing",
@@ -49,6 +49,7 @@
 "wikimedia/mediawiki-extensions-SmiteSpam",
 "taskforcesh/bullmq",
 "meta/content-review-filters",
+"roostorg/coop",
 "ello/ncmec_reporting",
 "be0vlk/owlculus",
 "CIB-Mango-Tree/CIB-Mango-Tree-Website",

@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome tools, content and projects using k6","defaultBranch":"main","topics":["load-testing","performance-monitoring","performance-testing","test-automation","testing","testing-tools","awesome","awesome-list","k6"],"readmeSha":"3a83a13fe5351e3927f977dac5b3a590fe5ffa26"},
+"meta": {"description":"A curated list of awesome tools, content and projects using k6","defaultBranch":"main","topics":["load-testing","performance-monitoring","performance-testing","test-automation","testing","testing-tools","awesome","awesome-list","k6"],"readmeSha":"2fc06d80554f98d71be07b3acd073a0c029129f0"},
 "members": [
 "grafana-cold-storage/k6-learn",
 "grafana-cold-storage/k6-oss-workshop",
@@ -26,13 +26,15 @@
 "grafana-cold-storage/jmeter-to-k6",
 "simbadltd/k6-junit",
 "simbadltd/k6-expect",
+"stavares843/k6-cdn-cache",
+"stavares843/k6-server-timing",
 "grafana/xk6-client-tracing",
 "grafana-cold-storage/xk6-disruptor",
 "grafana-cold-storage/xk6-exec",
 "grafana/xk6-kubernetes",
 "grafana/xk6-loki",
 "grafana-cold-storage/xk6-notification",
-"grafana/xk6-output-influxdb",
+"grafana-cold-storage/xk6-output-influxdb",
 "grafana-cold-storage/xk6-output-kafka",
 "grafana-cold-storage/xk6-output-timescaledb",
 "grafana/xk6-client-prometheus-remote",
@@ -41,7 +43,7 @@
 "anycable/xk6-cable",
 "golioth/xk6-coap",
 "szkiba/xk6-dotenv",
-"dvlden/xk6-ethereum",
+"brightdata-com/xk6-ethereum",
 "grafana/xk6-faker",
 "avitalique/xk6-file",
 "szkiba/xk6-g0",
@@ -67,6 +69,8 @@
 "denji/awesome-http-benchmark"
 ],
 "dropped": [
-["2026-10-03","distributedlabs/xk6-ethereum"]
+["2026-10-03","distributedlabs/xk6-ethereum"],
+["2026-12-13","grafana/xk6-output-influxdb"],
+["2026-12-13","dvlden/xk6-ethereum"]
 ]
 }

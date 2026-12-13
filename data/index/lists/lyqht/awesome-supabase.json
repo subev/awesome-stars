@@ -1,27 +1,27 @@
 {
-"meta": {"description":"Official awesome-list of Supabase Starters & Resources ⚡️ ","defaultBranch":"main","topics":["awesome","awesome-list","supabase"],"readmeSha":"08e60d5b8246da68affa34b70d6885cb0c84888a"},
+"meta": {"description":"Official awesome-list of Supabase Starters & Resources ⚡️ ","defaultBranch":"main","topics":["awesome","awesome-list","supabase"],"readmeSha":"351d8af59af88163cd7d0d8845f87af962be7635"},
 "members": [
 "supabase/supabase",
-"supabase-community/expo-stripe-payments-with-supabase-functions",
 "supabase-community/flutter-stripe-payments-with-supabase-functions",
-"JMaylor/vuepabase",
-"Razikus/supabase-nextjs-template",
 "koji0701/supabase-react-social-media-starter",
 "turbostarter/extro",
 "coremvp/Hikari",
-"jadynekena/supabase-googlesheet",
 "dreamlit-ai/lovable-cloud-to-supabase-exporter",
 "dsplce-co/supabase-plus",
+"psteinroe/supabase-cache-helpers",
+"singh-inder/supabase-automated-self-host",
+"reylosql/reylo",
+"shsunmoonlee/self-hosted-supabase",
+"supabase-community/expo-stripe-payments-with-supabase-functions",
+"JMaylor/vuepabase",
+"Razikus/supabase-nextjs-template",
+"jadynekena/supabase-googlesheet",
 "lyqht/Octokit-lite",
 "lyqht/generate-supabase-db-types-github-action",
-"psteinroe/supabase-cache-helpers",
 "pgstack-io/bemi-supabase-js",
-"singh-inder/supabase-automated-self-host",
 "dataflows-au/supabase-sms-hook",
 "Juliusolsson05/pharos-ai",
-"reylosql/reylo",
-"supabase-community/firebase-to-supabase",
-"shsunmoonlee/self-hosted-supabase"
+"supabase-community/firebase-to-supabase"
 ],
 "dropped": [
 ["2026-11-29","BemiHQ/bemi-supabase-js"]

@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome ggplot2 tutorials, packages etc.","defaultBranch":"master","topics":["ggplot2","ggplot2-themes","data-visualization","geoms","scales"],"readmeSha":"c8109e37dcc3c08c93385185d4a33eee463a94ec"},
+"meta": {"description":"A curated list of awesome ggplot2 tutorials, packages etc.","defaultBranch":"master","topics":["ggplot2","ggplot2-themes","data-visualization","geoms","scales"],"readmeSha":"b0cb1ce2814c0df2f71fb1183502cbe5d3f98cf9"},
 "members": [
 "sindresorhus/awesome",
 "R-CoderDotCom/calendR",
@@ -209,6 +209,7 @@
 "martin-borkovec/ggparty",
 "s6juncheng/ggpval",
 "clement-lee/ggspec",
+"ABohynDOE/ggstackedsurv",
 "ashenoy-cmbi/grafify",
 "rcorty/ggQQunif",
 "ehrlinger/ggRandomForests",

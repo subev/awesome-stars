@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Awesome list for medical imaging agents: radiology agents, pathology agents, segmentation agents, medical VLM agents, self-evolving agents, benchmarks, datasets, tools, and papers.","defaultBranch":"main","topics":["agents","ai-agents","awesome","deep-learning","healthcare","medical-image-analysis","medical-imaging","radiology","trustworth-ai","awesome-list"],"readmeSha":"df5a0a5b4910346e00c28f881dbdcfa8b368cce2"},
+"meta": {"description":"Awesome list for medical imaging agents: radiology agents, pathology agents, segmentation agents, medical VLM agents, self-evolving agents, benchmarks, datasets, tools, and papers.","defaultBranch":"main","topics":["agents","ai-agents","awesome","deep-learning","healthcare","medical-image-analysis","medical-imaging","radiology","trustworth-ai","awesome-list"],"readmeSha":"cacd56191a1c61792dee19986ffd4a69de21c155"},
 "members": [
 "Nanboy-Ronan/awesome-medical-ai-papers",
 "bowang-lab/MedRAX",
@@ -80,6 +80,7 @@
 "BIABench/BIABench",
 "stanfordmlgroup/MedAgentBench",
 "zhuqh19/UltraG-Bench",
+"byhwhite/MedDM-Bench",
 "yitong-qiao/MedUIGym",
 "Jia7878/MedCUA-BenchMark",
 "MAGIC-AI4Med/RadABench",

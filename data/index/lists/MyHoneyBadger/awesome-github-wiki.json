@@ -1,5 +1,5 @@
 {
-"meta": {"description":":neckbeard: Awesome list GitHub Wikis","defaultBranch":"main","topics":["awesome","awesome-list","awesome-wiki","github","github-wiki","awesomeness","stackoverflow","stackoverflow-answer","stackoverflow-questions","trending-repositories"],"readmeSha":"0cbf5d8f7d40f31f3c8bc8097189d8125dcbe077"},
+"meta": {"description":":neckbeard: Awesome list GitHub Wikis","defaultBranch":"main","topics":["awesome","awesome-list","awesome-wiki","github","github-wiki","awesomeness","stackoverflow","stackoverflow-answer","stackoverflow-questions","trending-repositories"],"readmeSha":"95d7bed8bafc43eebdabbe2308e4c48f4d12ae9b"},
 "members": [
 "Netflix/Hystrix",
 "aws/aws-parallelcluster",
@@ -9,7 +9,7 @@
 "apple/foundationdb",
 "google/guava",
 "hyperledger-cacti/cacti",
-"uber/NullAway",
+"apache/nullaway",
 "internetarchive/openlibrary",
 "JustArchiNET/ArchiSteamFarm",
 "GyulyVGC/sniffnet",
@@ -23,6 +23,7 @@
 ],
 "dropped": [
 ["2026-10-31","facebook/hhvm"],
-["2026-10-31","react/react-native"]
+["2026-10-31","react/react-native"],
+["2026-12-13","uber/NullAway"]
 ]
 }

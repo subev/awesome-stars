@@ -1,11 +1,14 @@
 {
-"meta": {"description":"List of libraries, tools and APIs for web scraping and data processing.","defaultBranch":"master","topics":["web-scraping","crawling","crawling-framework","crawling-python","crawling-tool","scraping","scraping-framework","scraping-python","scraping-tool","webscraping"],"readmeSha":"8ea93bd2557ce64fbc07c4d7bc4c8c78017b4942"},
+"meta": {"description":"List of libraries, tools and APIs for web scraping and data processing.","defaultBranch":"master","topics":["web-scraping","crawling","crawling-framework","crawling-python","crawling-tool","scraping","scraping-framework","scraping-python","scraping-tool","webscraping"],"readmeSha":"d5aac34c82ab8071a2fafb504da64739e9b8da25"},
 "members": [
 "lorien/awesome-web-scraping",
 "dhamaniasad/HeadlessBrowsers",
 "curl/curl",
 "lorien/awesome-pastebins",
-"anderspitman/awesome-tunneling"
+"anderspitman/awesome-tunneling",
+"iipc/awesome-web-archiving",
+"igorbarinov/awesome-data-engineering",
+"mxschmitt/awesome-playwright"
 ],
 "dropped": [
 ["2026-11-29","vinta/awesome-python"],

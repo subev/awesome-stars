@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome Electron alternatives.","defaultBranch":"main","topics":["electron-alternatives","electron","pwa","cross-platform-desktop-app-dev","awesome-list"],"readmeSha":"b959406f43ce5f2cd3bc7c5eb0049a2c95d38d12"},
+"meta": {"description":"A curated list of awesome Electron alternatives.","defaultBranch":"main","topics":["electron-alternatives","electron","pwa","cross-platform-desktop-app-dev","awesome-list"],"readmeSha":"6d14d8b0bd9b4f6d744fe66580f30e7bb1f0b2c3"},
 "members": [
 "Elanis/web-to-desktop-framework-comparison",
 "tealsnow/awesome-electron-alternatives",
@@ -106,9 +106,11 @@
 "phusion/traveling-ruby",
 "gtk-rs/gtk4-rs",
 "tauri-apps/tauri",
+"project-oxreact/oxreact",
 "zed-industries/zed",
 "longbridge/gpui-kit",
 "glimapp/glim",
+"xuckless/parallax",
 "tw93/Pake",
 "pisaiah/ui",
 "malisipi/mui",

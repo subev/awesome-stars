@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of delightful Appium resources.","defaultBranch":"master","topics":["inspector","docker-appium","appium-tests","cloud-solution","appium-tutorials","appium","appium-android","appium-ios","awesome-appium"],"readmeSha":"8758e7b31823561f92ef6b9cea46b11b54e19fc3"},
+"meta": {"description":"A curated list of delightful Appium resources.","defaultBranch":"master","topics":["inspector","docker-appium","appium-tests","cloud-solution","appium-tutorials","appium","appium-android","appium-ios","awesome-appium"],"readmeSha":"2029ff6e70b56202b6cab582ad9faa10d29a6053"},
 "members": [
 "sindresorhus/awesome",
 "appium/appium",
@@ -21,13 +21,16 @@
 "budtmo/docker-android",
 "aluedeke/appium-android",
 "softsam/docker-appium",
+"test-zeus-ai/testzeus-hearth",
 "vostride/agent-qa",
 "priyankshah217/AppiumCucumberTest",
+"Manina-AI/appium-manina-plugin",
 "isonic1/Appium-Native-Crawler",
 "WasiqB/coteafs-appium",
 "mozarkai/optics-framework",
 "AppiumTestDistribution/PageObjectPatternAppium",
 "AppiumTestDistribution/AppiumTestDistribution",
+"ghost-in-the-droid/android-agent",
 "zosmaai/zosma-qa",
 "majdukovic/frontrow"
 ]

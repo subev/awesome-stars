@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome pipeline toolkits inspired by Awesome Sysadmin","defaultBranch":"master","topics":["awesome-list","workflow"],"readmeSha":"71160a458e5c16d657cbb1269af4ef994248b33d"},
+"meta": {"description":"A curated list of awesome pipeline toolkits inspired by Awesome Sysadmin","defaultBranch":"master","topics":["awesome-list","workflow"],"readmeSha":"7afccdcfa5a92f47fa4a5d8adc5cbfaa317f3236"},
 "members": [
 "kahun/awesome-sysadmin",
 "yadage/adage",
@@ -41,6 +41,7 @@
 "gwforg/gwf",
 "apache/hamilton",
 "argoproj-labs/hera",
+"temple-compute/horus-runtime",
 "It4innovations/HyperLoom",
 "It4innovations/hyperqueue",
 "kedro-org/kedro",

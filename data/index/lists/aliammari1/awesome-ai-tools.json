@@ -1,12 +1,11 @@
 {
-"meta": {"description":"Curated collection of 100+ AI tools designed to enhance productivity and creativity, featuring live demos and APIs for developers","defaultBranch":"main","topics":["awesome","awesome-list","curated-list","productivity","tool","tools","utility","web-services","ai-tools","artificial-intelligence"],"readmeSha":"7ffe6755fe2bcb32004a225f524350e925e7fc45"},
+"meta": {"description":"Find 500+ AI tools by task across 19 categories. Compare pricing and open-source status, or download the CC0 catalog as JSON or CSV.","defaultBranch":"main","topics":["awesome","awesome-list","curated-list","productivity","ai-tools","artificial-intelligence","ai-agents","ai-directory","cc0","developer-tools"],"readmeSha":"1ce17cbf233af16992cbef5e9cb09817eb53f1ea"},
 "members": [
 "huggingface/smolagents",
 "agentscope-ai/agentscope",
 "OpenHands/OpenHands",
 "OakcoderX/solopup-memory",
 "browser-use/browser-use",
-"taskade/taskade",
 "Comfy-Org/ComfyUI",
 "orime-org/breatic",
 "Shiaoming123/readme-skills",
@@ -19,16 +18,22 @@
 "vostride/agent-qa",
 "makorise/codex-local-hub",
 "Ducksss/codex-profiles",
+"Leonard-IT/fix-this-page",
 "rlaope/oh-my-hermes",
 "Quinnod345/ponder",
 "zai-org/GLM-4",
 "future-agi/future-agi",
+"molly554/whiteboard-ai-tutor",
 "marcotcr/lime",
 "shap/shap",
+"bentoml/BentoML",
 "Significant-Gravitas/AutoGPT",
 "microsoft/autogen",
 "openai/swarm",
 "langflow-ai/langflow",
 "FlowiseAI/Flowise"
+],
+"dropped": [
+["2026-12-13","taskade/taskade"]
 ]
 }

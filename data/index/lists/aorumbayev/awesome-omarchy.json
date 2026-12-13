@@ -1,5 +1,5 @@
 {
-"meta": {"description":"⚡A curated list of awesome omarchy resources","defaultBranch":"main","topics":["archlinux","hyprland","omarchy","omarchy-theme","walker","waybar","wayland","awesome","awesome-list","awesome-omarchy"],"readmeSha":"57b80db2e6b2dc37272aecf92ba17ae8de2eafb5"},
+"meta": {"description":"⚡A curated list of awesome omarchy resources","defaultBranch":"main","topics":["archlinux","hyprland","omarchy","omarchy-theme","walker","waybar","wayland","awesome","awesome-list","awesome-omarchy"],"readmeSha":"2058437a0fbd155b5806de52f1a822f10e07b4e0"},
 "members": [
 "omacom/omarchy",
 "nilszeilon/armarchy",
@@ -19,6 +19,7 @@
 "akitaonrails/ai-usagebar",
 "thisisgm/omarchy-pods",
 "RidgetopAi/backstory",
+"eyadsibai/beam-tv",
 "tmn73/omarchy-calendar",
 "promaaa/sync-calendar-omarchy",
 "mryll/claudebar",

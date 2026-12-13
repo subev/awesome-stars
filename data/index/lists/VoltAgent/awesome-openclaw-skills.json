@@ -1,5 +1,5 @@
 {
-"meta": {"description":"The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw Skills Registry.🦞","defaultBranch":"main","topics":["agent-skills","awesome-list","clawdbot","clawdbot-skill","clawd","clawdhub","moltbot","moltbot-skills","openclaw","openclaw-skills"],"readmeSha":"b101a55d6700ab1c3592ef3895cafcf9fbc6adb1"},
+"meta": {"description":"The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw Skills Registry.🦞","defaultBranch":"main","topics":["agent-skills","awesome-list","clawdbot","clawdbot-skill","clawd","clawdhub","moltbot","moltbot-skills","openclaw","openclaw-skills"],"readmeSha":"05c3d3110eec72b037cc622aaa5845976658ec75"},
 "members": [
 "VoltAgent/awesome-openclaw-skills",
 "VoltAgent/official-mcp-servers",

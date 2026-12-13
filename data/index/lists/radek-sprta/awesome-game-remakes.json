@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Actively maintained open-source game remakes.","defaultBranch":"main","topics":["awesome","awesome-list","games","game","remake","engine"],"readmeSha":"936af43e55e4adb53882a4f7d9191891d6077621"},
+"meta": {"description":"Actively maintained open-source game remakes.","defaultBranch":"main","topics":["awesome","awesome-list","games","game","remake","engine"],"readmeSha":"cafe72e8e2fb9701c3d24d6d4cc569c04a3334ab"},
 "members": [
 "VelocityRa/awesome-game-file-format-reversing",
 "michelpereira/awesome-open-source-games",
@@ -70,7 +70,6 @@
 "LaughingInPurgatory/guardian",
 "luisfae/GradiusRemake",
 "007hacky007/kdo-chce-bit-milionare",
-"IbsYoussef/Maze-Runner-FPS",
 "ahmadraza2730/Metal-Slug-Remake",
 "Javanaise/mrboom-libretro",
 "ForNeVeR/O21",
@@ -95,7 +94,7 @@
 "xtreme8000/BetterSpades",
 "lunarmeadow/barrett",
 "bibendovsky/bstone",
-"pragyaangaur/Can-It-Run-Minecraft",
+"pragyaangaur/can-it-run-minecraft",
 "ArnoAnsems/CatacombGL",
 "Panzerschrek/Chasm-Reverse",
 "chocolate-doom/chocolate-doom",
@@ -111,6 +110,7 @@
 "dsda-org/dsda-doom",
 "ericwa/ericw-tools",
 "edge-classic/EDGE-classic",
+"krazyjakee/etgold",
 "QW-Group/ezquake-source",
 "freedoom/freedoom",
 "themuffinator/FnQ3",
@@ -341,7 +341,7 @@
 "codenamecpp/GLKeeper",
 "afwbkbc/glsmac",
 "JobbeDeluxe/grenzmark",
-"zsdani68-cell/green-turkiye",
+"zsdani68-cell/PhoneHackScan",
 "loosecannons/grid-wars",
 "CesarAugustoAndrade/game-hex-tactics",
 "Nadawoo/invazion",
@@ -363,6 +363,7 @@
 "SFTtech/openage",
 "OpenApoc/OpenApoc",
 "openblack/openblack",
+"krazyjakee/OpenCan",
 "tomluchowski/OpenDungeonsPlus",
 "OpenE2140/OpenE2140",
 "OpenRA/OpenRA",
@@ -443,6 +444,9 @@
 ["2026-11-14","Odrannnn/MetroidPrimePort"],
 ["2026-11-22","Supermedo/bloodborne_pc"],
 ["2026-11-22","Kynwi/Sunny-Survival-Remake-Code"],
-["2026-12-06","masaru-star/JS.Hakoniwa-Island"]
+["2026-12-06","masaru-star/JS.Hakoniwa-Island"],
+["2026-12-13","IbsYoussef/Maze-Runner-FPS"],
+["2026-12-13","pragyaangaur/Can-It-Run-Minecraft"],
+["2026-12-13","zsdani68-cell/green-turkiye"]
 ]
 }

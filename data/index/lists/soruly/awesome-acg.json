@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome technologies related to Anime, Comic and Games","defaultBranch":"master","topics":["awesome","awesome-list","anime"],"readmeSha":"a811cbdc153b2f6222d51327612686f5de0c9b43"},
+"meta": {"description":"A curated list of awesome technologies related to Anime, Comic and Games","defaultBranch":"master","topics":["awesome","awesome-list","anime"],"readmeSha":"591129825e152437352b990ef11015122f9a3edf"},
 "members": [
 "sindresorhus/awesome",
 "mon/0x40-web",
@@ -77,6 +77,7 @@
 "moeoverflow/animeloop-cli",
 "Kiteretsu77/APISR",
 "spillerrec/cgCompress",
+"CXP-2024/gpt-anime-denoise",
 "deepghs/imgutils",
 "lllyasviel/MangaCraft",
 "spillerrec/Overmix",

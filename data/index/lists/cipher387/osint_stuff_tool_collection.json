@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A collection of several hundred online tools for OSINT","defaultBranch":"main","topics":["osint","socmint","geoint","humint","hacking","tools","toolset","cybersecurity","awesome","awesome-list"],"readmeSha":"76c4ea57e803922e02853fef6568db3d3048ea5d"},
+"meta": {"description":"A collection of several hundred online tools for OSINT","defaultBranch":"main","topics":["osint","socmint","geoint","humint","hacking","tools","toolset","cybersecurity","awesome","awesome-list"],"readmeSha":"e1e86790bf4655a3ac0008d8b920b9b37245238a"},
 "members": [
 "netlas-io/netlas-cookbook",
 "mcasrom/nearme-osint",
@@ -203,6 +203,8 @@
 "m8sec/pymeta",
 "ggggghhhhyyyy/creatorprivacykit-public",
 "fazal-bhinder/lossless-metadata",
+"PeakProductivity/image-metadata-inspector-core",
+"0xDrummer/metadata-inspector",
 "ageitgey/face_recognition",
 "aaarghhh/a_TON_of_privacy",
 "ritchiemwewa/searchcode-python",
@@ -322,6 +324,7 @@
 "Dimaslg/osintBOX",
 "adi0x90/attifyos",
 "dev-lu/osint_toolkit",
+"soxoj/awesome-osint-mcp-servers",
 "letox4/OsintHunter",
 "matamorphosis/Scrummage",
 "Lucksi/Mr.Holmes",
