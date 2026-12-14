@@ -1,5 +1,5 @@
 {
-"meta": {"description":"💎 The Missing Cheatsheet for Ruby","defaultBranch":"master","topics":["ruby","cheatsheet","awesome","basic","programming","lambdas","loop","range","hash","yield"],"readmeSha":"ba99517beda4ca0f5bc08e0c2f26bc646310dbeb"},
+"meta": {"description":"💎 The Missing Cheatsheet for Ruby","defaultBranch":"master","topics":["ruby","cheatsheet","awesome","basic","programming","lambdas","loop","range","hash","yield"],"readmeSha":"b23d8a5612a8274acb4064ebef0ae7e399adbfb6"},
 "members": [
 "microsoft/winget-cli",
 "rbenv/rbenv",

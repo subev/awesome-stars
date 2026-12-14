@@ -1,5 +1,5 @@
 {
-"meta": {"description":"⚡ Awesome AI Gateway — pick an AI gateway from 280+ (LiteLLM, OpenRouter, Portkey, Kong, Higress, new-api, Bifrost) by cost, security & compliance, learn how they work from a 9-chapter handbook, test them with open tools, and verify every number yourself. Reproducible benchmarks, bilingual, refreshed daily.","defaultBranch":"main","topics":["ai-gateway","ai-infrastructure","api-gateway","awesome","awesome-list","litellm","llm","llm-gateway","llm-proxy","llm-router"],"readmeSha":"d735e3a1e9753d9cc3a66254dc8ff7a0ee3c24cd"},
+"meta": {"description":"⚡ Awesome AI Gateway — pick an AI gateway from 280+ (LiteLLM, OpenRouter, Portkey, Kong, Higress, new-api, Bifrost) by cost, security & compliance, learn how they work from a 9-chapter handbook, test them with open tools, and verify every number yourself. Reproducible benchmarks, bilingual, refreshed daily.","defaultBranch":"main","topics":["ai-gateway","ai-infrastructure","api-gateway","awesome","awesome-list","litellm","llm","llm-gateway","llm-proxy","llm-router"],"readmeSha":"954d3f3083324c64f38cad8a66212619f653b847"},
 "members": [
 "cuihuan/llm-gateway-bench",
 "tbphp/gpt-load",
@@ -115,7 +115,6 @@
 "obot-platform/obot",
 "fdmtl/director",
 "lasso-security/mcp-gateway",
-"anthony-chaudhary/fak",
 "archestra-ai/archestra",
 "AmoyLab/Unla",
 "ascending-llc/jarvis-registry",
@@ -149,7 +148,6 @@
 "jianshuo/ccglass",
 "Continuum-AI-Corp/OrcaReplay",
 "spenceclark/Vessel",
-"theluckystrike/tapvow",
 "kubernetes-sigs/gateway-api-inference-extension",
 "vllm-project/aibrix",
 "llm-d/llm-d",
@@ -217,6 +215,8 @@
 ["2026-11-08","romgX/openrelay"],
 ["2026-11-15","caelum0x/railyard"],
 ["2026-11-15","ArmorerLabs/Armorer-Guard"],
-["2026-12-07","seakee/CPA-Manager-Plus"]
+["2026-12-07","seakee/CPA-Manager-Plus"],
+["2026-12-14","anthony-chaudhary/fak"],
+["2026-12-14","theluckystrike/tapvow"]
 ]
 }

@@ -1,5 +1,5 @@
 {
-"meta": {"description":"","defaultBranch":"master","topics":[],"readmeSha":"6c16ded246f7a0954f1ab4c9d4ed9bef892d194d"},
+"meta": {"description":"","defaultBranch":"master","topics":[],"readmeSha":"741221d2629eb6f3edf5c30d6de78746a8ec90cf"},
 "members": [
 "arcboxlabs/expo-libghostty",
 "jiahaog/flutter_ghostty",
@@ -30,14 +30,14 @@
 "neurosnap/zmx",
 "OpenFabrica/aster",
 "jrgp/better-screen",
-"btmux-dev/btmux",
+"oodi-dev/oodi",
 "jossephus/chuchu",
 "mahdiarfrm/conterm",
 "hualet/deepin-terminal-ghostty",
 "sethdeckard/deviceterm",
 "starling-browser/dotty",
 "rwc9u/emacs-libgterm",
-"amanfromsolan/enso",
+"enso-hq/enso",
 "blaine/fantastty",
 "rsml/forge",
 "vikgmdev/forgetty",
@@ -143,6 +143,8 @@
 ["2026-10-18","neurosnap/footty"],
 ["2026-11-01","nek0der/limpid"],
 ["2026-11-15","buntec/btmux"],
-["2026-11-15","thdxg/macterm"]
+["2026-11-15","thdxg/macterm"],
+["2026-12-14","btmux-dev/btmux"],
+["2026-12-14","amanfromsolan/enso"]
 ]
 }

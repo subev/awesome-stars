@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Curated Collection of BCI resources","defaultBranch":"master","topics":["neurotechx"],"readmeSha":"f65d99ef8b06f7d8fc53d6297dd2f997caa7dd4c"},
+"meta": {"description":"Curated Collection of BCI resources","defaultBranch":"master","topics":["neurotechx"],"readmeSha":"98b7d431d9f401cecc9c913b464f1ee0b54f000c"},
 "members": [
 "sindresorhus/awesome",
 "adam-p/markdown-here",
@@ -7,6 +7,7 @@
 "NeuroAIHub/BrainPilot",
 "tayal-sarthak/edf2csv",
 "tayal-sarthak/edfcore",
+"gavrasd/electrograph-neurosky",
 "sccn/BCILAB",
 "bbci/bbci_public",
 "thunder-project/thunder",
@@ -40,7 +41,8 @@
 "katie356/BrainwaveAnalyzer",
 "neurotech-berkeley/neurotech-course",
 "inclusive-brains/prometheus-bci",
-"okbalefthanded/awesome-bci-reviews"
+"okbalefthanded/awesome-bci-reviews",
+"cabibbz/awesome-intracortical-bci"
 ],
 "dropped": [
 ["2026-11-15","nmc-costa/neuroprime"],

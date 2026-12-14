@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Curated list of framework component libraries for UI styles/toolkit","defaultBranch":"master","topics":["components","library","component-library","toolkit","ui-components","ui-kit","ui-toolkit","awesome","awesome-list","framework"],"readmeSha":"afba2c35c4e20103b86b9121fe5fb8e34e558c5e"},
+"meta": {"description":"Curated list of framework component libraries for UI styles/toolkit","defaultBranch":"master","topics":["components","library","component-library","toolkit","ui-components","ui-kit","ui-toolkit","awesome","awesome-list","framework"],"readmeSha":"bea959bb33871c0f73dd16982ff78e407bafe2f9"},
 "members": [
 "anubhavsrivastava/awesome-ux-design-styles",
 "arwes/arwes",
@@ -17,6 +17,7 @@
 "cloudflare/cf-ui",
 "chakra-ui/chakra-ui",
 "auth0/cosmos",
+"goozz-ui/goozz-ui",
 "froala/react-froala-design-blocks",
 "elastic/eui",
 "ElemeFE/element-react",
@@ -173,7 +174,7 @@
 "ant-design/ant-design-mobile-rn",
 "carbon-native/carbon-native",
 "nachos-ui/nachos-ui",
-"necolas/react-native-web",
+"react/react-native-web",
 "GeekyAnts/NativeBase",
 "panza-org/panza",
 "adbayb/react-native-android-kit",
@@ -256,6 +257,7 @@
 ],
 "dropped": [
 ["2026-08-29","Radian-os/radianui"],
-["2026-10-03","uiv-lib/uiv"]
+["2026-10-03","uiv-lib/uiv"],
+["2026-12-14","necolas/react-native-web"]
 ]
 }

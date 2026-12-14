@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome Notion related things.","defaultBranch":"main","topics":["awesome-list","notion"],"readmeSha":"824222ccf2fa34b5b14c5885b6c582c323d13ea9"},
+"meta": {"description":"A curated list of awesome Notion related things.","defaultBranch":"main","topics":["awesome-list","notion"],"readmeSha":"8844249c04105bc6245cb4ca05c23929488158af"},
 "members": [
 "sindresorhus/awesome",
 "transitive-bullshit/nextjs-notion-starter-kit",
@@ -10,9 +10,16 @@
 "velsa/notehost",
 "Myastr0/mk-notes",
 "notion-enhancer/notion-enhancer",
+"igorsaevets/page2ai-extension",
+"radityajay/notionctl",
 "elblogbruno/NotionAI-MyMind",
+"rushhiii/viora",
 "ariary/notionterm",
+"samdsgn-studio/raycast-notion-id-extractor",
 "LitoMore/simple-icons-cdn",
+"andrzejchm/notion-cli",
+"shopsavvy/notion-shopsavvy",
+"cruisekkk/trading-ledger",
 "Wittlesus/indie-hacker-toolkit",
 "NotionX/react-notion-x",
 "janniks/vue-notion",
@@ -26,6 +33,7 @@
 "notionsdk/notion-sdk-kotlin",
 "splitbee/notion-api-worker",
 "cstrnt/notion-api",
+"kirvigen/notion-private-api-mcp",
 "yeukfei02/notion-sdk-deno",
 "5am-code/laravel-notion-api",
 "asnunes/notion-page-to-html",
@@ -33,7 +41,9 @@
 "MerkulovDaniil/notion4ever",
 "brd6/notion-sdk-php",
 "yannbolliger/notion-exporter",
-"TomFrankly/notion-helper",
-"4ier/notion-cli"
+"TomFrankly/notion-helper"
+],
+"dropped": [
+["2026-12-14","4ier/notion-cli"]
 ]
 }

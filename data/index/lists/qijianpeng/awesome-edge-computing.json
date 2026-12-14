@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome edge computing, including Frameworks, Simulators, Tools, etc.","defaultBranch":"master","topics":["edge-computing","fog-computing","edge-ai","awesome-list","edge-intelligence","lightweight-framework","simulation","simulators","emulation","serveless"],"readmeSha":"b32192164d4f116e52336a26a0ff45c627dfd488"},
+"meta": {"description":"A curated list of awesome edge computing, including Frameworks, Simulators, Tools, etc.","defaultBranch":"master","topics":["edge-computing","fog-computing","edge-ai","awesome-list","edge-intelligence","lightweight-framework","simulation","simulators","emulation","serveless"],"readmeSha":"f387ea5e57b737aa04a7f08d7f9185ca118b3e32"},
 "members": [
 "CausalSim/Unbiased-Trace-Driven-Simulation",
 "Cloudslab/cloudsim",
@@ -90,6 +90,7 @@
 "magnific0/wondershaper",
 "alibaba/clusterdata",
 "qub-blesson/DeFog",
+"OpenBMB/EC2-Bench",
 "anguoyang/rk-bench",
 "mlcommons/inference",
 "BNN-UPC/NetworkModelingDatasets",
@@ -144,6 +145,7 @@
 "VainF/Isomorphic-Pruning",
 "uTensor/uTensor",
 "crespum/edge-ai",
+"Premchand006/awesome-edge-ai",
 "yarncraft/awesome-edge"
 ],
 "dropped": [

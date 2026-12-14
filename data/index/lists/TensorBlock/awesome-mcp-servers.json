@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A comprehensive collection of Model Context Protocol (MCP) servers","defaultBranch":"main","topics":["anthropic","awesome","genai","mcp","mcp-server","mcp-server-discovery","mcp-servers","model-context-protocol"],"readmeSha":"bebc792c2529eb230df2385c3d13cff30d447451"},
+"meta": {"description":"Community-curated MCP server index with project profiles, install-config previews, and a public API. Maintained by TensorBlock.","defaultBranch":"main","topics":["anthropic","awesome","genai","mcp","mcp-server","mcp-server-discovery","mcp-servers","model-context-protocol"],"readmeSha":"b8d8a524fdd41f71f4ea98aaa7ac9ac83152047d"},
 "members": [
 "TensorBlock/lagrange-plugins"
 ],

@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of OPA related tools, frameworks and articles","defaultBranch":"main","topics":["opa","open-policy-agent","openpolicyagent","opa-library","awesome","awesome-list","security","policy-as-code"],"readmeSha":"4c8dac055959a40a26e0dd74a2281d461c2fa5ab"},
+"meta": {"description":"A curated list of OPA related tools, frameworks and articles","defaultBranch":"main","topics":["opa","open-policy-agent","openpolicyagent","opa-library","awesome","awesome-list","security","policy-as-code"],"readmeSha":"7e6a655236ceb0bdcb6da369e641bba0c04ea5b6"},
 "members": [
 "sindresorhus/awesome",
 "open-policy-agent/opa",
@@ -53,6 +53,7 @@
 "sangkeon/java-opa-wasm",
 "matrix-org/rust-opa-wasm",
 "nickdeis/python-opa-wasmtime",
+"dyokto/zopa",
 "snyk/cli",
 "plexsystems/konstraint",
 "sighupio/gatekeeper-policy-manager",
@@ -107,7 +108,7 @@
 "developer-guy/monitor-opa-gatekeeper",
 "ashutosh-narkar/openapi-to-rego",
 "mhausenblas/temporal-opa",
-"authorizon/opal",
+"permitio/opal",
 "aavarghese/opa-schema-examples",
 "opcr-io/policy",
 "snyk/snyk-iac-rules",
@@ -119,7 +120,8 @@
 "Void3110/rego-skill",
 "StyraOSS/mcov",
 "HZMonama/regolab",
-"kanywst/mcp-opa-authz",
+"dyokto/mcp-opa-authz",
+"OrygnsCode/opa-mcp-server",
 "Snowflake-Labs/sansshell",
 "m-mizutani/goast",
 "cisagov/ScubaGear",
@@ -132,6 +134,8 @@
 ],
 "dropped": [
 ["2026-10-10","StyraOSS/opa-kafka-plugin"],
-["2026-10-10","StyraOSS/opa-aws-cloudformation-hook"]
+["2026-10-10","StyraOSS/opa-aws-cloudformation-hook"],
+["2026-12-14","authorizon/opal"],
+["2026-12-14","kanywst/mcp-opa-authz"]
 ]
 }

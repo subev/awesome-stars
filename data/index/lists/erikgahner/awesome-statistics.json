@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated collection of links to statistics material","defaultBranch":"main","topics":["awesome","data-analysis","data-visualization","statistics"],"readmeSha":"3825358bd97b900ebb1e0f211de5feeb6d6aa351"},
+"meta": {"description":"A curated collection of links to statistics material","defaultBranch":"main","topics":["awesome","data-analysis","data-visualization","statistics"],"readmeSha":"ac119e8a0d683866f6bd650a30b07fd03cca085e"},
 "members": [
 "sindresorhus/awesome",
 "causaltext/causal-text-papers",
@@ -18,8 +18,10 @@
 "iamericfletcher/awesome-r-learning-resources",
 "donnemartin/data-science-ipython-notebooks",
 "norvig/pytudes",
-"dabeaz-course/python-mastery",
 "EconometricsBySimulation/RStata",
 "BIDS/reproducibility-wg"
+],
+"dropped": [
+["2026-12-14","dabeaz-course/python-mastery"]
 ]
 }

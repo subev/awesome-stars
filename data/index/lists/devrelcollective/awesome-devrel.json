@@ -1,9 +1,10 @@
 {
-"meta": {"description":"Awesome Developer Relations resources curated by the DevRel Collective","defaultBranch":"main","topics":["awesome-list","devrel","speaking-resources","cfps","awesome-lists"],"readmeSha":"c944e2d3fe0fd7c39366c0ed87541817980fd93a"},
+"meta": {"description":"Awesome Developer Relations resources curated by the DevRel Collective","defaultBranch":"main","topics":["awesome-list","devrel","speaking-resources","cfps","awesome-lists"],"readmeSha":"a2202c6dd024d1be6227cf38370c7640cad12ca1"},
 "members": [
 "slatedocs/slate",
 "jpetazzo/container.training",
 "googlecodelabs/tools",
+"vercel/virtual-event-starter-kit",
 "Mermade/widdershins",
 "GitbookIO/gitbook",
 "lettier/gifcurry",

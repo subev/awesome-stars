@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of JUCE modules, templates, plugins, oh my!","defaultBranch":"main","topics":["awesome-list","juce","juce-framework"],"readmeSha":"0aeebfa91a46579966fdd05e7251e595525894f9"},
+"meta": {"description":"A curated list of JUCE modules, templates, plugins, oh my!","defaultBranch":"main","topics":["awesome-list","juce","juce-framework"],"readmeSha":"744e0ba99f380c599e95ae7e8266598ab49bd198"},
 "members": [
 "FigBug/Gin",
 "Chowdhury-DSP/chowdsp_utils",
@@ -93,8 +93,8 @@
 "unplugred/vsts",
 "greyboxaudio/SG-323",
 "calgoheen/cStop",
-"hqrrr/PerceptoMap",
 "tobanteAudio/modEQ",
+"hqrrr/PerceptoMap",
 "Chowdhury-DSP/CHOW",
 "stekyne/PhaseVocoder",
 "QVbDev/quantumVerb",

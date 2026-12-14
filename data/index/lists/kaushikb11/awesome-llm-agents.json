@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome LLM agents frameworks.","defaultBranch":"main","topics":["agents","langchain","llm"],"readmeSha":"926f87a114b6b11bf47693e9f28dedfb7fbe219b"},
+"meta": {"description":"A curated list of awesome LLM agents frameworks.","defaultBranch":"main","topics":["agents","langchain","llm"],"readmeSha":"d7ceebde36443cba8311bdbbc72f2aa9bb6e51a7"},
 "members": [
 "sindresorhus/awesome",
 "openclaw/openclaw",
@@ -47,13 +47,13 @@
 "Intelligent-Internet/CommonGround",
 "Detrol/quorum-cli",
 "whiteducksoftware/flock",
-"sandydasari/openacme",
 "MarlBurroW/hivekeep",
+"sandydasari/openacme",
 "NikitaDmitrieff/auto-co-meta",
 "AtomicBot-ai/atomic-agent",
 "777genius/agent-teams-ai",
 "sipyourdrink-ltd/bernstein",
-"h5i-dev/h5i",
+"nocompiler-dev/h5i",
 "swarmclawai/swarmclaw",
 "Charlie85270/Dorothy",
 "daxaur/openpaw",
@@ -115,6 +115,7 @@
 ["2026-08-29","EvoAgentX/EvoAgentX"],
 ["2026-09-12","Perseus-Computing-LLC/perseus"],
 ["2026-11-15","sagiyaacoby/TeamHero"],
-["2026-12-07","vectorize-io/hindsight"]
+["2026-12-07","vectorize-io/hindsight"],
+["2026-12-14","h5i-dev/h5i"]
 ]
 }

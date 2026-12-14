@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A collection of awesome football (national teams, clubs, match schedules, players, stadiums, etc.) datasets","defaultBranch":"master","topics":[],"readmeSha":"4ed9a2f4c87fe024b54d27f278a26d3276161a5c"},
+"meta": {"description":"A collection of awesome football (national teams, clubs, match schedules, players, stadiums, etc.) datasets","defaultBranch":"master","topics":[],"readmeSha":"1634b9d9cde07157f385ef4aa0658932d19889a1"},
 "members": [
 "planetopendata/awesome-world",
 "openfootball/awesome-football",
@@ -18,6 +18,7 @@
 "awesomedata/apd-core",
 "somdeep/Statball",
 "probberechts/soccerdata",
+"marksixdata/football-basketball-results",
 "dwoony0909-tech/korean-football-team-names",
 "openfootball/worldcup",
 "estiens/world_cup_json",

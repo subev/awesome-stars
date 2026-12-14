@@ -1,5 +1,5 @@
 {
-"meta": {"description":"🇬🇪 A curated list of awesome libraries and packages specific/related to Georgia (country).","defaultBranch":"master","topics":["georgia","awesome","awesome-list"],"readmeSha":"b326eee008ed03b85eefbffa7fc57829098e0c83"},
+"meta": {"description":"🇬🇪 A curated list of awesome libraries and packages specific/related to Georgia (country).","defaultBranch":"master","topics":["georgia","awesome","awesome-list"],"readmeSha":"b297207354b68fa19b3db634f1834a08e6c153a8"},
 "members": [
 "Lotuashvili/laravel-smsoffice",
 "dimakura/magti",
@@ -19,6 +19,7 @@
 "dimakura/rs.ge",
 "bekatom/geo-services",
 "leon-wbr/rs-ge",
+"AllRates-Today/nbg-exchange-rate",
 "Stichoza/font-larisome",
 "Lotuashvili/BPGNateli",
 "thecotne/georgian-webfonts",
@@ -50,7 +51,10 @@
 "lorey/top-regional-repositories",
 "akalongman/geo-words",
 "bumbeishvili/georgian-tech-communities",
-"Anbani/anbani.js",
+"anbani/anbani",
 "zgabievi/laravel-onway"
+],
+"dropped": [
+["2026-12-14","Anbani/anbani.js"]
 ]
 }

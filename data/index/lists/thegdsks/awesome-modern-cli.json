@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of modern alternatives to classic command-line tools. Faster, prettier, smarter replacements for the Unix utilities you use every day.","defaultBranch":"main","topics":["awesome","awesome-list","cli","cli-tools","command-line","developer-tools","modern-unix","rust","terminal","terminal-tools"],"readmeSha":"cb49a5306efbd79793834826bf9922112239c135"},
+"meta": {"description":"A curated list of modern alternatives to classic command-line tools. Faster, prettier, smarter replacements for the Unix utilities you use every day.","defaultBranch":"main","topics":["awesome","awesome-list","cli","cli-tools","command-line","developer-tools","modern-unix","rust","terminal","terminal-tools"],"readmeSha":"ca39c887407eb52b342da46b4068b1ace831796f"},
 "members": [
 "sharkdp/bat",
 "aristocratos/btop",

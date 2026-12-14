@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A list of tools, blog posts, and other resources that further the use and adoption of OSCAL standards.","defaultBranch":"main","topics":[],"readmeSha":"17330065a2dc68310deb3ba07040d8756c70ece7"},
+"meta": {"description":"A list of tools, blog posts, and other resources that further the use and adoption of OSCAL standards.","defaultBranch":"main","topics":[],"readmeSha":"f8b9247f6fe3a2fd6bd8ab5193d11114dbf2b14c"},
 "members": [
 "sindresorhus/awesome",
 "CISecurity/CISControls_OSCAL",
@@ -42,11 +42,16 @@
 "RedHatGov/ocdb",
 "RedHatProductSecurity/oscal-automation-libs",
 "complytime/complyscribe",
+"philippkatsch/security-management-OSCAL",
 "risk-redux/control_freak",
 "gborough/roscal",
 "SHRGroup/oscal-cli",
+"Venturalitica/venturalitica-sdk",
 "wendellpiez/XMLjellysandwich",
+"Mihirajmera/agent-access-review",
+"antonbabenko/awesome-terraform-compliance",
 "bradh/ism-oscal",
+"badenh/nzism-oscal",
 "cyght-io/oscal-diagrams"
 ]
 }

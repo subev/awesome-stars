@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Mutation testing resources: how to make better code by introducing bugs","defaultBranch":"main","topics":["mutation-testing","mutation-analysis","awesome","awesome-list"],"readmeSha":"d9d3f8f1ba933332b81cc0c8b5d14401b7901348"},
+"meta": {"description":"Mutation testing resources: how to make better code by introducing bugs","defaultBranch":"main","topics":["mutation-testing","mutation-analysis","awesome","awesome-list"],"readmeSha":"3059231fa5b92697422b66115493b6f38f77a80d"},
 "members": [
 "kaiyuanw/MuAlloy",
 "gpetiot/Frama-C-Mutation",
@@ -11,7 +11,6 @@
 "TestingResearchIllinois/srciror",
 "thierry-tct/mart",
 "stryker-mutator/stryker-net",
-"ComparetheMarket/fettle",
 "Testura/Testura.Mutation",
 "Faultify/Faultify",
 "jstepien/mutant",
@@ -24,6 +23,7 @@
 "gomutants/gomutants",
 "gooze-dev/gooze",
 "gooze-dev/goozels",
+"ravistakumar/trysquare",
 "rudymatela/fitspec",
 "hcoles/pitest",
 "aliparsai/LittleDarwin",
@@ -31,7 +31,7 @@
 "stryker-mutator/stryker-js",
 "T4LEL/testtruth",
 "ofri-peretz/burgee",
-"azat-io/mootant",
+"mootantjs/mootant",
 "JosueMolinaMorales/mutant-kraken",
 "anschnapp/mutflow",
 "sixty-north/cosmic-ray",
@@ -73,6 +73,8 @@
 "sualeh/introduction-to-mutation-testing"
 ],
 "dropped": [
-["2026-09-26","simin-yuan/self-auditing-agent"]
+["2026-09-26","simin-yuan/self-auditing-agent"],
+["2026-12-14","ComparetheMarket/fettle"],
+["2026-12-14","azat-io/mootant"]
 ]
 }

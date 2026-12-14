@@ -1,5 +1,5 @@
 {
-"meta": {"description":"OSX and iOS related security tools","defaultBranch":"master","topics":["macos","osx","security","ios-security","osx-security","awesome-list","awesome"],"readmeSha":"075a2cfcd4ea598bcbe07a89c984a009fc8085a9"},
+"meta": {"description":"OSX and iOS related security tools","defaultBranch":"master","topics":["macos","osx","security","ios-security","osx-security","awesome-list","awesome"],"readmeSha":"214b013135648f09e7fff0cbafb87b7aec40fba2"},
 "members": [
 "YelpArchive/osxcollector",
 "jipegit/OSXAuditor",
@@ -41,6 +41,7 @@
 "Manuel-1312/lazyios",
 "Ostorlab/rasp",
 "Re13orn/IPA-Decrypt",
+"ntoledo319/podfreeze",
 "ReversecLabs/needle"
 ]
 }

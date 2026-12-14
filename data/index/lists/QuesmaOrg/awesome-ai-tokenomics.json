@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list on AI token economics: what tokens cost, where they get wasted, and how to cut the bill. Tools, benchmarks, papers, and copy-paste configs for the token economy of LLMs and coding agents.","defaultBranch":"main","topics":["agentic-coding","ai","awesome","awesome-list","claude-code","cost-optimization","llm","token-economics","tokenomics","ai-agents"],"readmeSha":"cfb95c617074bc68bf240134eee81b2685b369d8"},
+"meta": {"description":"A curated list on AI token economics: what tokens cost, where they get wasted, and how to cut the bill. Tools, benchmarks, papers, and copy-paste configs for the token economy of LLMs and coding agents.","defaultBranch":"main","topics":["agentic-coding","ai","awesome","awesome-list","claude-code","cost-optimization","llm","token-economics","tokenomics","ai-agents"],"readmeSha":"727492f7279830650924773a1756497e369df2bb"},
 "members": [
 "antiburn/antiburn",
 "ccusage/ccusage",
@@ -20,10 +20,11 @@
 "Arize-ai/phoenix",
 "liaohch3/claude-tap",
 "LMCache/LMCache",
-"messkan/prompt-cache",
+"skyndr/prompt-cache",
 "ggml-org/llama.cpp",
 "magnitudedev/magnitude",
 "ollama/ollama",
+"jundot/omlx",
 "mksglu/context-mode",
 "headroomlabs-ai/headroom",
 "yvgude/lean-ctx",
@@ -40,7 +41,9 @@
 "nikolai-vysotskyi/trace-mcp",
 "anthropics/claude-code",
 "maximhq/bifrost",
+"higress-group/higress",
 "BerriAI/litellm",
+"QuantumNous/new-api",
 "lucasrosati/claude-code-memory-setup",
 "thedotmack/claude-mem",
 "topoteretes/cognee",
@@ -72,8 +75,8 @@
 "NVIDIA/TensorRT-LLM",
 "vllm-project/vllm",
 "withcoral/coral",
-"roy-tong/Verovo",
 "OptimNow/cloud-finops-skills",
+"roy-tong/Verovo",
 "eunomia-bpf/ActPlane",
 "Justin0504/Aegis",
 "meta/mcpguard-dynamic",
@@ -81,6 +84,8 @@
 "Aider-AI/aider",
 "cline/cline",
 "OpenHands/OpenHands",
+"pacocartones/free-llm-api-hub",
+"pydantic/genai-prices",
 "TokenRhythm/claw-swe-bench",
 "ninjahawk/livenerf",
 "xiaowu0162/LongMemEval",
@@ -117,6 +122,7 @@
 ["2026-11-01","roy-tong/AgentMeasure"],
 ["2026-11-01","facebook/mcpguard-dynamic"],
 ["2026-11-15","phuryn/claude-usage"],
-["2026-11-29","Hannibal046/Awesome-LLM"]
+["2026-11-29","Hannibal046/Awesome-LLM"],
+["2026-12-14","messkan/prompt-cache"]
 ]
 }

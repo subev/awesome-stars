@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Curated list of KeePass-related projects","defaultBranch":"main","topics":["keepass","awesome","awesome-list","keepass-related","keepassx","keepassxc","keepasshttp","keepass-database","keepass-plugin","keepass2android"],"readmeSha":"ab0296a454265c787e8e9e16e185610d2a3f7eee"},
+"meta": {"description":"Curated list of KeePass-related projects","defaultBranch":"main","topics":["keepass","awesome","awesome-list","keepass-related","keepassx","keepassxc","keepasshttp","keepass-database","keepass-plugin","keepass2android"],"readmeSha":"60708a4911e2fc162699f9658f3799422bb3f895"},
 "members": [
 "dlech/KeePass2.x",
 "keepassxreboot/keepassxc",
@@ -19,6 +19,9 @@
 "BigToEstDev/kdbx-vault",
 "luotyzl/KeeRust",
 "jolovicdev/vaulty",
+"OpenVireo/openvireo",
+"OpenVireo/openvireo-sync-server",
+"OpenVireo/openvireo-browser",
 "wismna/ModernKeePass",
 "evpobr/KeePass4D",
 "zapps-ltd/ZKeypass",
@@ -39,7 +42,7 @@
 "yaroshevych/bypass",
 "kee-org/keevault",
 "kee-org/keevault2",
-"gynet/keewebx",
+"gynet/KeeWebX",
 "StudioCuda/KeePassNC",
 "keepass-web/source-application",
 "keenext/keenext",
@@ -417,7 +420,7 @@
 "GhostPack/KeeThief",
 "holly-hacker/KeePassHax",
 "keepassxreboot/keepassxc-specs",
-"CennoxX/KeePass_plugins",
+"CennoxX/KeePass-Plugin-Index",
 "onSec-fr/Keepass-Enhanced-Security-Configuration",
 "mendhak/keepass-and-keeagent-setup",
 "dirkheitzmann/keepass-plugins",
@@ -431,6 +434,8 @@
 ["2026-12-07","gesellix/keepass-node"],
 ["2026-12-07","btd/keepass-chrome"],
 ["2026-12-07","pfn/passifox"],
-["2026-12-07","gkardava/WinPass"]
+["2026-12-07","gkardava/WinPass"],
+["2026-12-14","gynet/keewebx"],
+["2026-12-14","CennoxX/KeePass_plugins"]
 ]
 }

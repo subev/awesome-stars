@@ -1,5 +1,5 @@
 {
-"meta": {"description":"curated list of projects with raspberry pi","defaultBranch":"master","topics":["raspberry-pi","3d-printing","kubernetes","cluster","energy"],"readmeSha":"5bddac66f6e8278bbacfc1d8be2a7f024a9931e7"},
+"meta": {"description":"curated list of projects with raspberry pi","defaultBranch":"master","topics":["raspberry-pi","3d-printing","kubernetes","cluster","energy"],"readmeSha":"5fa3a91a7ced2f9b2718f74872cc30d6ce46282b"},
 "members": [
 "LorenzoRogai/RaspberryRemoteControl",
 "gajjartejas/PiGo",
@@ -40,6 +40,7 @@
 "lucky-sideburn/piratepiwave",
 "solon/pi-zero-tft-adapter",
 "lasandell/RaspberryPi",
+"jizzzzz/bms-bench",
 "simonmonk/monk_raspberrypi",
 "simonmonk/raspberrypi_cookbook",
 "GeiserX/PiSpot-Show",

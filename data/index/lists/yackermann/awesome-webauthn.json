@@ -1,5 +1,5 @@
 {
-"meta": {"description":"🔐 A curated list of awesome WebAuthn and Passkey resources","defaultBranch":"main","topics":["awesome-list","awesome","webauthn","fido2","authentication","passkey","passkeys","passkeys-demo"],"readmeSha":"96ceab1345a388f793b387069f071d019d949e27"},
+"meta": {"description":"🔐 A curated list of awesome WebAuthn and Passkey resources","defaultBranch":"main","topics":["awesome-list","awesome","webauthn","fido2","authentication","passkey","passkeys","passkeys-demo"],"readmeSha":"ba024be27ab0207ab53530e956eab912ff5ee3f1"},
 "members": [
 "duo-labs/webauthn.io",
 "passwordless-lib/fido2-net-lib",
@@ -80,6 +80,7 @@
 "MasterKale/webauthn-previewer",
 "descope/virtualwebauthn",
 "martinpaljak/YAFU",
+"Skorchin-NET/net.skorchin.ykmanager",
 "developmeh/passkey-origin-validator",
 "inabajunmr/WebAuthnRecorder",
 "yackermann/fido-specs-and-certification-skill",

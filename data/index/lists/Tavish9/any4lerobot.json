@@ -1,5 +1,5 @@
 {
-"meta": {"description":"🎁 A collection of utilities for LeRobot.","defaultBranch":"main","topics":["openx","rlds","robomind","utils","agibot","robotics","lerobot","awesome","libero","robocasa"],"readmeSha":"ab32860bcb8a59e994a3ef0b3057536bdc4896f5"},
+"meta": {"description":"🎁 A collection of utilities for LeRobot.","defaultBranch":"main","topics":["openx","rlds","robomind","utils","agibot","robotics","lerobot","awesome","libero","robocasa"],"readmeSha":"bfa1230ebb1693e2b7952acdd89b33f489722441"},
 "members": [
 "huggingface/lerobot",
 "EO-Robotics/EO1",
@@ -38,12 +38,14 @@
 "RoboticsData/score_lerobot_episodes",
 "masato-ka/lero",
 "huggingface/lerobot-dataset-visualizer",
+"mosaico-labs/mosaico",
 "KalanosAI/kalanos",
 "noteflowai/robot-reel",
 "liorbenhorin/lerobot_so101_teleop",
 "fracapuano/robot-learning-tutorial",
 "learnsyslab/crisp_controllers",
 "ravediamond/lerobot-jetson",
-"ravediamond/paper-vs-hardware"
+"ravediamond/paper-vs-hardware",
+"zbrteamo/awesome-unitree-sdk2-ros2"
 ]
 }

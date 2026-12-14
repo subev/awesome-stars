@@ -1,11 +1,12 @@
 {
-"meta": {"description":"bangumi.tv 相关的坑","defaultBranch":"gh-pages","topics":["acg","bangumi","awesome-list"],"readmeSha":"2f3ad3b42e901c5cab042f84ebbff2492b04f935"},
+"meta": {"description":"bangumi.tv 相关的坑","defaultBranch":"gh-pages","topics":["acg","bangumi","awesome-list"],"readmeSha":"51c232ea18b339e8b5f33e866f505b413a97d0dd"},
 "members": [
 "czy0729/Bangumi",
 "ekibun/Bangumi",
 "edwardez/BangumiN",
 "lhyzf/Bangumi",
 "weizhenye/bangumi-mosaic-tile",
+"GeorgeSama-1/anime-atlas",
 "bangumi/api",
 "JeffersonQin/calibre-web-bgm",
 "bangumi/scripts",

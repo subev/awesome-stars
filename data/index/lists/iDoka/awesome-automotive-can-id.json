@@ -1,5 +1,5 @@
 {
-"meta": {"description":":tractor: Collect of CAN IDs and its payloads for various car brands/models in one place. Might be useful  for Cyber Security Researchers, Reverse Engineers, and Automotive Electronics Enthusiasts.","defaultBranch":"main","topics":["awesome","awesome-list","can","canbus","car-hacking","bus-monitoring","obd2","elm327","canutils","automotive"],"readmeSha":"fdba223f9fce547401bb7565664bf5833762b9a7"},
+"meta": {"description":":tractor: Collect of CAN IDs and its payloads for various car brands/models in one place. Might be useful  for Cyber Security Researchers, Reverse Engineers, and Automotive Electronics Enthusiasts.","defaultBranch":"main","topics":["awesome","awesome-list","can","canbus","car-hacking","bus-monitoring","obd2","elm327","canutils","automotive"],"readmeSha":"dcea733859da50686116fd1a0d0657b888c207c6"},
 "members": [
 "commaai/opendbc",
 "rusefi/rusefi_documentation",
@@ -15,10 +15,10 @@
 "SvetlAl/docs",
 "P1kachu/talking-with-cars",
 "VeryBusyBee/FiatMon",
+"rene-o/x290-body-can",
 "autti/abraham",
 "andrewraharjo/CAN-Bus-Hack_Prius_Focus",
 "msbence/ford-escape-mk2-can-id",
-"jakka351/FG-Falcon",
 "roncapat/Ford-Fiesta-MK5-MS-CAN-bus",
 "fereste/tablero",
 "thomastech/CAN2Cluster",
@@ -83,5 +83,8 @@
 "DeziderMesko/motocan",
 "iDoka/awesome-canbus",
 "iDoka/awesome-linbus"
+],
+"dropped": [
+["2026-12-14","jakka351/FG-Falcon"]
 ]
 }
