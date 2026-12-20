@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of modern Generative Artificial Intelligence projects and services","defaultBranch":"main","topics":["ai","artificial-intelligence","awesome-list","generative-ai","generative-art","large-language-models","llm","awesome"],"readmeSha":"43f84d60679ab0df5b9ba3168283173057232644"},
+"meta": {"description":"A curated list of modern Generative Artificial Intelligence projects and services","defaultBranch":"main","topics":["ai","artificial-intelligence","awesome-list","generative-ai","generative-art","large-language-models","llm","awesome"],"readmeSha":"3db3e6ffae0fca7e4c0f7cd8e28923e12899e53c"},
 "members": [
 "xai-org/grok-1",
 "QwenLM/Qwen",
@@ -28,6 +28,7 @@
 "RamiAwar/dataline",
 "Aider-AI/aider",
 "Kilo-Org/kilocode",
+"stablyai/orca",
 "nomic-ai/gpt4all",
 "pathwaycom/serviette",
 "ExtensityAI/symbolicai",

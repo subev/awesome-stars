@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny things. Inspired by awesome-... stuff.","defaultBranch":"master","topics":["cpp","cppcon","awesome","programming-tutorial","libraries","c-plus-plus","c","cpp-library","awesome-list","list"],"readmeSha":"b2f130634772dd416874fa87e37abc009dd2c395"},
+"meta": {"description":"A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny things. Inspired by awesome-... stuff.","defaultBranch":"master","topics":["cpp","cppcon","awesome","programming-tutorial","libraries","c-plus-plus","c","cpp-library","awesome-list","list"],"readmeSha":"8c1fc1cbb3cbafe2a47bb7115d74c1e5adffe9de"},
 "members": [
 "abseil/abseil-cpp",
 "aui-framework/aui",
@@ -378,6 +378,7 @@
 "orangeduck/Corange",
 "dbartolini/crown",
 "skypjack/entt",
+"SanderMertens/flecs",
 "gameplay3d/gameplay",
 "godotengine/godot",
 "grit-engine/grit-engine",
@@ -459,7 +460,7 @@
 "google/jpegli",
 "DanBloomberg/leptonica",
 "AOMediaCodec/libavif",
-"ShiqiYu/libfacedetection",
+"ShiqiYu/YuNet",
 "libjpeg-turbo/libjpeg-turbo",
 "libjxl/libjxl",
 "pnggroup/libpng",
@@ -919,7 +920,7 @@
 "vimpunk/mio",
 "mpark/variant",
 "qlibs/mph",
-"sentomk/patternia",
+"patternia/patternia",
 "taocpp/PEGTL",
 "joboccara/pipes",
 "p-ranav/pprint",
@@ -1086,6 +1087,8 @@
 ["2026-10-31","facebook/infer"],
 ["2026-12-05","reaktoro/reaktoro"],
 ["2026-12-05","facebookincubator/velox"],
-["2026-12-13","facebookincubator/dispenso"]
+["2026-12-13","facebookincubator/dispenso"],
+["2026-12-20","ShiqiYu/libfacedetection"],
+["2026-12-20","sentomk/patternia"]
 ]
 }

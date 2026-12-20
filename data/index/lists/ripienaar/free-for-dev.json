@@ -1,9 +1,10 @@
 {
-"meta": {"description":"A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev","defaultBranch":"master","topics":["free-for-developers","awesome-list"],"readmeSha":"f35a03e4537d86d54e8e9ba650f07e534e58e278"},
+"meta": {"description":"A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev","defaultBranch":"master","topics":["free-for-developers","awesome-list"],"readmeSha":"2ca2e1e01e7405c3f0fee8d4e65c2a131a0392f9"},
 "members": [
 "unknownhad/CloudIntel",
 "tutao/tutanota",
 "msgwing/ZeroSMTP",
+"claix-dev/claix-core",
 "comet-ml/opik",
 "future-agi/future-agi",
 "langfuse/langfuse",

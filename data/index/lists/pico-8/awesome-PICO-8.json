@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome PICO-8 resources, carts, tools and more","defaultBranch":"master","topics":["pico-8","pico8","game-development","game-engine","gamedev","lua","cartridge","awesome","list","awesome-list"],"readmeSha":"e4545612913d726b9691b09593637a49ba9f162c"},
+"meta": {"description":"A curated list of awesome PICO-8 resources, carts, tools and more","defaultBranch":"master","topics":["pico-8","pico8","game-development","game-engine","gamedev","lua","cartridge","awesome","list","awesome-list"],"readmeSha":"eaffaac71ec2d11dc2c6f2a178b889d84cd466c9"},
 "members": [
 "sindresorhus/awesome",
 "LewisJEllis/awesome-lua",
@@ -41,6 +41,7 @@
 "clockworkpi/GameShellDocs",
 "picolove/picolove",
 "LIKO-12/LIKO-12",
-"PikuseruConsole/pikuseru"
+"PikuseruConsole/pikuseru",
+"jtothebell/fake-08"
 ]
 }

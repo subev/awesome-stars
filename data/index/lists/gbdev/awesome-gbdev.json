@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of Game Boy development resources such as tools, docs, emulators, related projects and open-source ROMs.","defaultBranch":"master","topics":["gameboy","gameboy-emulator","documentation","retrogaming","nintendo","dmg","gameboy-color-emulator","resources","tools","awesome-list"],"readmeSha":"e8f906fae0c6e2a02d27fbaf2a70cb796ee17249"},
+"meta": {"description":"A curated list of Game Boy development resources such as tools, docs, emulators, related projects and open-source ROMs.","defaultBranch":"master","topics":["gameboy","gameboy-emulator","documentation","retrogaming","nintendo","dmg","gameboy-color-emulator","resources","tools","awesome-list"],"readmeSha":"770441a1dfa610879e1f8762e363903d1df89292"},
 "members": [
 "sindresorhus/awesome",
 "gbadev-org/awesome-gbadev",
@@ -80,6 +80,7 @@
 "gbdev/GBSoundSystem",
 "SuperDisk/hUGETracker",
 "coffeevalenbat/CBT-FX",
+"tildearrow/furnace",
 "gbdev/hardware.inc",
 "assemblydigest/gameboy",
 "lancekindle/DMGreport",

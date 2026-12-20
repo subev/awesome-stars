@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome Web Components resources.","defaultBranch":"main","topics":["awesome","awesome-list","custom-elements","web-components","webcomponents","shadow-dom"],"readmeSha":"7a2766e05042b21b6fd71301ce67fcf1fcbe5fb7"},
+"meta": {"description":"A curated list of awesome Web Components resources.","defaultBranch":"main","topics":["awesome","awesome-list","custom-elements","web-components","webcomponents","shadow-dom"],"readmeSha":"aab64ac5bc509e92ecf0129fe0b72555d8cf0a41"},
 "members": [
 "praveenpuglia/shadow-dom-in-depth",
 "web-platform-tests/wpt",
@@ -42,7 +42,6 @@
 "ampproject/amphtml",
 "adaleks/anywhere-ui",
 "apollo-elements/apollo-elements",
-"axa-ch-webhub-cloud/pattern-library",
 "awc-ui/core",
 "kjantzer/bui",
 "BlazeSoftware/atoms",
@@ -171,6 +170,7 @@
 ["2026-09-04","tyler-technologies-oss/forge-core"],
 ["2026-09-04","heapwolf/giant"],
 ["2026-09-11","slimjs/slim.js"],
-["2026-10-03","carbon-design-system/carbon-web-components"]
+["2026-10-03","carbon-design-system/carbon-web-components"],
+["2026-12-20","axa-ch-webhub-cloud/pattern-library"]
 ]
 }

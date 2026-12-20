@@ -1,5 +1,5 @@
 {
-"meta": {"description":"An awesome list that curates the best Kotlin Multiplatform libraries, tools and more. ","defaultBranch":"master","topics":["kotlin","kotlin-multiplatform","kmm","awesome","tools","libraries","jetbrains","android","ios","compose"],"readmeSha":"3944dd2752b096ecd38ca02383e9591b1395ca30"},
+"meta": {"description":"An awesome list that curates the best Kotlin Multiplatform libraries, tools and more. ","defaultBranch":"master","topics":["kotlin","kotlin-multiplatform","kmm","awesome","tools","libraries","jetbrains","android","ios","compose"],"readmeSha":"56dcf2fbabf17e4f5ea0b979256f274bfc9e4db8"},
 "members": [
 "kotlin-hands-on/kotlin-swift-interopedia",
 "JetBrains/kotlin-toolchain",
@@ -127,6 +127,7 @@
 "kittinunf/Result",
 "respawn-llc/ApiResult",
 "skydoves/sandwich",
+"Mole-Labs/aspectk",
 "Kotlin/kotlinx.serialization",
 "juanchurtado1991/ghost-serializer",
 "fleeksoft/ksoup",

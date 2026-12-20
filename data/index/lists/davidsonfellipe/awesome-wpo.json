@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of Web Performance Optimization. ","defaultBranch":"main","topics":["awesome-list","awesome","list","webperformance","webperf","webperf-metrics"],"readmeSha":"85af98e85093317db562f94d4fc976dc92b124e2"},
+"meta": {"description":"A curated list of Web Performance Optimization. ","defaultBranch":"main","topics":["awesome-list","awesome","list","webperformance","webperf","webperf-metrics"],"readmeSha":"56dbad95808c0c7c36f4096f80facc3400a77f59"},
 "members": [
 "addyosmani/web-quality-skills",
 "marcelduran/yslow",
@@ -98,7 +98,7 @@
 "gruntjs/grunt-contrib-uglify",
 "clean-css/clean-css",
 "django-compressor/django-compressor",
-"jazzband/django-pipeline",
+"django-commons/django-pipeline",
 "tedious/JShrink",
 "stoyan/cssshrink",
 "JohnCashmore/grunt-cssshrink",
@@ -107,7 +107,7 @@
 "gruntjs/grunt-contrib-cssmin",
 "uncss/grunt-uncss",
 "ben-eb/gulp-uncss",
-"unjs/fontaine",
+"made-in-common/fontaine",
 "oyvindeh/ucss",
 "jakutis/httpinvoke",
 "addyosmani/critical",
@@ -130,7 +130,12 @@
 "wg/wrk",
 "newsapps/beeswithmachineguns",
 "igrigorik/webp-detect",
+"Thorium/Owin.Compression",
 "iamakulov/awesome-webpack-perf",
 "imteekay/web-performance-research"
+],
+"dropped": [
+["2026-12-20","jazzband/django-pipeline"],
+["2026-12-20","unjs/fontaine"]
 ]
 }

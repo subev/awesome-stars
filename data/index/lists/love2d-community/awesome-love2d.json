@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of amazingly awesome LÖVE libraries, resources and shiny things.","defaultBranch":"master","topics":["lua","love2d","awesome-list","game-development","awesome"],"readmeSha":"c5d83637a827d9ef5b4a1cffcd3d4fc41823cba7"},
+"meta": {"description":"A curated list of amazingly awesome LÖVE libraries, resources and shiny things.","defaultBranch":"master","topics":["lua","love2d","awesome-list","game-development","awesome"],"readmeSha":"d4ca64001db50f1fd4c598a314a3efbf8262fa5c"},
 "members": [
 "sindresorhus/awesome",
 "3dreamengine/3DreamEngine",
@@ -66,7 +66,7 @@
 "globalcitizen/svglover",
 "sysl-dev/Sysl-Pixel",
 "arthurealike/turtle.lua",
-"JosephShering/adorbs",
+"joescodeshack/adorbs",
 "Concord-Studio/Concord",
 "nidorx/ecs-lua",
 "BlackMATov/evolved.lua",
@@ -77,7 +77,7 @@
 "1bardesign/batteries",
 "tesselode/cartographer",
 "besnoi/clove",
-"GwyrddGlas/GameStateManager",
+"AryaBlue/GameStateManager",
 "HDictus/hump",
 "besnoi/iffy",
 "Miisan-png/Love-Dialogue",
@@ -127,7 +127,7 @@
 "rxi/lovebpm",
 "tesselode/ripple",
 "Ulydev/wave",
-"GwyrddGlas/Lua-Opus",
+"AryaBlue/Lua-Opus",
 "elloramir/fetch-lua",
 "bartbes/love-misc-libs",
 "holywyvern/love-ws",
@@ -139,6 +139,7 @@
 "Yonaba/30log",
 "rxi/classic",
 "DevonPalma/LowerClass",
+"LRDPRDX/lua-class",
 "kikito/middleclass",
 "megagrump/muun",
 "Virus01Official/Object-Library",
@@ -231,7 +232,7 @@
 "Oval-Tutu/smiti18n",
 "videah/splashy",
 "bjornbytes/tick",
-"GwyrddGlas/LUA-SNG-Parser",
+"AryaBlue/LUA-SNG-Parser",
 "noooway/love2d_arkanoid_tutorial",
 "ForbesLindesay/brackets-language-extensions",
 "instilledbee/run-love2d",
@@ -258,6 +259,7 @@
 "popey/love-snap-template",
 "Wolfyxon/lover",
 "tpimh/lovesfx",
+"iamllcoolray/luv-cli",
 "pfirsich/makelove",
 "karai17/awesome-love-shaders",
 "LewisJEllis/awesome-lua",
@@ -265,6 +267,10 @@
 "bayandin/awesome-awesomeness"
 ],
 "dropped": [
-["2026-10-02","Keyslam-Group/Concord"]
+["2026-10-02","Keyslam-Group/Concord"],
+["2026-12-20","JosephShering/adorbs"],
+["2026-12-20","GwyrddGlas/GameStateManager"],
+["2026-12-20","GwyrddGlas/Lua-Opus"],
+["2026-12-20","GwyrddGlas/LUA-SNG-Parser"]
 ]
 }

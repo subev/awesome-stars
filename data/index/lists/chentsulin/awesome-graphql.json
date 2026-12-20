@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Awesome list of GraphQL","defaultBranch":"master","topics":["awesome-list","awesome","list","graphql"],"readmeSha":"5c922adf0af87247b20b843923947561df22486c"},
+"meta": {"description":"Awesome list of GraphQL","defaultBranch":"master","topics":["awesome-list","awesome","list","graphql"],"readmeSha":"eaabfb5b1458fcb924cbda3c0222aedf7c3b8069"},
 "members": [
 "graphql/graphql-spec",
 "graphql/graphql-over-http",
@@ -87,6 +87,7 @@
 "confuser/graphql-constraint-directive",
 "ktutnik/graphql-directive",
 "sophiabits/graphql-sunset",
+"graphql-hive/envelop",
 "kriasoft/react-starter-kit",
 "graphql/swapi-graphql",
 "taion/relay-todomvc",
@@ -296,7 +297,7 @@
 "anvilco/spectaql",
 "cortex-docs/cortex",
 "yarax/swagger-to-graphql",
-"IBM/openapi-to-graphql",
+"IBM-Labs/openapi-to-graphql",
 "blendbase/blendbase",
 "prisma/orm",
 "twinlogix/typetta",
@@ -336,6 +337,7 @@
 ["2026-10-17","networknt/light-example-4j"],
 ["2026-11-07","facebook/relay"],
 ["2026-11-14","rookieInTraining/apq-debugger"],
-["2026-11-28","dosco/graphjin"]
+["2026-11-28","dosco/graphjin"],
+["2026-12-20","IBM/openapi-to-graphql"]
 ]
 }

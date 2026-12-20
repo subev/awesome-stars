@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curation of prompts, plugins & other Fish treasures 🐚💎","defaultBranch":"main","topics":["awesome","fish-plugin","fish"],"readmeSha":"120d83f0ad8e2d455c28fd2d1eff2d7bd0ab8539"},
+"meta": {"description":"A curation of prompts, plugins & other Fish treasures 🐚","defaultBranch":"main","topics":["awesome","fish-plugin","fish"],"readmeSha":"950f6b3cc4948ffed74ef0f0e86b084abf71dc62"},
 "members": [
 "jorgebucaran/awsm.fish",
 "fish-shell/fish-shell",
@@ -34,7 +34,8 @@
 "gazorby/fish-abbreviation-tips",
 "FabioAntunes/base16-fish-shell",
 "Veirt/web-search.fish",
-"ohmyzsh/ohmyzsh"
+"ohmyzsh/ohmyzsh",
+"ndonfris/fish-lsp"
 ],
 "dropped": [
 ["2026-12-13","jorgebucaran/getopts.fish"]

@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Collections of awesome neovim plugins.","defaultBranch":"main","topics":["nvim-lua","neovim","neovim-plugins","awesome","awesome-list"],"readmeSha":"f5d2704e4ca354864640a530c1c75fd6bdb6d716"},
+"meta": {"description":"Collections of awesome neovim plugins.","defaultBranch":"main","topics":["nvim-lua","neovim","neovim-plugins","awesome","awesome-list"],"readmeSha":"45ad85e2b78b96aaca9fe3e2c03d1ea0ff54ee81"},
 "members": [
 "lewis6991/pckr.nvim",
 "savq/paq-nvim",
@@ -32,7 +32,7 @@
 "ray-x/navigator.lua",
 "hedyhli/outline.nvim",
 "stevearc/aerial.nvim",
-"hasansujon786/nvim-navbuddy",
+"SmiteshP/nvim-navbuddy",
 "tamago324/nlsp-settings.nvim",
 "jakewvincent/texmagic.nvim",
 "aznhe21/actions-preview.nvim",
@@ -186,6 +186,9 @@
 "kova1max/float-claude.nvim",
 "vshulcz/deja-vu",
 "therestlesscat/agent-review.nvim",
+"MikeClintonAI/zeroshot.nvim",
+"mathiasbrito/aineo",
+"folke/sidekick.nvim",
 "alessio-vivaldelli/java-creator-nvim",
 "Julian/lean.nvim",
 "nvim-flutter/flutter-tools.nvim",
@@ -304,6 +307,7 @@
 "itsfernn/vimtex-follow",
 "ywsrock/nvim-md-preview",
 "Kepler2024/iterm-preview.nvim",
+"ice345/markdown-table-wrap.nvim",
 "assetfeed/assetfeed.nvim",
 "potamides/pantran.nvim",
 "niuiic/translate.nvim",
@@ -486,6 +490,7 @@
 "wsdjeg/bufdel.nvim",
 "m-demare/attempt.nvim",
 "tiagovla/scope.nvim",
+"sontungexpt/witch-colors",
 "catgoose/nvim-colorizer.lua",
 "winston0410/range-highlight.nvim",
 "folke/twilight.nvim",
@@ -504,6 +509,7 @@
 "wsdjeg/cpicker.nvim",
 "leolaurindo/tunnelvision.nvim",
 "cxwx/shadowMyName.nvim",
+"pyman666/loong.nvim",
 "alibi85/blade-runner.nvim",
 "ello-lithuania/steadfast.nvim",
 "ryanjayleyva/kasumi.nvim",
@@ -887,6 +893,7 @@
 "gen740/SmoothCursor.nvim",
 "indium114/smudge.nvim",
 "RedEye-Developers/starfall.nvim",
+"pyeprog/termode.nvim",
 "TheLazyCat00/termfile-nvim",
 "TheLazyCat00/runner-nvim",
 "LuxVim/nvim-luxterm",
@@ -995,6 +1002,7 @@
 "pewpewnor/dove.nvim",
 "trimclain/builder.nvim",
 "cxwx/rslime.nvim",
+"GeorgeKiritsis/folio.nvim",
 "saghen/blink.lib",
 "folke/lazydev.nvim",
 "lumen-oss/luarocks-tag-release",
@@ -1516,6 +1524,7 @@
 ["2026-12-05","chrsm/paramount-ng.nvim"],
 ["2026-12-05","chrsm/impulse.nvim"],
 ["2026-12-05","navasvarela/vimdojo"],
-["2026-12-13","retran/meow.yarn.nvim"]
+["2026-12-13","retran/meow.yarn.nvim"],
+["2026-12-20","hasansujon786/nvim-navbuddy"]
 ]
 }

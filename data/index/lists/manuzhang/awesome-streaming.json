@@ -1,5 +1,5 @@
 {
-"meta": {"description":"a curated list of awesome streaming frameworks, applications, etc","defaultBranch":"master","topics":["awesome-list","stream-processing","awesome","list"],"readmeSha":"ca6ba873d92200ddaec12ecd42293218126304fd"},
+"meta": {"description":"a curated list of awesome streaming frameworks, applications, etc","defaultBranch":"master","topics":["awesome-list","stream-processing","awesome","list"],"readmeSha":"877ff145064548db2979c1d8a796bfa862962ac7"},
 "members": [
 "sindresorhus/awesome",
 "aeron-io/aeron",
@@ -68,6 +68,7 @@
 "apache/stormcrawler",
 "korableg/bus",
 "adaptive-machine-learning/CapyMOA",
+"saguiitay/CardinalityEstimation",
 "bkirwi/coast",
 "synacker/daggy",
 "apache/datasketches-java",

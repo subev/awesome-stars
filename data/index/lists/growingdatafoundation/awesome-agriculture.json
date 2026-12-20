@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Open source technology for agriculture, farming, and gardening","defaultBranch":"master","topics":["agriculture","awesome-list","farming","farm","plants","agricultural","crop","soil","grower","weather"],"readmeSha":"fcefd2230369d092f2b3777c403d33dc6b27c279"},
+"meta": {"description":"Open source technology for agriculture, farming, and gardening","defaultBranch":"master","topics":["agriculture","awesome-list","farming","farm","plants","agricultural","crop","soil","grower","weather"],"readmeSha":"cf863ed9fe0b0193a474e9c1f1a48063a959a6f4"},
 "members": [
 "zauberzeug/feldfreund_devkit",
 "tecelskyyivan-alt/ardu-field-planner",
@@ -9,6 +9,7 @@
 "cmhenry79/direct-beef-tools",
 "brycejohnston/farm-calculators",
 "SaschaHeyer/flower-farm-math",
+"sebas2036/lagarlab-wine-calculators",
 "SaschaHeyer/mycro-grow",
 "demi-valerith/yard-material-coverage-data",
 "brycejohnston/agroclimatology",

@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Collection of awesome Python types, stubs, plugins, and tools to work with them.","defaultBranch":"master","topics":["python","mypy","python-stubs","mypy-stubs","mypy-plugins","pyi","awesome-list","pep484","python-types","awesome"],"readmeSha":"83f7f95eb3c342d6273a15e5fdfe8c54d6b72ab7"},
+"meta": {"description":"Collection of awesome Python types, stubs, plugins, and tools to work with them.","defaultBranch":"master","topics":["python","mypy","python-stubs","mypy-stubs","mypy-plugins","pyi","awesome-list","pep484","python-types","awesome"],"readmeSha":"3a38bc28852b4fbbb25dc6c5803d62ad4a16facd"},
 "members": [
 "KotlinIsland/basedmypy",
 "DetachHead/basedpyright",
@@ -35,7 +35,7 @@
 "django/django",
 "typeddjango/djangorestframework-stubs",
 "encode/django-rest-framework",
-"lxml/lxml-stubs",
+"abelcheung/types-lxml",
 "python-qt-tools/PyQt5-stubs",
 "AA-Turner/python-phonenumbers-stubs",
 "daviddrysdale/python-phonenumbers",
@@ -119,6 +119,7 @@
 ["2026-11-21","patrick-kidger/torchtyping"],
 ["2026-11-28","asottile-archive/flake8-typing-imports"],
 ["2026-11-28","Luttik/auto-optional"],
-["2026-12-05","ambv/retype"]
+["2026-12-05","ambv/retype"],
+["2026-12-20","lxml/lxml-stubs"]
 ]
 }

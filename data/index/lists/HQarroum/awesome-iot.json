@@ -1,5 +1,5 @@
 {
-"meta": {"description":"🤖 A curated list of awesome Internet of Things projects and resources.","defaultBranch":"master","topics":["awesome-list","internet-of-things","iot","embedded-systems","hardware","awesome","hacktoberfest"],"readmeSha":"ac7f37c57ff15946c904fb37bd90b59bdbe8605c"},
+"meta": {"description":"🤖 A curated list of awesome Internet of Things projects and resources.","defaultBranch":"master","topics":["awesome-list","internet-of-things","iot","embedded-systems","hardware","awesome","hacktoberfest"],"readmeSha":"24cddbd3bf85ff5135dd68c0b4f6713e4f092c26"},
 "members": [
 "sindresorhus/awesome",
 "isystemsautomation/homemaster-dev",
@@ -13,6 +13,7 @@
 "BitWise-0x/homebridge-smartrent",
 "aregtech/areg-sdk",
 "astarte-platform/astarte",
+"esphome/esphome",
 "jumpstarter-dev/jumpstarter",
 "home-assistant/core",
 "thingsboard/thingsboard-gateway",
@@ -50,6 +51,7 @@
 "ierolsen/coffee-edition-kit",
 "yoelf22/electrum",
 "onehumanbeing/esp32-iphone-agent",
+"Alex-2t/home-twin",
 "authbroker/authbroker",
 "volkanalkilic/Mqtt-File-Uploader",
 "gioblu/PJON",

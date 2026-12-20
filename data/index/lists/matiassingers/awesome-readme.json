@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome READMEs","defaultBranch":"master","topics":["awesome-list","awesome","list","readme"],"readmeSha":"de00e2456c1b0fb76913e505d0eb5f9ef4d9df9d"},
+"meta": {"description":"A curated list of awesome READMEs","defaultBranch":"master","topics":["awesome-list","awesome","list","readme"],"readmeSha":"b34548558fc852e67049f1251a3bb931d7acce05"},
 "members": [
 "sindresorhus/awesome",
 "Abblix/Oidc.Server",
@@ -73,6 +73,7 @@
 "PostHog/posthog",
 "priyavrat-misra/xrays-and-gradcam",
 "QuangquyNguyenvo/Sameko-Dev-CPP",
+"Reaparr/Reaparr",
 "Redocly/redoc",
 "refinedev/refine",
 "release-it/release-it",
@@ -136,7 +137,6 @@
 ["2026-09-11","hackergrrl/art-of-readme"],
 ["2026-09-11","hackergrrl/common-readme"],
 ["2026-09-11","anuraghazra/github-readme-stats"],
-["2026-09-18","ankitwasankar/mftool-java"],
-["2026-12-13","Reaparr/Reaparr"]
+["2026-09-18","ankitwasankar/mftool-java"]
 ]
 }

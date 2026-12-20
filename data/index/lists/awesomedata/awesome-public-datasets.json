@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A topic-centric list of HQ open datasets.","defaultBranch":"master","topics":["opendata","aaron-swartz","awesome-public-datasets","datasets"],"readmeSha":"504b28dbde4e128c51a777904c83a0a4e402a79d"},
+"meta": {"description":"A topic-centric list of HQ open datasets.","defaultBranch":"master","topics":["opendata","aaron-swartz","awesome-public-datasets","datasets"],"readmeSha":"c89ab156021c8d924ace6e1ca3e061e93790b5d1"},
 "members": [
 "sindresorhus/awesome",
 "awesomedata/apd-core",

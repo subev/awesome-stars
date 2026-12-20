@@ -1,5 +1,5 @@
 {
-"meta": {"description":"💎 A collection of awesome Ruby libraries, tools, frameworks and software","defaultBranch":"master","topics":["awesome","ruby","collection","awesome-list","ruby-libraries","curated-list"],"readmeSha":"1b9badedcf9b8013b91dd07d2dd74476f6eb8773"},
+"meta": {"description":"💎 A collection of awesome Ruby libraries, tools, frameworks and software","defaultBranch":"master","topics":["awesome","ruby","collection","awesome-list","ruby-libraries","curated-list"],"readmeSha":"9961fd1f3c1886f3ec8fff5608ee801050fd6647"},
 "members": [
 "sindresorhus/awesome",
 "activescaffold/active_scaffold",
@@ -609,6 +609,7 @@
 "claudiob/squid",
 "actsasflinn/typst-rb",
 "mileszs/wicked_pdf",
+"rubydevro/dead_bro",
 "Instrumental/instrumental_agent-ruby",
 "newrelic/newrelic-ruby-agent",
 "BaseSecrete/rorvswild",
@@ -650,6 +651,7 @@
 "ruby-shoryuken/shoryuken",
 "fatkodima/sidekiq-iteration",
 "jondot/sneakers",
+"rails/solid_queue",
 "brandonhilkert/sucker_punch",
 "xdite/bootstrappers",
 "Hobo/hobo",

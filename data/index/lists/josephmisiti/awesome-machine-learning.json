@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome Machine Learning frameworks, libraries and software.","defaultBranch":"master","topics":[],"readmeSha":"5d681a75a1f921e7c70e26ac32c1ca854054a7fc"},
+"meta": {"description":"A curated list of awesome Machine Learning frameworks, libraries and software.","defaultBranch":"master","topics":[],"readmeSha":"6562cd4b83c766ed99d97b4768c7d95a26cd3fbc"},
 "members": [
 "sindresorhus/awesome",
 "mattcunningham/naive-apl",
@@ -453,6 +453,7 @@
 "speedyk-005/yasbd-lib",
 "pablocaeg/sloptotal",
 "A35-777/lipi",
+"neospe/autofit2",
 "aimhubio/aim",
 "AstraZeneca/rexmex",
 "AstraZeneca/chemicalx",
@@ -586,6 +587,7 @@
 "evidentlyai/evidently",
 "streamlit/streamlit",
 "optuna/optuna",
+"mghasemi/sksurrogate",
 "deepchecks/deepchecks",
 "MAIF/shapash",
 "MAIF/eurybia",

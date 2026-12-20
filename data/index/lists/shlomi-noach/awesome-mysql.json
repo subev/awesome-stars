@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome MySQL software, libraries, tools and resources","defaultBranch":"master","topics":[],"readmeSha":"d2b93b7dea26a5bf01c27d1fa60aaef00498f1b2"},
+"meta": {"description":"A curated list of awesome MySQL software, libraries, tools and resources","defaultBranch":"master","topics":[],"readmeSha":"c96e11baf770d371b84c63e33f41078e0a9a0223"},
 "members": [
 "sindresorhus/awesome",
 "box/Anemometer",
@@ -51,6 +51,7 @@
 "c410-f3r/wtx",
 "ProxySQL/dbdeployer",
 "MariaDB4j/MariaDB4j",
+"openeverest/openeverest",
 "flyway/flyway",
 "nethalo/dbsafe",
 "liquibase/liquibase",

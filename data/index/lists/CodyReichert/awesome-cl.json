@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome Common Lisp frameworks, libraries and other shiny stuff.","defaultBranch":"master","topics":["common-lisp","awesome","lisp","common-lisp-tools","quicklisp","libraries"],"readmeSha":"2372c107f94fdb5ef865cfaaf65797a87609c40b"},
+"meta": {"description":"A curated list of awesome Common Lisp frameworks, libraries and other shiny stuff.","defaultBranch":"master","topics":["common-lisp","awesome","lisp","common-lisp-tools","quicklisp","libraries"],"readmeSha":"89dc3a0912858b6fef6d3b29ac9c40e07c448437"},
 "members": [
 "sindresorhus/awesome",
 "azzamsa/awesome-cl-software",
@@ -245,7 +245,11 @@
 "lockie/sbcl-w7",
 "chee/eclweb",
 "clasp-developers/clasp",
+"coalton-lang/miser",
 "atgreen/evergreen",
+"ak-coram/miricl",
+"cxxxr/clysm",
+"cxxxr/clairn",
 "mdbergmann/amilisp",
 "sharplispers/cormanlisp",
 "s-expressionists/Eclector",

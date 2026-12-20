@@ -1,5 +1,5 @@
 {
-"meta": {"description":"🐢 A collection of awesome browser-side  JavaScript libraries, resources and shiny things.","defaultBranch":"master","topics":[],"readmeSha":"e286600a964bcabea4398fe302502e5bd13a1885"},
+"meta": {"description":"🐢 A collection of awesome browser-side  JavaScript libraries, resources and shiny things.","defaultBranch":"master","topics":[],"readmeSha":"fb131947a322a5fb97b6a0ef0ac6005376e711b6"},
 "members": [
 "npm/cli",
 "bower/bower",
@@ -277,6 +277,7 @@
 "marpple/FxTS",
 "ehmicky/wild-wild-path",
 "JSMonk/sweet-monads",
+"Effect-TS/effect",
 "ReactiveX/rxjs",
 "baconjs/bacon.js",
 "caolan/highland",
@@ -655,13 +656,13 @@
 "Kagami/ffmpeg.js",
 "bilibili/flv.js",
 "video-dev/hls.js",
+"heygen-com/hyperframes",
 "simplefocus/FlowType.JS",
 "zachleat/BigText",
 "peterhry/CircleType",
 "freqdec/slabText",
 "peachananr/simple-text-rotator",
 "chuckyglitch/novacancy.js",
-"ghepting/jquery-responsive-text",
 "davatron5000/FitText.js",
 "davatron5000/Lettering.js",
 "julianshapiro/velocity",
@@ -794,6 +795,7 @@
 ["2026-12-05","getify/Functional-Light-JS"],
 ["2026-12-05","ryanmcdermott/clean-code-javascript"],
 ["2026-12-05","petk/awesome-dojo"],
-["2026-12-05","davidyezsetz/you-might-not-need-jquery-plugins"]
+["2026-12-05","davidyezsetz/you-might-not-need-jquery-plugins"],
+["2026-12-20","ghepting/jquery-responsive-text"]
 ]
 }

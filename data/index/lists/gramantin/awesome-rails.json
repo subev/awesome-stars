@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome things related to Ruby on Rails","defaultBranch":"master","topics":["awesome-list","rails","opensource-apps","awesome"],"readmeSha":"d9a1a5155b36849fb658f6bafc4bece20a61d807"},
+"meta": {"description":"A curated list of awesome things related to Ruby on Rails","defaultBranch":"master","topics":["awesome-list","rails","opensource-apps","awesome"],"readmeSha":"958249d9b6f01226efe5909f454aae2fb1d52cb4"},
 "members": [
 "sindresorhus/awesome",
 "lukasz-madon/awesome-remote-job",
@@ -139,8 +139,9 @@
 "Apipie/apipie-rails",
 "bkuhlmann/auther",
 "ai/autoprefixer-rails",
+"Autotouch-AI/autotouch-ruby",
 "avo-hq/avo",
-"pgstack-io/bemi-rails",
+"pgstack-io/pgstack-rails",
 "BetterErrors/better_errors",
 "presidentbeef/brakeman",
 "weppos/breadcrumbs_on_rails",
@@ -210,6 +211,7 @@
 "shakacode/shakapacker",
 "sidemail/sidemail-sdk-ruby",
 "heartcombo/simple_form",
+"rails/solid_cache",
 "cardmagic/solid-objects-ruby",
 "rails/solid_queue",
 "solidusio/solidus",
@@ -255,7 +257,9 @@
 "nanobox-io/nanobox",
 "RailsApps/rails-composer",
 "y-takey/rails-dashboard",
-"opticdev/optic"
+"opticdev/optic",
+"vhsoto/rails-pro-skills",
+"FROWNINGdev/orm-lens"
 ],
 "dropped": [
 ["2026-09-04","encrypt-to/encrypt.to"],
@@ -265,6 +269,7 @@
 ["2026-11-28","Multiwoven/multiwoven"],
 ["2026-11-28","enjaku4/kreds"],
 ["2026-11-28","enjaku4/rabarber"],
-["2026-11-28","enjaku4/veri"]
+["2026-11-28","enjaku4/veri"],
+["2026-12-20","pgstack-io/bemi-rails"]
 ]
 }

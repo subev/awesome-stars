@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Curated list of MQTT brokers, clients, tools, resources and more.","defaultBranch":"master","topics":["mqtt","awesome-list","smarthome","internet-of-things","awesome","list"],"readmeSha":"5524ce7ca1f23aaa932aa96fec1f5bd27b9c1b21"},
+"meta": {"description":"Curated list of MQTT brokers, clients, tools, resources and more.","defaultBranch":"master","topics":["mqtt","awesome-list","smarthome","internet-of-things","awesome","list"],"readmeSha":"0e0a6645fb4f72190a18b404900012dbfbab46e5"},
 "members": [
 "mqtt/mqtt.org",
 "moscajs/aedes",
@@ -123,6 +123,7 @@
 "mbs38/spicierModbus2mqtt",
 "nzfarmer1/mqtt2opcua",
 "DanShinde/tagbridge",
+"RainerGewalt/trailsource",
 "zeha/agi-mqtt",
 "akentner/fritz2mqtt",
 "MartyTremblay/sip2mqtt",

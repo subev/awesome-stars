@@ -1,11 +1,12 @@
 {
-"meta": {"description":"A curation of WebAssembly (Wasm) resources, projects, and communities.","defaultBranch":"main","topics":["awesome","awesome-list","wasm","webassembly","awesome-wasm","awesome-webassembly","awesome-lists","resources"],"readmeSha":"4b7e97faea1bd5afa6693e52ed09c167552d860c"},
+"meta": {"description":"A curation of WebAssembly (Wasm) resources, projects, and communities.","defaultBranch":"main","topics":["awesome","awesome-list","wasm","webassembly","awesome-wasm","awesome-webassembly","awesome-lists","resources"],"readmeSha":"2d0455e258b5326d40992d028545dcf956db86c6"},
 "members": [
 "WebAssembly/spec",
 "WebAssembly/binaryen",
 "WasmEdge/WasmEdge",
 "WAVM/WAVM",
 "wasm3/wasm3",
+"nazeeh111/Forkwake",
 "wasm-bindgen/wasm-bindgen",
 "wasmerio/wasmer-sdk",
 "wasm-bindgen/wasm-pack",
@@ -13,8 +14,11 @@
 "WebAssembly/WASI",
 "arthiqlabs/vedaksha",
 "cri-middleware/SSPlayerForWgpu",
+"btcmigrationkit/btc-migration-kit",
+"pdfbastion/pdfbastion",
 "aaronaltherr1-png/sqlite-lens",
 "jurecki007/nyxiontech-tools",
+"ZerologCH/proxy-converter",
 "leptos-rs/leptos",
 "xuckless/parallax",
 "isamorph/awesome-webassembly"

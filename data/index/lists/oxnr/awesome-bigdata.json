@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome big data frameworks, ressources and other awesomeness.","defaultBranch":"master","topics":["awesome","bigdata","data-warehouse","data-analytics","data-visualization","data-stream","database","data-science","data","awesome-list"],"readmeSha":"8f524ce75e09551c2cdfbc53552b329421818f3f"},
+"meta": {"description":"A curated list of awesome big data frameworks, ressources and other awesomeness.","defaultBranch":"master","topics":["awesome","bigdata","data-warehouse","data-analytics","data-visualization","data-stream","database","data-science","data","awesome-list"],"readmeSha":"95940ed14322b206fa151fae3e7ccc82b61f4224"},
 "members": [
 "sindresorhus/awesome",
 "ziadoz/awesome-php",
@@ -26,6 +26,7 @@
 "juicedata/juicefs",
 "chrislusf/seaweedfs",
 "baidu/bfs",
+"afreidah/s3-orchestrator",
 "FeatureBaseDB/featurebase",
 "baidu/tera",
 "infinidb/infinidb",
@@ -57,6 +58,7 @@
 "paulhoule/infovore",
 "microsoft/GraphEngine",
 "xslogic/phoebus",
+"databendlabs/databend",
 "shunfei/indexr",
 "cswinter/LocustDB",
 "kalamdb/koldstore",
@@ -84,10 +86,12 @@
 "apache/spark",
 "timeplus-io/proton",
 "infiniflow/infinity",
+"infino-ai/infino",
 "milvus-io/milvus",
 "alibaba/zvec",
 "apache/pulsar",
 "bruin-data/bruin",
+"cocoindex-io/cocoindex",
 "slothflowlabs/duckle",
 "facebookarchive/scribe",
 "gazette/core",
@@ -98,7 +102,7 @@
 "LinkedInAttic/kamikaze",
 "LinkedInAttic/white-elephant",
 "Netflix/suro",
-"datazip-inc/olake",
+"datazip-inc/olake-go",
 "pinterest/secor",
 "apache/gobblin",
 "skizzehq/skizze",
@@ -106,6 +110,7 @@
 "aklivity/zilla",
 "DataKitchen/dataops-testgen",
 "exmergo/dex",
+"pacocartones/market-data-sanity-checker",
 "Hydrospheredata/mist",
 "mara/mara-pipelines",
 "spotify/luigi",
@@ -196,6 +201,7 @@
 "flex-analytics/flexviz",
 "Freeboard/freeboard",
 "gephi/gephi",
+"YanivZalach/IceGraph",
 "matplotlib/matplotlib",
 "benpickles/peity",
 "plotly/plotly.js",
@@ -224,6 +230,7 @@
 "zenml-io/awesome-open-data-annotation"
 ],
 "dropped": [
-["2026-10-24","unum-cloud/ucsb"]
+["2026-10-24","unum-cloud/ucsb"],
+["2026-12-20","datazip-inc/olake"]
 ]
 }

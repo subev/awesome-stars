@@ -1,5 +1,5 @@
 {
-"meta": {"description":"The definitive list that answers \"I want to do X in Python, which tool should I use?\"","defaultBranch":"master","topics":["awesome","python","python-frameworks","python-libraries","python-tools","awesome-list"],"readmeSha":"3e8f0171b6d871739b03a322c8fd9c914741a810"},
+"meta": {"description":"The definitive list that answers \"I want to do X in Python, which tool should I use?\"","defaultBranch":"master","topics":["awesome","python","python-frameworks","python-libraries","python-tools","awesome-list"],"readmeSha":"c67988c8dad99bf9e84a8fd5b0eba772ca58da01"},
 "members": [
 "vintasoftware/django-ai-plugins",
 "K-Dense-AI/scientific-agent-skills",
@@ -319,7 +319,7 @@
 "joerick/pyinstrument",
 "plasma-umass/scalene",
 "django-commons/django-debug-toolbar",
-"jazzband/django-silk",
+"django-commons/django-silk",
 "pallets-eco/flask-debugtoolbar",
 "pyinvoke/invoke",
 "nat-n/poethepoet",
@@ -580,6 +580,7 @@
 ["2026-10-31","facebook/prophet"],
 ["2026-10-31","facebook/pyrefly"],
 ["2026-11-14","seddonym/import-linter"],
-["2026-11-14","meta/pyrefly"]
+["2026-11-14","meta/pyrefly"],
+["2026-12-20","jazzband/django-silk"]
 ]
 }

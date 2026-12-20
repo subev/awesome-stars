@@ -1,5 +1,5 @@
 {
-"meta": {"description":"9,500+ Claude Code mods, with what each one can access before you install it. Context and usage meters, prompt cache warmers, status lines, guards and more, with install hints.","defaultBranch":"main","topics":["anthropic","awesome","awesome-list","claude","claude-code","claude-mods","plugins","claude-code-hooks","claude-code-plugins","developer-tools"],"readmeSha":"05f7a6fb9709d5f9e222ef84a8762a7c4dad6243"},
+"meta": {"description":"9,500+ Claude Code mods, with what each one can access before you install it. Context and usage meters, prompt cache warmers, status lines, guards and more, with install hints.","defaultBranch":"main","topics":["anthropic","awesome","awesome-list","claude","claude-code","claude-mods","plugins","claude-code-hooks","claude-code-plugins","developer-tools"],"readmeSha":"ea42b4f640783281b5501a01a7fa922d8f6e7e1b"},
 "members": [
 "zenbu-labs/terminal-browser",
 "karanb192/cache-tax",

@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Probably the best curated list of data science software in Python.","defaultBranch":"master","topics":["awesome","awesome-list","awesome-python","scikit-learn","python","deep-learning","machine-learning","data-science","data-visualization","data-analysis"],"readmeSha":"c33bf4ed3be8c1b6ee8cea4d1f7ac93a2678389c"},
+"meta": {"description":"Probably the best curated list of data science software in Python.","defaultBranch":"master","topics":["awesome","awesome-list","awesome-python","scikit-learn","python","deep-learning","machine-learning","data-science","data-visualization","data-analysis"],"readmeSha":"1757c81f785be632c9c66e441b9834bdf7a065c5"},
 "members": [
 "sindresorhus/awesome",
 "Diyago/Tabular-data-generation",
@@ -22,6 +22,7 @@
 "scikit-learn-contrib/metric-learn",
 "dswah/pyGAM",
 "uber/causalml",
+"maks-sh/scikit-uplift",
 "dmlc/xgboost",
 "lightgbm-org/LightGBM",
 "catboost/catboost",
@@ -112,7 +113,7 @@
 "tslearn-team/tslearn",
 "X-DataInitiative/tick",
 "linkedin/greykite",
-"facebook/prophet",
+"meta/prophet",
 "RJT1990/pyflux",
 "christophmark/bayesloop",
 "linkedin/luminol",
@@ -199,7 +200,7 @@
 "sosuneko/PDPbox",
 "AustinRochford/PyCEbox",
 "tensorflow/model-analysis",
-"cosmicBboy/themis-ml",
+"cosmicbboy/themis-ml",
 "andosa/treeinterpreter",
 "Trusted-AI/AIX360",
 "keunwoochoi/Auralisation",
@@ -214,7 +215,7 @@
 "hchasestevens/monkeys",
 "manuel-calzolari/sklearn-genetic",
 "optuna/optuna",
-"anyoptimization/pymoo",
+"the-dual-space/pymoo",
 "CMA-ES/pycma",
 "HIPS/Spearmint",
 "meta-pytorch/botorch",
@@ -321,7 +322,7 @@
 "treeverse/dvc",
 "tensorchord/envd",
 "IDSIA/sacred",
-"facebook/Ax",
+"meta/Ax",
 "fivetran/great_expectations",
 "unionai-oss/pandera",
 "deepchecks/deepchecks",
@@ -354,5 +355,11 @@
 "microsoft/MMdnn",
 "dmlc/treelite",
 "krzjoa/awesome-python-data-science"
+],
+"dropped": [
+["2026-12-20","facebook/prophet"],
+["2026-12-20","cosmicBboy/themis-ml"],
+["2026-12-20","anyoptimization/pymoo"],
+["2026-12-20","facebook/Ax"]
 ]
 }

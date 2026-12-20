@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome developer-first tools products.","defaultBranch":"main","topics":["awesome-list","awesome","developer-tools","developer-first"],"readmeSha":"f96801cae011ef207cf4c419ea9a4e4662192772"},
+"meta": {"description":"A curated list of awesome developer-first tools products.","defaultBranch":"main","topics":["awesome-list","awesome","developer-tools","developer-first"],"readmeSha":"773e8c8b2c7e9a5b6940d7aae5c0b06cd23244d7"},
 "members": [
 "Aider-AI/aider",
 "Asymptote-Labs/agent-beacon",
@@ -38,6 +38,7 @@
 "NangoHQ/nango",
 "panoratech/Panora",
 "revertinc/revert",
+"heygen-com/hyperframes",
 "novuhq/novu",
 "textbee/textbee",
 "dailydotdev/daily",
@@ -48,8 +49,10 @@
 "lmnr-ai/lmnr",
 "langfuse/langfuse",
 "MapleTechLabs/maple",
+"monoscope-tech/monoscope",
 "comet-ml/opik",
 "The-Vibe-Company/quivr",
+"traceroot-ai/traceroot",
 "agentset-ai/agentset",
 "topoteretes/cognee",
 "meilisearch/meilisearch",

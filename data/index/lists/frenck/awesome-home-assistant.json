@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of amazingly awesome Home Assistant resources.","defaultBranch":"main","topics":["awesome","awesome-list","home-assistant","homeassistant","homeassistant-config","hassio-repository","home-automation","diy","homeautomation","internet-of-things"],"readmeSha":"4ebb42a5ebac0e3316a67b99a6fe19e3ab63da12"},
+"meta": {"description":"A curated list of amazingly awesome Home Assistant resources.","defaultBranch":"main","topics":["awesome","awesome-list","home-assistant","homeassistant","homeassistant-config","hassio-repository","home-automation","diy","homeautomation","internet-of-things"],"readmeSha":"51d88c4f0ff2d27110ccc64e5cdd7a51fba4b94e"},
 "members": [
 "blakeblackshear/frigate",
 "Koenkk/zigbee2mqtt",
@@ -174,6 +174,7 @@
 "denysdovhan/purifier-card",
 "j-a-n/lovelace-wallpanel",
 "NemesisRE/kiosk-mode",
+"RushB-fr/freekiosk",
 "dwainscheeren/dwains-lovelace-dashboard",
 "DigiLive/mushroom-strategy",
 "seangreen2/slate_theme",
@@ -215,6 +216,7 @@
 "arendst/Tasmota",
 "joBr99/nspanel-lovelace-ui",
 "MichielVanwelsenaere/HomeAutomation.CoDeSys3",
+"tuct/levoit",
 "1technophile/OpenMQTTGateway",
 "sidoh/esp8266_milight_hub",
 "danielperna84/hass-configurator",
