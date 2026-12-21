@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of Nintendo 64 development resources including toolchains, documentation, emulators, example code, and more","defaultBranch":"main","topics":["awesome","documentation","nintendo","nintendo-64","resources","tools","awesome-list","cartridge","assembler","gamedev"],"readmeSha":"2ebcfd940956911df91d5b97a71b03a1644812c2"},
+"meta": {"description":"A curated list of Nintendo 64 development resources including toolchains, documentation, emulators, example code, and more","defaultBranch":"main","topics":["awesome","documentation","nintendo","nintendo-64","resources","tools","awesome-list","cartridge","assembler","gamedev"],"readmeSha":"796cf363e4d68eecdcadd5fedf6903d468efe44c"},
 "members": [
 "LuigiBlood/64dd",
 "ChrisPVille/64dd-schematics",
@@ -10,8 +10,6 @@
 "tj90241/n64chain",
 "trhodeos/modern-n64sdk",
 "Mr-Pnut/portable-n64-toolchain",
-"anacierdem/libdragon-docker",
-"DragonMinded/libdragon",
 "tehzz/homebrew-n64-dev",
 "n64-tools/gcc-toolchain-mips64",
 "glankk/n64",
@@ -86,6 +84,7 @@
 "Random06457/N64ShellPreview",
 "awygle/ipl3hasher",
 "hcs64/boot_stub",
+"n64brew/realitydevkit",
 "alexandrahauk/pseultra",
 "n64decomp/libreultra",
 "decompals/ultralib",
@@ -256,6 +255,8 @@
 ["2026-11-08","simple64/simple64"],
 ["2026-11-08","Polprzewodnikowy/N64FlashcartMenu"],
 ["2026-11-08","xoorath/xo-tt64"],
-["2026-11-08","pseudophpt/pseultra"]
+["2026-11-08","pseudophpt/pseultra"],
+["2026-12-21","anacierdem/libdragon-docker"],
+["2026-12-21","DragonMinded/libdragon"]
 ]
 }

@@ -1,15 +1,15 @@
 {
-"meta": {"description":"Awesome Object Capabilities and Capability Security","defaultBranch":"master","topics":["web-security","security","capabilities","awesome-list","ocap","javascript","ocaps","capability-based","awesome"],"readmeSha":"cf8580a2527d981606800ef4e2ad1ec0f645e294"},
+"meta": {"description":"Awesome Object Capabilities and Capability Security","defaultBranch":"master","topics":["web-security","security","capabilities","awesome-list","ocap","javascript","ocaps","capability-based","awesome"],"readmeSha":"7f900a09a92e952369f6f0d4116c7163a251d1b2"},
 "members": [
-"sandstorm-io/sandstorm",
+"sandstorm-org/sandstorm",
 "cloudflare/workerd",
 "LavaMoat/LavaMoat",
 "nextauthjs/next-auth",
 "Moddable-OpenSource/moddable",
 "capnproto/capnproto-java",
 "tenuo-ai/tenuo",
-"sunfishcode/cap-std",
-"sunfishcode/cap-std",
+"cap-std/cap-std",
+"cap-std/cap-std",
 "capnproto/capnproto-rust",
 "capnproto/go-capnp",
 "austral/austral",
@@ -21,6 +21,9 @@
 ],
 "dropped": [
 ["2026-11-01","bytecodealliance/cap-std"],
-["2026-11-01","bytecodealliance/cap-std"]
+["2026-11-01","bytecodealliance/cap-std"],
+["2026-12-21","sandstorm-io/sandstorm"],
+["2026-12-21","sunfishcode/cap-std"],
+["2026-12-21","sunfishcode/cap-std"]
 ]
 }

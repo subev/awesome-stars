@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A list of awesome YNAB projects. A lot of these projects use the YNAB API, and can be used to improve your YNAB experience.","defaultBranch":"main","topics":[],"readmeSha":"d9f430b3beecf35e8a40545cc2992b5e34c9f9b8"},
+"meta": {"description":"A list of awesome YNAB projects. A lot of these projects use the YNAB API, and can be used to improve your YNAB experience.","defaultBranch":"main","topics":[],"readmeSha":"994f3ac5c4684f7879a33a891e363b1f429935a3"},
 "members": [
 "samdenty/ynab-amazon-gappscript-sync",
 "GraysonCAdams/amazon-ynab-sync",

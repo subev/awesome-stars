@@ -1,5 +1,5 @@
 {
-"meta": {"description":"😎 Awesome list of Retrieval-Augmented Generation (RAG) applications in Generative AI.","defaultBranch":"main","topics":["artificial-intelligence","generative-ai","large-language-models","retrieval-augmented-generation","rag"],"readmeSha":"c367b3534bb6e8469809033b0f218958cc95b884"},
+"meta": {"description":"😎 Awesome list of Retrieval-Augmented Generation (RAG) applications in Generative AI.","defaultBranch":"main","topics":["artificial-intelligence","generative-ai","large-language-models","retrieval-augmented-generation","rag"],"readmeSha":"b287dc867abe91e2cfc523484f7222a49e3373e2"},
 "members": [
 "Danielskry/Awesome-RAG-Agent-Plugin",
 "Danielskry/LangChain-Chroma-RAG-demo-2024",
@@ -40,7 +40,7 @@
 "milvus-io/milvus",
 "pgvector/pgvector",
 "Intelligent-Internet/Evoke",
-"neo4j/neo4j",
+"qdrant/qdrant",
 "surrealdb/surrealdb",
 "weaviate/weaviate",
 "facebookresearch/faiss"
@@ -50,6 +50,7 @@
 ["2026-09-19","Intelligent-Internet/psql_bm25s"],
 ["2026-09-26","Intelligent-Internet/II-42"],
 ["2026-11-29","pathwaycom/llm-app"],
-["2026-11-29","onestardao/WFGY"]
+["2026-11-29","onestardao/WFGY"],
+["2026-12-21","neo4j/neo4j"]
 ]
 }

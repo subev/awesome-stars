@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated collection of resources on hourly and sub-hourly electricity demand.","defaultBranch":"main","topics":[],"readmeSha":"2c85e9e4c608b9059f320139a667a6eec6034b9e"},
+"meta": {"description":"A curated collection of resources on hourly and sub-hourly electricity demand.","defaultBranch":"main","topics":[],"readmeSha":"6e959a815459b66ac4182730c545ffec0bd4706c"},
 "members": [
 "open-energy-transition/demandcast",
 "truggles/EIA_Cleaned_Hourly_Electricity_Demand_Data"

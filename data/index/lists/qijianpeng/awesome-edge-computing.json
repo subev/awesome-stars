@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome edge computing, including Frameworks, Simulators, Tools, etc.","defaultBranch":"master","topics":["edge-computing","fog-computing","edge-ai","awesome-list","edge-intelligence","lightweight-framework","simulation","simulators","emulation","serveless"],"readmeSha":"f387ea5e57b737aa04a7f08d7f9185ca118b3e32"},
+"meta": {"description":"A curated list of awesome edge computing, including Frameworks, Simulators, Tools, etc.","defaultBranch":"master","topics":["edge-computing","fog-computing","edge-ai","awesome-list","edge-intelligence","lightweight-framework","simulation","simulators","emulation","serveless"],"readmeSha":"b03123018a3af70b8414062815f0437baccbdbc0"},
 "members": [
 "CausalSim/Unbiased-Trace-Driven-Simulation",
 "Cloudslab/cloudsim",
@@ -95,8 +95,10 @@
 "mlcommons/inference",
 "BNN-UPC/NetworkModelingDatasets",
 "mlcommons/tiny",
+"Shiyao-Huang/hardware-arena",
 "hyperic/sigar",
 "busyslab/EdgeCourier",
+"auraflaa/yolf",
 "Adlik/Adlik",
 "qualcomm/aimet",
 "parrotsky/AutoDiCE",

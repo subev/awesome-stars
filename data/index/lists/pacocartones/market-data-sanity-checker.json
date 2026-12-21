@@ -1,0 +1,6 @@
+{
+"meta": {"description":"Trust layer for market data: validate, score and explain anomalies in OHLCV, dividends, splits & fundamentals. 39 rules, each citing the documented failure behind it. CLI, TypeScript SDK and GitHub Action.","defaultBranch":"main","topics":["anomaly-detection","backtesting","cli","corporate-actions","data-quality","data-validation","finance","fintech","market-data","ohlcv"],"readmeSha":"a5ca54a4cc9c4deb47ac4c8b3600892f8893ed7f"},
+"members": [
+"python-jsonschema/check-jsonschema"
+]
+}

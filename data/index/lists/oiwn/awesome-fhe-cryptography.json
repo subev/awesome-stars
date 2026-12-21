@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Awesome projects and services related to FHE (Fully Homomorphic Encryption)","defaultBranch":"master","topics":[],"readmeSha":"1cefa98ba987c4c4a609b0d56e7920ff350da185"},
+"meta": {"description":"Awesome projects and services related to FHE (Fully Homomorphic Encryption)","defaultBranch":"master","topics":[],"readmeSha":"64335ca8fefbafe018d2166a7a5ce6c71d1fcbfb"},
 "members": [
 "arkworks-rs/algebra",
 "RustCrypto/crypto-bigint",
@@ -8,6 +8,7 @@
 "IntelLabs/hexl",
 "tuneinsight/lattigo",
 "tlepoint/fhe.rs",
+"oiwn/fhe-ckks",
 "dripdropdr/Face-heaan"
 ]
 }

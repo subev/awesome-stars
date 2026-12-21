@@ -1,5 +1,5 @@
 {
-"meta": {"description":"⚡ Awesome AI Gateway — pick an AI gateway from 280+ (LiteLLM, OpenRouter, Portkey, Kong, Higress, new-api, Bifrost) by cost, security & compliance, learn how they work from a 9-chapter handbook, test them with open tools, and verify every number yourself. Reproducible benchmarks, bilingual, refreshed daily.","defaultBranch":"main","topics":["ai-gateway","ai-infrastructure","api-gateway","awesome","awesome-list","litellm","llm","llm-gateway","llm-proxy","llm-router"],"readmeSha":"954d3f3083324c64f38cad8a66212619f653b847"},
+"meta": {"description":"⚡ Awesome AI Gateway — pick an AI gateway from 280+ (LiteLLM, OpenRouter, Portkey, Kong, Higress, new-api, Bifrost) by cost, security & compliance, learn how they work from a 9-chapter handbook, test them with open tools, and verify every number yourself. Reproducible benchmarks, bilingual, refreshed daily.","defaultBranch":"main","topics":["ai-gateway","ai-infrastructure","api-gateway","awesome","awesome-list","litellm","llm","llm-gateway","llm-proxy","llm-router"],"readmeSha":"6235685ce49463b0ffc99faa6fd7fbb0be9336c9"},
 "members": [
 "cuihuan/llm-gateway-bench",
 "tbphp/gpt-load",
@@ -73,7 +73,6 @@
 "Cognipeer/console",
 "mudler/LocalAI",
 "nifetency/nife-litellm",
-"Mattbusel/tokio-prompt-orchestrator",
 "yabaninai/yabanin-core",
 "lazu-ai/lazu",
 "eliransu/enterplace",
@@ -217,6 +216,7 @@
 ["2026-11-15","ArmorerLabs/Armorer-Guard"],
 ["2026-12-07","seakee/CPA-Manager-Plus"],
 ["2026-12-14","anthony-chaudhary/fak"],
-["2026-12-14","theluckystrike/tapvow"]
+["2026-12-14","theluckystrike/tapvow"],
+["2026-12-21","Mattbusel/tokio-prompt-orchestrator"]
 ]
 }

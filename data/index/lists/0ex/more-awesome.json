@@ -1,5 +1,5 @@
 {
-"meta": {"description":"An extensive list of \"awesome\" lists to help you find resources and starting points on every topic.","defaultBranch":"main","topics":["awesome","awesome-list","lists","resources"],"readmeSha":"8f5642068c63ad889a56a5370536e809f7df339b"},
+"meta": {"description":"An extensive list of \"awesome\" lists to help you find resources and starting points on every topic.","defaultBranch":"main","topics":["awesome","awesome-list","lists","resources"],"readmeSha":"11622dc259fa644dd220e69073303f7c41011e10"},
 "members": [
 "bayandin/awesome-awesomeness",
 "emijrp/awesome-awesome",
@@ -8,6 +8,7 @@
 "jnv/lists",
 "coopermaa/awesome-awesome",
 "cuuupid/awesome-lists",
+"TPECKA180/awesome-indie-projects",
 "umutphp/awesome-cli",
 "basharovV/StumbleUponAwesome",
 "panzhangwang/getAwesomeness",
@@ -535,7 +536,7 @@
 "mbiesiad/awesome-translations",
 "jagracey/Awesome-Unicode",
 "Codepoints/awesome-codepoints",
-"brycejohnston/awesome-agriculture",
+"growingdatafoundation/awesome-agriculture",
 "danielecook/Awesome-Bioinformatics",
 "keller-mark/awesome-biological-visualizations",
 "markwk/awesome-biomarkers",
@@ -554,6 +555,7 @@
 "mourarthur/awesome-credit-modeling",
 "sfischer13/awesome-ledger",
 "KimberlyMunoz/empathy-in-engineering",
+"healthvietnam/healthvietnam.com",
 "kakoni/awesome-healthcare",
 "humanetech-community/awesome-humane-tech",
 "dreamingechoes/awesome-mental-health",
@@ -763,7 +765,7 @@
 "ashishb/android-security-awesome",
 "BlackSquirrelz/awesome-apple-security",
 "paragonie/awesome-appsec",
-"casosorg/casos",
+"casvisor/casvisor",
 "warrant-dev/awesome-authorization",
 "djadmin/awesome-bug-bounty",
 "teamssix/awesome-cloud-security",
@@ -855,6 +857,7 @@
 "filipelinhares/awesome-slack",
 "cenoura/awesome-ads",
 "johnjago/awesome-ad-free",
+"nowork-studio/awesome-ai-startups",
 "ScaleLeap/awesome-amazon-seller",
 "kdeldycke/awesome-billing",
 "nglgzz/awesome-clean-tech",
@@ -999,6 +1002,7 @@
 "inputsh/awesome-bosnia",
 "juliohm/awesome-brazil-data",
 "AntBranch/awesome-github",
+"open-lists/awesome-czech-slovak",
 "getsadzeg/awesome-georgian-talks",
 "Stichoza/awesome-georgia",
 "AwesomeCities/awesome-berlin",
@@ -1170,6 +1174,8 @@
 ["2026-11-01","matter-labs/awesome-zero-knowledge-proofs"],
 ["2026-12-07","fkromer/awesome-ros2"],
 ["2026-12-07","fkromer/awesome-yocto-project"],
-["2026-12-07","mrsinguyen/awesome-drupal"]
+["2026-12-07","mrsinguyen/awesome-drupal"],
+["2026-12-21","brycejohnston/awesome-agriculture"],
+["2026-12-21","casosorg/casos"]
 ]
 }

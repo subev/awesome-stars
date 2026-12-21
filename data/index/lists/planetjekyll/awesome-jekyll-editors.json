@@ -1,10 +1,11 @@
 {
-"meta": {"description":"A collection of awesome Jekyll editors","defaultBranch":"master","topics":[],"readmeSha":"4b48b7574172634091902829bb12efd4f056f895"},
+"meta": {"description":"A collection of awesome Jekyll editors","defaultBranch":"master","topics":[],"readmeSha":"5595e751f6a7fb57953eeaa22c8fc5860ccd695f"},
 "members": [
 "planetjekyll/awesome-jekyll",
 "planetjekyll/awesome-jekyll-themes",
 "planetjekyll/awesome-jekyll-plugins",
 "decaporg/decap-cms",
+"hunvreus/pagescms",
 "prose/prose",
 "jekyll/jekyll-admin",
 "cloud-gov/pages-core",

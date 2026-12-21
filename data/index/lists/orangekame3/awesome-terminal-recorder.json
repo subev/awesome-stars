@@ -1,5 +1,5 @@
 {
-"meta": {"description":"🎥 Curated list of outstanding terminal recording tools to enhance your CLI demonstrations and tutorials.","defaultBranch":"main","topics":["awesome","awesome-list","cli","terminal"],"readmeSha":"b944ffb31495a955b4201b4cf808d00cf815502c"},
+"meta": {"description":"🎥 Curated list of outstanding terminal recording tools to enhance your CLI demonstrations and tutorials.","defaultBranch":"main","topics":["awesome","awesome-list","cli","terminal"],"readmeSha":"c85347da646bc474bedbf87f0d094c0fa51d692a"},
 "members": [
 "sindresorhus/awesome",
 "asciinema/agg",
@@ -16,6 +16,7 @@
 "getsavvyinc/savvy-cli",
 "rewindtty/rewindtty",
 "util-linux/util-linux",
-"solworktech/trecs"
+"solworktech/trecs",
+"tday-com/tday-plugins"
 ]
 }

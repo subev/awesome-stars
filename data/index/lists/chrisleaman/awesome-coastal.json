@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome resources for coastal engineers and scientists","defaultBranch":"master","topics":["awesome","coastal","beaches","coastal-modelling","coastal-engineering"],"readmeSha":"345c1dd64fcf1525836e280affeabb73a910703b"},
+"meta": {"description":"A curated list of awesome resources for coastal engineers and scientists","defaultBranch":"master","topics":["awesome","coastal","beaches","coastal-modelling","coastal-engineering"],"readmeSha":"53c4d9e75125bb9ae832cf5a87b6fcacef9f39c8"},
 "members": [
 "TomasBeuzen/pybeach",
 "TomasBeuzen/PH12_Dune_Erosion_Model",
@@ -38,6 +38,7 @@
 "GeoscienceAustralia/dea-coastlines",
 "Vessarey/tidewindow",
 "UNCG-DAISY/psi-collect",
+"taza-ae/dubai-coastline",
 "RoboDonut/awesome-spatial",
 "softwareunderground/awesome-open-geoscience",
 "pangeo-data/awesome-open-climate-science"

@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of peer-to-peer, federated, and local-first protocols, applications, and developer tools. Excludes cryptocurrency, tokens, and AI agents.","defaultBranch":"master","topics":["decentralized-protocols","decentralized-applications","decentralized-web","decentralized","awesome","awesome-list"],"readmeSha":"3f973bccbc57841a24dfaa6451610a724ef5982d"},
+"meta": {"description":"A curated list of peer-to-peer, federated, and local-first protocols, applications, and developer tools. Excludes cryptocurrency, tokens, and AI agents.","defaultBranch":"master","topics":["decentralized-protocols","decentralized-applications","decentralized-web","decentralized","awesome","awesome-list"],"readmeSha":"76d1953b55e2eb0bb7a37a8188380ece37c3fd3b"},
 "members": [
 "bluesky-social/atproto",
 "forgefed/forgefed",

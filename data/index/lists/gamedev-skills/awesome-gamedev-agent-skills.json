@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Make games with your AI coding agent: 79 game-dev skills and a router for Godot, Unity, Unreal, Roblox, three.js, Phaser and 6 more engines. Checked on the real engines.","defaultBranch":"main","topics":["agent-skills","ai-agents","awesome-list","claude-code","game-development","gamedev","godot","kiro","skills","unity"],"readmeSha":"e8937fb6ca30e39895f57b3280544b4bb696d0b8"},
+"meta": {"description":"Game dev agent skills for Claude Code, Codex, Cursor and more. 82 game development skills for Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox and 5 more engines, with a router that picks what your project needs. Game Loop turns a rough idea into a playable game and refines it through playtests.","defaultBranch":"main","topics":["agent-skills","awesome-list","claude-code","game-development","gamedev","godot","kiro","unity","unreal","codex"],"readmeSha":"d7e9c2ebf0eec77846d31e4850ff2a608c414d8f"},
 "members": [
 
 ]

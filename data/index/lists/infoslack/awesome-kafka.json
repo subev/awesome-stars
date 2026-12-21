@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A list about Apache Kafka","defaultBranch":"master","topics":["kafka","streaming-data","data-pipeline","stream-processing","apache-kafka","apache-spark","kafka-streams","infrastructure","data-processing"],"readmeSha":"4dd7a819b3de4e2f4242b68b3c266791031db5a3"},
+"meta": {"description":"A list about Apache Kafka","defaultBranch":"master","topics":["kafka","streaming-data","data-pipeline","stream-processing","apache-kafka","apache-spark","kafka-streams","infrastructure","data-processing"],"readmeSha":"1498dbba11db96c09a6481b2b7e030cdbdd8d97e"},
 "members": [
 "raystack/firehose",
 "raystack/dagger",
@@ -8,6 +8,8 @@
 "raystack/meteor",
 "aklivity/zilla",
 "AhmedSarie/spring-boot-starter-kafka-ops",
+"sudoitir/rahdar",
+"sudoitir/openbroker",
 "linkedin/Burrow",
 "splee/burrower",
 "yahoo/CMAK",
@@ -19,13 +21,23 @@
 "90poe/connectctl",
 "obsidiandynamics/kafdrop",
 "daneshzaki/kokpit",
-"SystemCraftsman/strimzi-kafka-cli",
 "redpanda-data/console",
 "kafbat/kafka-ui",
+"libredb/libredb-studio",
 "typestreamio/typestream",
 "themoah/klag",
 "closeup1202/klag",
 "kzmlabs/flink-statefun",
+"datazip-inc/olake-go",
+"KafScale/platform",
+"bmscomp/kates",
+"keploy/keploy",
+"timeplus-io/proton",
+"korableg/bus",
+"Open-NET-Libraries/Open.ChannelExtensions.Kafka",
 "minhhungit/kafka-kraft-cluster-docker-compose"
+],
+"dropped": [
+["2026-12-21","SystemCraftsman/strimzi-kafka-cli"]
 ]
 }

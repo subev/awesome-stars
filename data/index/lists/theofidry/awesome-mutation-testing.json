@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Mutation testing resources: how to make better code by introducing bugs","defaultBranch":"main","topics":["mutation-testing","mutation-analysis","awesome","awesome-list"],"readmeSha":"3059231fa5b92697422b66115493b6f38f77a80d"},
+"meta": {"description":"Mutation testing resources: how to make better code by introducing bugs","defaultBranch":"main","topics":["mutation-testing","mutation-analysis","awesome","awesome-list"],"readmeSha":"1b0ee6cfd3a9483a9fc02ae590f4d17789d0b013"},
 "members": [
 "kaiyuanw/MuAlloy",
 "gpetiot/Frama-C-Mutation",
@@ -32,6 +32,7 @@
 "T4LEL/testtruth",
 "ofri-peretz/burgee",
 "mootantjs/mootant",
+"fallow-rs/fallow",
 "JosueMolinaMorales/mutant-kraken",
 "anschnapp/mutflow",
 "sixty-north/cosmic-ray",
@@ -57,13 +58,13 @@
 "squaresLab/boggart",
 "codeintegrity-ai/mutahunter",
 "CodeEnPlace/bough",
+"Marshal-GG/seeitfail",
 "seer-lab/VisMAn",
 "SecretSheppy/marv",
 "simin-yuan/greencheck",
 "supercorp-ai/supercov",
 "keyboardsamurai/mutagate",
 "clean99/delivery-verifier",
-"connabyss/bite",
 "luckystore1/mutantgate",
 "nicojs/presentations",
 "mbj/developers-bicycles",
@@ -75,6 +76,7 @@
 "dropped": [
 ["2026-09-26","simin-yuan/self-auditing-agent"],
 ["2026-12-14","ComparetheMarket/fettle"],
-["2026-12-14","azat-io/mootant"]
+["2026-12-14","azat-io/mootant"],
+["2026-12-21","connabyss/bite"]
 ]
 }

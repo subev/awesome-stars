@@ -1,5 +1,5 @@
 {
-"meta": {"description":"curated list of projects with raspberry pi","defaultBranch":"master","topics":["raspberry-pi","3d-printing","kubernetes","cluster","energy"],"readmeSha":"5fa3a91a7ced2f9b2718f74872cc30d6ce46282b"},
+"meta": {"description":"curated list of projects with raspberry pi","defaultBranch":"master","topics":["raspberry-pi","3d-printing","kubernetes","cluster","energy"],"readmeSha":"8e47d62e7cc5be93259e803fca49b3f1be3a0c8b"},
 "members": [
 "LorenzoRogai/RaspberryRemoteControl",
 "gajjartejas/PiGo",
@@ -40,12 +40,13 @@
 "lucky-sideburn/piratepiwave",
 "solon/pi-zero-tft-adapter",
 "lasandell/RaspberryPi",
+"jizzzzz/swd-flasher",
 "jizzzzz/bms-bench",
 "simonmonk/monk_raspberrypi",
 "simonmonk/raspberrypi_cookbook",
 "GeiserX/PiSpot-Show",
 "ierolsen/coffee-edition-kit",
-"fclairamb/solidping",
+"solidping/solidping",
 "VoltrusID/voltrus-scada",
 "haiwen/seafile-rpi",
 "RorschachUK/meArmPi",
@@ -80,5 +81,8 @@
 "jizzzzz/PiRemote",
 "GeiserX/PiSpot-Watch",
 "Manoj-nathwani/raspberry-pi-timelapse-camera"
+],
+"dropped": [
+["2026-12-21","fclairamb/solidping"]
 ]
 }

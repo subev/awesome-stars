@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of JUCE modules, templates, plugins, oh my!","defaultBranch":"main","topics":["awesome-list","juce","juce-framework"],"readmeSha":"744e0ba99f380c599e95ae7e8266598ab49bd198"},
+"meta": {"description":"A curated list of JUCE modules, templates, plugins, oh my!","defaultBranch":"main","topics":["awesome-list","juce","juce-framework"],"readmeSha":"d7e6c05fa8422dabf1c07e41902656c7bf74b65e"},
 "members": [
 "FigBug/Gin",
 "Chowdhury-DSP/chowdsp_utils",
@@ -89,12 +89,12 @@
 "cvde/RoomReverb",
 "szkkng/simple-reverb",
 "DanielRudrich/SimpleCompressor",
-"Mrugalla/NEL-19",
 "unplugred/vsts",
+"Mrugalla/NEL-19",
 "greyboxaudio/SG-323",
 "calgoheen/cStop",
-"tobanteAudio/modEQ",
 "hqrrr/PerceptoMap",
+"tobanteAudio/modEQ",
 "Chowdhury-DSP/CHOW",
 "stekyne/PhaseVocoder",
 "QVbDev/quantumVerb",

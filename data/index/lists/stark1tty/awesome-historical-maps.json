@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Historic(al) Maps: Meta guidance, tools, repositories, databases, search engines, and online resources for the exploration of Historic and Historical Maps.","defaultBranch":"main","topics":["awesome","awesome-list","awesome-lists","gis","historical","historical-data","historical-documents","historical-maps","history","map"],"readmeSha":"6f57d186ed031ae8622e7992cd48522206dc9941"},
+"meta": {"description":"Historic(al) Maps: Meta guidance, tools, repositories, databases, search engines, and online resources for the exploration of Historic and Historical Maps.","defaultBranch":"main","topics":["awesome","awesome-list","awesome-lists","gis","historical","historical-data","historical-documents","historical-maps","history","map"],"readmeSha":"d13b7bb90d5488a89a29f27dbcada8d184b4e0b4"},
 "members": [
 "kaorahi/patched-historical-atlas",
 "Riksarkivet/tora",

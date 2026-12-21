@@ -1,5 +1,5 @@
 {
-"meta": {"description":"List of Game Decompilations i could gather from around the internet.","defaultBranch":"main","topics":["awesome-list","game-decompilation","game-decomps","games","list","megathread","decompilations","game-decompilations"],"readmeSha":"d97931dc15ea07157276dc4fa292a6e075b2f9ee"},
+"meta": {"description":"List of Game Decompilations i could gather from around the internet.","defaultBranch":"main","topics":["awesome-list","game-decompilation","game-decomps","games","list","megathread","decompilations","game-decompilations"],"readmeSha":"dcc0831b5646186b1825cd58f20684cdae49a1ef"},
 "members": [
 "x86matthew/Playable3DMaze",
 "ToolAssisted-run/Open4DBoxing",
@@ -148,8 +148,8 @@
 "NiyaDev/DWM",
 "nmikstas/dragon-warrior-disassembly",
 "cScarletter/Drakan-The-Ancient-Gates-Decompilation-",
-"CipherForgex/Native-Windows-x64-port-DRIVER",
 "OpenDriver2/REDRIVER2",
+"CipherForgex/Native-Windows-x64-port-DRIVER",
 "TheFlyingFoool/DuckGameRebuilt",
 "NBlood/Duke64-RE",
 "lethal-guitar/Duke2Reconstructed",
@@ -213,6 +213,7 @@
 "CriminalRETeam/gta2_re",
 "AnriTool/AdvanceLiberty-Enhanced",
 "Cai1Hsu/re3",
+"master4824/gta4-reversed",
 "official-kryo-to/ctw-native",
 "gta-reversed/gta-reversed",
 "scd5dev/GrannyDecompilationLegacy",
@@ -258,7 +259,7 @@
 "Wyrelade/KKND-Decomp",
 "entriphy/kl2_lv_decomp",
 "TechnicallyComputers/Klonoa-Door-to-Phantomile",
-"Dream-Atelier/kl-eod-decomp",
+"macabeus/kl-eod-decomp",
 "disi33/KE-NG_Reversing",
 "sonicretro/chaotix",
 "weirdbeardgame/Mulberry",
@@ -266,7 +267,7 @@
 "WeAreTommyBruh/Legaia2-Decomp",
 "Legend-of-Dragoon-Modding/Severed-Chains",
 "celophi/lom-decomp",
-"wasdhjklxyz/lbtvg",
+"wasdhjklxyz/lb1",
 "LiruJ/Lego-Battles-Decomp",
 "Nintendocustom/Lego-City-Undercover-Decompilation",
 "DavidGrice/knightskingdom",
@@ -437,7 +438,6 @@
 "DarkRTA/rb3",
 "RocketRet/Rocket-Robot-On-Wheels",
 "TheGh0stShip/Rugrats-Scavenger-Hunt",
-"Primitheus/rumbledecomp",
 "KooShnoo/pokemon-rumble",
 "2003scape/rsc-c",
 "Decomp-And-Recomp/Samurai-Vs-Zombies",
@@ -608,7 +608,6 @@
 "Colt-Zero/Thousand-Worlds",
 "rep-stosw/tube64",
 "Drahsid/turok3",
-"Jhuyghue/donburi-recomp",
 "OpenTrac/tmb_Re-Arc",
 "jacobleeharris/tmhc",
 "OpenTrac/tm1_Re-Arc",
@@ -656,8 +655,11 @@
 "Revan67/DOAX2-Recomp",
 "psi29a/d2decomped",
 "007hacky007/gearhead-garage-macos-arm64",
+"reG2-project/reG2",
 "Revan67/ThirdAge-Recomp",
-"Revan67/RumbleRosesXX-Recomp"
+"Revan67/RumbleRosesXX-Recomp",
+"paran01d/sturmovik",
+"krazyjakee/OpenCan"
 ],
 "dropped": [
 ["2026-10-03","Moddimation/KinokoDecomp-S"],
@@ -692,6 +694,10 @@
 ["2026-11-29","evaa-01/adam"],
 ["2026-11-29","noema-lands/power-strike-teardown"],
 ["2026-12-07","sal063/AC6_recomp"],
-["2026-12-07","LimitedStopSoftware/Creatures-2-Decompilation"]
+["2026-12-07","LimitedStopSoftware/Creatures-2-Decompilation"],
+["2026-12-21","Dream-Atelier/kl-eod-decomp"],
+["2026-12-21","wasdhjklxyz/lbtvg"],
+["2026-12-21","Primitheus/rumbledecomp"],
+["2026-12-21","Jhuyghue/donburi-recomp"]
 ]
 }

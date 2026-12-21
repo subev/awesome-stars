@@ -1,0 +1,9 @@
+{
+"meta": {"description":"Storage orchestration layer presenting many S3/blob providers as a single S3 endpoint, keeping a configurable number of copies across them with read failover, plus optional per-backend byte, request, ingress and egress limits, zstd compression and envelope encryption","defaultBranch":"main","topics":["backup-tool","cloud-storage","data-replication","devops","failover","golang","homelab","minio","multi-cloud","object-storage"],"readmeSha":"88b216303cb1c38bef9de33e4e805ffe8643fc06"},
+"members": [
+"gaul/s3proxy",
+"afreidah/nomad-pack-s3-orchestrator",
+"afreidah/nomad-job-s3-orchestrator",
+"sigstore/cosign"
+]
+}

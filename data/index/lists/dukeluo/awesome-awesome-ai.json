@@ -1,5 +1,5 @@
 {
-"meta": {"description":"An awesome list for collecting awesome lists related to AI.","defaultBranch":"main","topics":["awesome","awesome-list","chatgpt","prompt-engineering","learning-resources","resources","ai"],"readmeSha":"edab2384ee3e518496b6a6b0639d171a6e597793"},
+"meta": {"description":"An awesome list for collecting awesome lists related to AI.","defaultBranch":"main","topics":["awesome","awesome-list","chatgpt","prompt-engineering","learning-resources","resources","ai"],"readmeSha":"579bf719c6473927c674503c2f44141384633503"},
 "members": [
 "x1xhlol/system-prompts-and-models-of-ai-tools",
 "VoltAgent/awesome-design-md",
@@ -7,22 +7,26 @@
 "jamesmurdza/awesome-ai-devtools",
 "benchflow-ai/awesome-evals",
 "deepseek-ai/awesome-deepseek-agent",
-"taskade/awesome-vibe-coding",
 "fhiltscher/awesome-ai-coding-sandboxes",
+"ianwieds/awesome-ai-agents",
 "steven2358/awesome-generative-ai",
+"tonyzedginidze/awesome-opensource-ai",
 "luban-agi/Awesome-AIGC-Tutorials",
-"alvinreal/awesome-opensource-ai",
-"runningcheese/Awesome-AI",
-"eugeneyan/open-llms",
 "humanloop/awesome-chatgpt",
-"elyase/awesome-gpt3",
 "dair-ai/Prompt-Engineering-Guide",
 "promptslab/Awesome-Prompt-Engineering",
 "thinkingjimmy/Learning-Prompt",
 "phodal/prompt-patterns",
 "f/prompts.chat",
-"PlexPt/awesome-chatgpt-prompts-zh",
-"YouMind-OpenLab/awesome-nano-banana-pro-prompts",
-"mattnigh/ChatGPT-Free-Prompt-List"
+"YouMind-OpenLab/awesome-nano-banana-pro-prompts"
+],
+"dropped": [
+["2026-12-21","taskade/awesome-vibe-coding"],
+["2026-12-21","alvinreal/awesome-opensource-ai"],
+["2026-12-21","runningcheese/Awesome-AI"],
+["2026-12-21","eugeneyan/open-llms"],
+["2026-12-21","elyase/awesome-gpt3"],
+["2026-12-21","PlexPt/awesome-chatgpt-prompts-zh"],
+["2026-12-21","mattnigh/ChatGPT-Free-Prompt-List"]
 ]
 }

@@ -1,5 +1,5 @@
 {
-"meta": {"description":"","defaultBranch":"master","topics":[],"readmeSha":"741221d2629eb6f3edf5c30d6de78746a8ec90cf"},
+"meta": {"description":"","defaultBranch":"master","topics":[],"readmeSha":"0b1c7316f306a732596b200a59803d077818100b"},
 "members": [
 "arcboxlabs/expo-libghostty",
 "jiahaog/flutter_ghostty",
@@ -69,6 +69,7 @@
 "EriksRemess/snow-ghostty",
 "ocnc/spectty",
 "qfdk/sshl",
+"swipt-automation/Swipterm",
 "ensky0/tildaz",
 "charliesbot/umbra",
 "vivy-company/vvterm",
@@ -98,6 +99,7 @@
 "manaflow-ai/cmux",
 "brianrackle/codelima",
 "nowledge-co/con-terminal",
+"condrdev/condr",
 "snowztech/farol",
 "lludlow/Forjara",
 "scgopi/GraphCode",

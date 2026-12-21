@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A list of operating systems and stuff","defaultBranch":"master","topics":["os","os-dev","kernel","awesome","awesome-list","linux","linux-kernel","operating-system","osdev"],"readmeSha":"5597b1d74ff79e0269336378ef05a4b01d5f67ef"},
+"meta": {"description":"A list of operating systems and stuff","defaultBranch":"master","topics":["os","os-dev","kernel","awesome","awesome-list","linux","linux-kernel","operating-system","osdev"],"readmeSha":"f1035927bae1d610a398be06cab40e5cfb43b248"},
 "members": [
 "PauloMigAlmeida/AlmeidaOS",
 "frednora/gramado",
@@ -16,6 +16,7 @@
 "DragonOS-Community/DragonOS",
 "amnottdevv/Equinox-os",
 "sasdallas/Ethereal",
+"MisaZhu/ewokos",
 "xt-sys/exectos",
 "mikaku/Fiwix",
 "Ruddle/Fomos",

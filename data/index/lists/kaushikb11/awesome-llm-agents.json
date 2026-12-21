@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome LLM agents frameworks.","defaultBranch":"main","topics":["agents","langchain","llm"],"readmeSha":"d7ceebde36443cba8311bdbbc72f2aa9bb6e51a7"},
+"meta": {"description":"A curated list of awesome LLM agents frameworks.","defaultBranch":"main","topics":["agents","langchain","llm"],"readmeSha":"266dd6dbe291a253004aba05b37be130d6229ba9"},
 "members": [
 "sindresorhus/awesome",
 "openclaw/openclaw",
@@ -9,8 +9,8 @@
 "microsoft/semantic-kernel",
 "google/adk-python",
 "pydantic/pydantic-ai",
-"tambo-ai/tambo",
 "aden-hive/hive",
+"tambo-ai/tambo",
 "accomplish-ai/coworker",
 "Upsonic/Upsonic",
 "rlaope/oh-my-hermes",
@@ -25,7 +25,7 @@
 "wanxingai/LightAgent",
 "kreneskyp/ix",
 "promptise-com/Foundry",
-"aeonfun/aeon",
+"aeonfun/diel-cloud",
 "Muvon/octomind",
 "Fzkuji/OpenProgram",
 "ahmadvh/octochains",
@@ -37,8 +37,8 @@
 "Scottcjn/trashclaw",
 "barun-saha/kodeagent",
 "FoundationAgents/MetaGPT",
-"microsoft/autogen",
 "crewAIInc/crewAI",
+"microsoft/autogen",
 "camel-ai/camel",
 "MervinPraison/PraisonAI",
 "openagents-org/openagents",
@@ -116,6 +116,7 @@
 ["2026-09-12","Perseus-Computing-LLC/perseus"],
 ["2026-11-15","sagiyaacoby/TeamHero"],
 ["2026-12-07","vectorize-io/hindsight"],
-["2026-12-14","h5i-dev/h5i"]
+["2026-12-14","h5i-dev/h5i"],
+["2026-12-21","aeonfun/aeon"]
 ]
 }

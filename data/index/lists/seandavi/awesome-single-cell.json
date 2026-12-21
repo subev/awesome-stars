@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Community-curated list of software packages and data resources for single-cell, including RNA-seq, ATAC-seq, etc.","defaultBranch":"master","topics":["rna-seq-data","gene-expression","scrna-seq-data","bioinformatics","awesome-list","dimensionality-reduction","atac-seq","cell-differentiation","python","clustering"],"readmeSha":"cfb3e43795e81daa669a9f839402a059e9a5ebf2"},
+"meta": {"description":"Community-curated list of software packages and data resources for single-cell, including RNA-seq, ATAC-seq, etc.","defaultBranch":"master","topics":["rna-seq-data","gene-expression","scrna-seq-data","bioinformatics","awesome-list","dimensionality-reduction","atac-seq","cell-differentiation","python","clustering"],"readmeSha":"0f33f9e90cd81515263b1d3831d85a426364ef75"},
 "members": [
 "COMBINE-lab/alevin-fry",
 "YeoLab/anchor",
@@ -150,6 +150,7 @@
 "yjzhang/uncurl_python",
 "flo-compbio/monet",
 "marchinilab/dropsim",
+"fdu-wangfeilab/sc-save",
 "YosefLab/SymSim",
 "CABSEL/CALISTA",
 "dynverse/dynverse",
@@ -284,6 +285,7 @@
 "qinzhu/VisCello",
 "ManuSetty/wishbone",
 "ratschlab/aestetik",
+"prabhakarlab/Banksy",
 "edward130603/BayesSpace",
 "navinlabcode/CellTrek",
 "BayraktarLab/cell2location",
@@ -318,7 +320,7 @@
 "RucDongLab/STAGATE",
 "zhoux85/STAligner",
 "broadinstitute/Tangram",
-"Luosanj/VOICE_HE_ST_Pred",
+"Luosanj/Morph2Mol_HE_ST_Pred",
 "cytomining/pycytominer",
 "cytomining/CytoTable",
 "cellgeni/scRNA.seq.course",
@@ -346,6 +348,7 @@
 "mohanbolisetty/CellView",
 "hms-dbmi/dseqr",
 "Single-Cell-Genomics-Group-CNAG-CRG/Tumor-Immune-Cell-Atlas",
+"recepsirin/vitiligo-initiative",
 "nlawlor/V-SVA",
 "KirstLab/asc_seurat",
 "euxhenh/cellar",
@@ -370,6 +373,7 @@
 ["2026-10-03","mohuangx/SAVER"],
 ["2026-11-08","jmbreda/Sanity"],
 ["2026-11-15","icbi-lab/infercnvpy"],
-["2026-12-13","theluckystrike/mygene-human-genomics-mcp"]
+["2026-12-13","theluckystrike/mygene-human-genomics-mcp"],
+["2026-12-21","Luosanj/VOICE_HE_ST_Pred"]
 ]
 }

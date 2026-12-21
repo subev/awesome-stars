@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list on AI token economics: what tokens cost, where they get wasted, and how to cut the bill. Tools, benchmarks, papers, and copy-paste configs for the token economy of LLMs and coding agents.","defaultBranch":"main","topics":["agentic-coding","ai","awesome","awesome-list","claude-code","cost-optimization","llm","token-economics","tokenomics","ai-agents"],"readmeSha":"727492f7279830650924773a1756497e369df2bb"},
+"meta": {"description":"A curated list on AI token economics: what tokens cost, where they get wasted, and how to cut the bill. Tools, benchmarks, papers, and copy-paste configs for the token economy of LLMs and coding agents.","defaultBranch":"main","topics":["agentic-coding","ai","awesome","awesome-list","claude-code","cost-optimization","llm","token-economics","tokenomics","ai-agents"],"readmeSha":"acad4767486bdc3ba614e1e185ceff9c73759788"},
 "members": [
 "antiburn/antiburn",
 "ccusage/ccusage",
@@ -19,6 +19,7 @@
 "open-telemetry/semantic-conventions-genai",
 "Arize-ai/phoenix",
 "liaohch3/claude-tap",
+"traceroot-ai/traceroot",
 "LMCache/LMCache",
 "skyndr/prompt-cache",
 "ggml-org/llama.cpp",
@@ -46,6 +47,7 @@
 "QuantumNous/new-api",
 "lucasrosati/claude-code-memory-setup",
 "thedotmack/claude-mem",
+"ClickHouse/loom",
 "topoteretes/cognee",
 "langchain-ai/langmem",
 "letta-ai/letta-code",

@@ -1,0 +1,16 @@
+{
+"meta": {"description":"Full-text, vector, hybrid and SQL search over one copy of your data. 2× faster than Lucene. No servers: the index is plain Parquet on S3 or local disk.","defaultBranch":"main","topics":["bm25","embedded-database","full-text-search","hybrid-search","object-storage","parquet","rag","retrieval","rust","search-engine"],"readmeSha":"eb1290f26b153cf0200a9dba049e1969813d3721"},
+"members": [
+"infino-ai/infino-mcp",
+"infino-ai/infino-cli",
+"infino-ai/supergrep",
+"infino-ai/hermes-infino",
+"NousResearch/hermes-agent",
+"infino-ai/infino-analytics",
+"infino-ai/search-benchmark-game",
+"infino-ai/retrievalbench",
+"infino-ai/opensearch-infino",
+"infino-ai/docs",
+"microsoft/mimalloc"
+]
+}

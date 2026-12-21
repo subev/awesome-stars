@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of reproducible research case studies, projects, tutorials, and media","defaultBranch":"master","topics":["awesome-list","awesome","reproducibility","reproducible-research","reproducible-science","reproducible-analysis","reproducible-workflows"],"readmeSha":"04fc8a910b3b8fff8e930d700a3f52eadbc95392"},
+"meta": {"description":"A curated list of reproducible research case studies, projects, tutorials, and media","defaultBranch":"master","topics":["awesome-list","awesome","reproducibility","reproducible-research","reproducible-science","reproducible-analysis","reproducible-workflows"],"readmeSha":"1f13cc1afe5e308851bc1f482a39115eab05e9c6"},
 "members": [
 "sindresorhus/awesome",
 "krassowski/multi-omics-state-of-the-field",
@@ -23,6 +23,7 @@
 "MaxWellApexLab/pit-audit-registry",
 "luizfnsilva/closure_drift",
 "hayagrivai-labs/sciproof",
+"bharatsikka/hermeval",
 "JimmyXtesla/BILN",
 "lennart-rth/server-spy",
 "Continuum-AI-Corp/OrcaReplay",
@@ -30,9 +31,10 @@
 "27-GROUP/kveritas-releases",
 "27-GROUP/kveritas-go",
 "wedo911/citeguard",
+"un-seen/citeparse",
 "heidihelena/citevahti",
 "RetrogradeLabs/lune-mcp-server",
-"SixSentences/sixsentences",
+"SomnaiseResearch/sixsentences",
 "falsify-dev/falsify",
 "extremal-values-registry/supremum",
 "jupyter/jupyter",
@@ -53,6 +55,7 @@
 ],
 "dropped": [
 ["2026-11-08","studio-11-co/falsify"],
-["2026-11-08","extremal-values-registry/extremal-values-registry"]
+["2026-11-08","extremal-values-registry/extremal-values-registry"],
+["2026-12-21","SixSentences/sixsentences"]
 ]
 }

@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Curated Collection of BCI resources","defaultBranch":"master","topics":["neurotechx"],"readmeSha":"98b7d431d9f401cecc9c913b464f1ee0b54f000c"},
+"meta": {"description":"Curated Collection of BCI resources","defaultBranch":"master","topics":["neurotechx"],"readmeSha":"e1e4f7dc405df8ae32d1d8f278b2f040e863f77d"},
 "members": [
 "sindresorhus/awesome",
 "adam-p/markdown-here",

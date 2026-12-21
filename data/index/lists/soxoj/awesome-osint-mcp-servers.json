@@ -1,5 +1,5 @@
 {
-"meta": {"description":"🔌 A curated list of OSINT MCP servers. Pull requests are welcomed!","defaultBranch":"main","topics":["awesome","awesome-list","awesome-lists","mcp","mcp-server","mcp-servers","osint","osint-tool","osint-tools","awesome-ai"],"readmeSha":"99f6b588b78e65253e9c6d4a2627d30085e4dbac"},
+"meta": {"description":"🔌 A curated list of OSINT MCP servers. Pull requests are welcomed!","defaultBranch":"main","topics":["awesome","awesome-list","awesome-lists","mcp","mcp-server","mcp-servers","osint","osint-tool","osint-tools","awesome-ai"],"readmeSha":"5447cbaed84a6c25410906f0fdfaabc379c6b3eb"},
 "members": [
 "OSINT-Experts-Society/Consensus-OSINT",
 "w0h1v/mcp-maigret",
@@ -65,7 +65,7 @@
 "willowswt/sec-edgar-companies-house-mcp",
 "global-database/mcp-server",
 "wsystemdev/eu-business-data-mcp",
-"equinoxaifinance-rgb/carrier-ledger-docs",
+"steel-lantern/carrier-ledger-docs",
 "itulo/eu-nordic-open-data-mcp",
 "soxoj/national-id-mcp",
 "andrey-tut/nummeropslag-api",
@@ -87,7 +87,7 @@
 "XposedOrNot/XposedOrNot-API",
 "MRFrazer25/Vulnerability-Exposure-MCP",
 "aloth/cred-1",
-"techkar1m/scanify-mcp",
+"scanify-to/scanify-mcp",
 "marc-shade/world-intel-mcp",
 "badchars/satellite-mcp",
 "cyanheads/gdelt-mcp-server",
@@ -97,5 +97,9 @@
 "LakeSky/bridge-watch",
 "thebrierfox/the-stall",
 "EzequielLech/chainguard-mcp"
+],
+"dropped": [
+["2026-12-21","equinoxaifinance-rgb/carrier-ledger-docs"],
+["2026-12-21","techkar1m/scanify-mcp"]
 ]
 }

@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome CCXT assets, resources, and more.","defaultBranch":"master","topics":[],"readmeSha":"9d4fe19a109f04fb414f61293e392b3d48083f40"},
+"meta": {"description":"A curated list of awesome CCXT assets, resources, and more.","defaultBranch":"master","topics":[],"readmeSha":"38f547335e9019cd601e9521a4c9a3b04e6ddcc3"},
 "members": [
 "sindresorhus/awesome",
 "hackingthemarkets/supertrend-crypto-bot",
@@ -21,12 +21,14 @@
 "Vikrammel/EasyTrage",
 "RafalZgoda/Automatic-Arbitrage-Crypto-exchange",
 "chicago-joe/Cryptocurrency-Multi-Exchange-Arbitrage-Strategy",
+"stefanoviana/crypto-pump-scanner",
 "coinbase/coinbase-pro-trading-toolkit",
 "Dave-Vallance/bt-ccxt-store",
 "ztomsy/ztom",
 "valamidev/DataSynchronizer",
 "thanhnguyennguyen/trading-indicator",
 "pmxt-dev/pmxt",
+"Lumiwealth/lumibot",
 "suenot/profitmaker",
 "dev4Fun/Auto-Trade-Crypto-Bot",
 "AdrenalineAI/ccxt-exchange-template",

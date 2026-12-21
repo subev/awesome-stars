@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome documentation tools","defaultBranch":"main","topics":["docs","awesome","awesome-list"],"readmeSha":"ea861e6f5f1fcbc495a033045b4d177b67873cb2"},
+"meta": {"description":"A curated list of awesome documentation tools","defaultBranch":"main","topics":["docs","awesome","awesome-list"],"readmeSha":"62e43548416d99723cecfa4b15e9ae89e23ee669"},
 "members": [
 "dequelabs/axe-cli",
 "JakePartusch/lumberjack",
@@ -33,6 +33,7 @@
 "littletuna4/reqlan",
 "plasma-ai/wiki",
 "alyssaxuu/animockup",
+"akii-technologies-ltd/akii-seo-ai-search-optimizer",
 "get-alex/alex",
 "smallhadroncollider/brok",
 "made-in-common/case-police",
@@ -66,6 +67,7 @@
 "timothycrosley/portray",
 "jackyzha0/quartz",
 "YvesCoding/rcpress",
+"web-infra-dev/rspress",
 "thallylabs/thally",
 "wevm/vocs",
 "zachhannum/mkdocs-tooltipster-links-plugin",
@@ -90,6 +92,7 @@
 "littlebearapps/pitchdocs",
 "microsoft/playwright",
 "rubymorillo/pocket-marketing-tech-list",
+"reasoning-formats/reasoning-formats",
 "rstcheck/rstcheck",
 "shipshapecode/shepherd",
 "alexandrascript/tech-writing-tools",

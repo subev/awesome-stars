@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A collection of awesome football (national teams, clubs, match schedules, players, stadiums, etc.) datasets","defaultBranch":"master","topics":[],"readmeSha":"1634b9d9cde07157f385ef4aa0658932d19889a1"},
+"meta": {"description":"A collection of awesome football (national teams, clubs, match schedules, players, stadiums, etc.) datasets","defaultBranch":"master","topics":[],"readmeSha":"c46ae395f60a2f6d5cca3ca501c679270c9757ca"},
 "members": [
 "planetopendata/awesome-world",
 "openfootball/awesome-football",
