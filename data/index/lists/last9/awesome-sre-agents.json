@@ -1,14 +1,21 @@
 {
-"meta": {"description":"A curated list of AI-powered DevOps & SRE (Site Reliability Engineering) agents, tools, and resources for automating and enhancing reliability practices","defaultBranch":"main","topics":["agent","ai","awesome-list","sre","devops","awesome","agents"],"readmeSha":"146e7a6625421314b9fc624df4133ed71c7a96b9"},
+"meta": {"description":"A curated list of AI-powered DevOps & SRE (Site Reliability Engineering) agents, tools, and resources for automating and enhancing reliability practices","defaultBranch":"main","topics":["agent","ai","awesome-list","sre","devops","awesome","agents"],"readmeSha":"45d4588a5081595ee31431aebe9a5881b11e3d71"},
 "members": [
+"ORCA-bench/ORCA-bench",
+"prismalens/prismalens",
 "obot-platform/obot",
 "yylo-dev/yylo",
+"akmatori/akmatori",
+"Arvo-AI/aurora",
 "heliograph-io/heliograph",
 "HolmesGPT/holmesgpt",
 "k8sgpt-ai/k8sgpt",
+"monoscope-tech/monoscope",
 "nudgebee/nudgebee",
 "Tracer-Cloud/opensre",
 "Smana/runlore",
+"statuser-cloud/mcp",
+"initMAX/zabbix-mcp-server",
 "incidentfox/incidentfox"
 ]
 }

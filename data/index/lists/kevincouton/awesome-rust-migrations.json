@@ -1,5 +1,5 @@
 {
-"meta": {"description":"The curated hub for migrating to Rust and eliminating memory-safety vulnerabilities: AI-assisted rewrites, C2Rust case studies, production adoptions at scale, interop tooling, and the evidence behind it. Originally based on malisper/awesome-ai-rust-rewrites (CC0).","defaultBranch":"main","topics":["awesome","awesome-list","c2rust","memory-safety","migration","rust","security"],"readmeSha":"c73c1b0e37620c6df44e917de32c8b5df37b73ac"},
+"meta": {"description":"The curated hub for migrating to Rust and eliminating memory-safety vulnerabilities: AI-assisted rewrites, C2Rust case studies, production adoptions at scale, interop tooling, and the evidence behind it. Originally based on malisper/awesome-ai-rust-rewrites (CC0).","defaultBranch":"main","topics":["awesome","awesome-list","c2rust","memory-safety","migration","rust","security","code-migration","rewrite-in-rust","rust-lang"],"readmeSha":"bd0e8dcd1220f6864450ad3f80d97426f5733d18"},
 "members": [
 "oven-sh/bun",
 "gitbutlerapp/grit",
@@ -23,9 +23,13 @@
 "astral-sh/ruff",
 "prefix-dev/pixi",
 "parcel-bundler/lightningcss",
+"carthage-software/mago",
+"carthage-software/php-toolchain-benchmarks",
 "moonrepo/proto",
 "immunant/c2rust",
 "jameysharp/corrode",
+"emirmrkaljevic/behave",
+"erkamyaman/rust-anything",
 "google/autocxx",
 "google/crubit",
 "dtolnay/cxx",

@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A list of /uses pages detailing developer setups, gear, software and configs.","defaultBranch":"master","topics":["hacktoberfest"],"readmeSha":"83fca52a6f8aa743e96bc9cf05b5bea82291cf87"},
+"meta": {"description":"A list of /uses pages detailing developer setups, gear, software and configs.","defaultBranch":"master","topics":["hacktoberfest"],"readmeSha":"d8b9a85f8e602e32177ed8705c46aa731f45e877"},
 "members": [
 "devikabhapkar/uses",
 "bhantsi/uses",

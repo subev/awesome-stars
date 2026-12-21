@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome pipeline toolkits inspired by Awesome Sysadmin","defaultBranch":"master","topics":["awesome-list","workflow"],"readmeSha":"7afccdcfa5a92f47fa4a5d8adc5cbfaa317f3236"},
+"meta": {"description":"A curated list of awesome pipeline toolkits inspired by Awesome Sysadmin","defaultBranch":"master","topics":["awesome-list","workflow"],"readmeSha":"29cb1911f762ba288abc83997be758ae8464f032"},
 "members": [
 "kahun/awesome-sysadmin",
 "yadage/adage",
@@ -63,6 +63,7 @@
 "NitorCreations/nflow",
 "nipy/nipype",
 "adaptivegenome/openge",
+"pachyderm/pachyderm",
 "EBjerrum/pdchemchain",
 "pipefunc/pipefunc",
 "fstrozzi/bioruby-pipengine",
@@ -100,6 +101,7 @@
 "DataBiosphere/toil",
 "velda-io/velda",
 "picanumber/yapp",
+"ztxtech/ztxexp",
 "automaticmode/active_workflow",
 "Tauffer-Consulting/domino",
 "materialsproject/fireworks",
@@ -126,6 +128,7 @@
 "cadence-workflow/cadence",
 "dataform-co/dataform",
 "datris/datris-platform-oss",
+"codercor/difftorule",
 "bejaouibechir/Hydra",
 "panodata/omniload",
 "pathwaycom/pathway",

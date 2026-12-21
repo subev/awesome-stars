@@ -1,8 +1,8 @@
 {
-"meta": {"description":"Collection great groups, channels, bots and libraries for Telegram","defaultBranch":"master","topics":["awesome-list","telegram"],"readmeSha":"ebda5fe5f8f926145f7e5bbc8d80e5610e91daca"},
+"meta": {"description":"Collection great groups, channels, bots and libraries for Telegram","defaultBranch":"master","topics":["awesome-list","telegram"],"readmeSha":"dbf62e165b58fa98af3f4e13ae9ffb136dada1eb"},
 "members": [
 "sindresorhus/awesome",
-"aeonfun/aeon",
+"aeonfun/diel-cloud",
 "cuducos/airnope",
 "GeiserX/AskePub",
 "awakari/bot-telegram",
@@ -131,6 +131,7 @@
 "FlowCastle/flowcastle-sdk",
 "guidegram/guidegram",
 "LyoSU/hortay-android",
+"morgunovtech/inreach-telegram",
 "GeiserX/jellyfin-telegram-channel-sync",
 "Avazbek22/LinkDownloaderBotForGroups",
 "vognik/maltego-telegram",
@@ -172,6 +173,7 @@
 "assinscreedFC/tgwatch",
 "tlgrcli/tlgr",
 "dracu-lah/TMPlayer",
+"morgunovtech/Tofs_DevOps_bot",
 "trip2g/trip2g",
 "littlebearapps/untether",
 "Avazbek22/VideoDownloaderBot",
@@ -191,6 +193,7 @@
 "dropped": [
 ["2026-10-17","olosegres/telegramcode"],
 ["2026-10-17","vdistortion/mtproto-manager"],
-["2026-10-31","maddhruv/rasptele"]
+["2026-10-31","maddhruv/rasptele"],
+["2026-12-21","aeonfun/aeon"]
 ]
 }

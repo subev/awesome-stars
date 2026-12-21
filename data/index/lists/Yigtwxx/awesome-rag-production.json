@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of battle-tested tools, frameworks, and best practices for building scalable, production-grade Retrieval-Augmented Generation (RAG) systems.","defaultBranch":"main","topics":["python","rag","awesome","awesome-list","curated-list","generative-ai","llm","llmops","mlops","retrieval-augmented-generation"],"readmeSha":"d23766f6c0e4f9a1cd3da3848fb4814feb975fc8"},
+"meta": {"description":"A curated list of battle-tested tools, frameworks, and best practices for building scalable, production-grade Retrieval-Augmented Generation (RAG) systems.","defaultBranch":"main","topics":["python","rag","awesome","awesome-list","curated-list","generative-ai","llm","llmops","mlops","retrieval-augmented-generation"],"readmeSha":"0bc80fea1fbd9b6271a93f614aa1ab3e58b061ad"},
 "members": [
 "sindresorhus/awesome",
 "steven2358/awesome-generative-ai",
@@ -10,6 +10,7 @@
 "langchain-ai/langgraph",
 "deepset-ai/haystack",
 "agentset-ai/agentset",
+"cocoindex-io/cocoindex",
 "stanfordnlp/dspy",
 "pathwaycom/pathway",
 "ehl-markets/R2R",
@@ -17,7 +18,7 @@
 "unclecode/crawl4ai",
 "docling-project/docling",
 "firecrawl/firecrawl",
-"run-llama/llama_cloud_services",
+"run-llama/llama-parse-py",
 "datalab-to/marker",
 "adithya-s-k/omniparse",
 "opendataloader-project/opendataloader-pdf",
@@ -57,12 +58,12 @@
 "microsoft/LLMLingua",
 "aurelio-labs/semantic-router",
 "microsoft/autogen",
+"microsoft/agent-framework",
 "crewAIInc/crewAI",
 "ClickHouse/loom",
 "langchain-ai/langmem",
 "letta-ai/letta",
 "mem0ai/mem0",
-"samvallad33/vestige",
 "getzep/graphiti",
 "AnswerDotAI/byaldi",
 "illuin-tech/colpali",
@@ -82,6 +83,7 @@
 "langfuse/langfuse",
 "openlit/openlit",
 "comet-ml/opik",
+"traceroot-ai/traceroot",
 "bentoml/BentoML",
 "kserve/kserve",
 "ollama/ollama",
@@ -113,6 +115,8 @@
 ["2026-11-07","weaviate/Verba"],
 ["2026-11-07","tonydzi/verbatim-citation-gate"],
 ["2026-11-07","protectai/llm-guard"],
-["2026-12-13","SciPhi-AI/R2R"]
+["2026-12-13","SciPhi-AI/R2R"],
+["2026-12-21","run-llama/llama_cloud_services"],
+["2026-12-21","samvallad33/vestige"]
 ]
 }

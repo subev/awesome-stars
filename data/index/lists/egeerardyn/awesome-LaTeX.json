@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Curated list of LaTeX awesomeness","defaultBranch":"master","topics":["awesome","awesome-list"],"readmeSha":"941af9d1da67455f7520629fbc8ada3a213d6ce0"},
+"meta": {"description":"Curated list of LaTeX awesomeness","defaultBranch":"master","topics":["awesome","awesome-list"],"readmeSha":"5405e005f04be25a8ca246ecafd425072a05b680"},
 "members": [
 "reitzig/texlive-docker",
 "dante-ev/docker-texlive",
@@ -26,6 +26,7 @@
 "Mangluu/overleaf-comments-export",
 "scitex-ai/scitex-hub",
 "sanjib-sen/WebLaTex",
+"ayaka-notes/ayakaleaf-pro",
 "latex-lsp/texlab",
 "jolars/badness",
 "papis/papis",
@@ -43,7 +44,7 @@
 "texworld/blacktex",
 "sylvainhalle/textidote",
 "YuZh98/latex2arxiv",
-"amos689/paper-preflight",
+"Fanglei-Liu/paper-preflight",
 "Jonathan-LeRoux/IguanaTex",
 "hchapman/tikzedt",
 "fredokun/TikZ-Editor",
@@ -57,5 +58,8 @@
 "MartinThoma/LaTeX-examples",
 "xinychen/awesome-latex-drawing",
 "luong-komorebi/Begin-Latex-in-minutes"
+],
+"dropped": [
+["2026-12-21","amos689/paper-preflight"]
 ]
 }

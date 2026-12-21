@@ -1,9 +1,10 @@
 {
-"meta": {"description":"This repo collects awesome AI tools. Welcome everyone to recommend more awesome AI tools together!","defaultBranch":"main","topics":["ai","chatgpt","awesome","llm","tools","awesome-list","gpt","gemini","claude","deepseek"],"readmeSha":"d4998d0f54ab386e336eba2adcbfebbd0157f1fd"},
+"meta": {"description":"This repo collects awesome AI tools. Welcome everyone to recommend more awesome AI tools together!","defaultBranch":"main","topics":["ai","chatgpt","awesome","llm","tools","awesome-list","gpt","gemini","claude","deepseek"],"readmeSha":"cb61f23c82b1ddb52c8265a2f961db5a6b14c6f6"},
 "members": [
 "deepseek-ai/DeepSeek-R1",
 "deepseek-ai/DeepSeek-V3",
 "QwenLM/Qwen3",
+"QwenLM/Qwen4",
 "google/gemma.cpp",
 "meta-llama/llama-models",
 "microsoft/PhiCookBook",
@@ -82,7 +83,7 @@
 "TencentCloud/TencentDB-Agent-Memory",
 "screenpipe/screenpipe",
 "Houseofmvps/codesight",
-"Egonex-AI/Understand-Anything",
+"KnowifyLab/Understand-Anything",
 "anthropics/skills",
 "openai/skills",
 "JimLiu/baoyu-skills",
@@ -93,6 +94,8 @@
 "obra/superpowers",
 "mvanhorn/last30days-skill",
 "agentrhq/webcmd",
+"GoogleChrome/modern-web-guidance",
+"tt-a1i/archify",
 "koala73/worldmonitor",
 "morluto/rea",
 "cloudflare/security-audit-skill",
@@ -135,9 +138,11 @@
 "Huanshere/VideoLingo",
 "mutonby/openshorts",
 "vincentsch/explainroo",
+"mrbizarro/Phosphene",
 "xlite-dev/LeetCUDA",
 "x1xhlol/system-prompts-and-models-of-ai-tools",
 "unslothai/unsloth",
+"ggml-org/llama.cpp",
 "vllm-project/vllm",
 "sgl-project/sglang",
 "deepseek-ai/DeepInfer",
@@ -172,6 +177,7 @@
 ["2026-11-29","onestardao/WFGY"],
 ["2026-12-06","lm-sys/FastChat"],
 ["2026-12-06","2noise/ChatTTS"],
-["2026-12-06","facebookresearch/seamless_communication"]
+["2026-12-06","facebookresearch/seamless_communication"],
+["2026-12-21","Egonex-AI/Understand-Anything"]
 ]
 }

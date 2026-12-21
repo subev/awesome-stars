@@ -1,11 +1,12 @@
 {
-"meta": {"description":"Detection Engineering is a tactical function of a cybersecurity defense program that involves the design, implementation, and operation of detective controls with the goal of proactively identifying malicious or unauthorized activity before it negatively impacts an individual or an organization.","defaultBranch":"main","topics":["detection-engineering","splunk","mitre","awesome-list","awesome","cybersecurity","threat-detection"],"readmeSha":"4d14de47825248be27aecde848a69d82b53f0f96"},
+"meta": {"description":"Detection Engineering is a tactical function of a cybersecurity defense program that involves the design, implementation, and operation of detective controls with the goal of proactively identifying malicious or unauthorized activity before it negatively impacts an individual or an organization.","defaultBranch":"main","topics":["detection-engineering","splunk","mitre","awesome-list","awesome","cybersecurity","threat-detection"],"readmeSha":"78e98d13ba150343ba096acb73cee9c446ef5487"},
 "members": [
 "palantir/alerting-detection-strategy-framework",
 "splunk/salo",
 "gyubin02/control-assurance-lab",
 "anpa1200/adversarygraph",
 "ThreatRecall/zettelforge",
+"Vigil-SOC/vigil",
 "SigmaHQ/sigma",
 "timescale/rsigma",
 "splunk/security_content",
@@ -29,6 +30,7 @@
 "matanolabs/matano",
 "Karib0u/rustinel",
 "soctalk/soctalk",
+"BlessedRebuS/Krawl",
 "jatrost/awesome-kubernetes-threat-detection",
 "0x4D31/detection-and-response-pipeline",
 "inodee/threathunting-spl"

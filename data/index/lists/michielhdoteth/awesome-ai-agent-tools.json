@@ -1,5 +1,5 @@
 {
-"meta": {"description":"AI agent tools for coding assistants: skills, MCP servers, agent loops, subagents, hooks, plugins, and CLI tools. Machine-readable catalogs. Works with Claude Code, Cursor, Codex, Gemini CLI, and 30+ agents.","defaultBranch":"main","topics":["ai-agents","ai-coding","automation","claude-code","developer-tools","llm","mcp","agent-workflows","coding-agent","cursor"],"readmeSha":"332f1ecfe24e5294dcd52cc71648b7d695de036e"},
+"meta": {"description":"AI agent tools for coding assistants: skills, MCP servers, agent loops, subagents, hooks, plugins, and CLI tools. Machine-readable catalogs. Works with Claude Code, Cursor, Codex, Gemini CLI, and 30+ agents.","defaultBranch":"main","topics":["ai-agents","ai-coding","automation","claude-code","developer-tools","llm","mcp","agent-workflows","coding-agent","cursor"],"readmeSha":"d03a41da9489f5745f4229b5213ed1450f457615"},
 "members": [
 
 ]

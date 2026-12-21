@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Don't reverse engineer it twice. 17,000+ open-source tools built by reverse engineering closed apps, APIs, devices, protocols, file formats, games and AI tools. Search site + agent skill + MCP server, refreshed nightly.","defaultBranch":"main","topics":["agent-skills","ai-agents","awesome","awesome-list","claude-code","decompilation","file-formats","game-decompilation","hacktoberfest","home-assistant"],"readmeSha":"05ad185e1b63d13e94d0b7f6cfb11332636ca96f"},
+"meta": {"description":"Don't reverse engineer it twice. 17,000+ open-source tools built by reverse engineering closed apps, APIs, devices, protocols, file formats, games and AI tools. Search site + agent skill + MCP server, refreshed nightly.","defaultBranch":"main","topics":["agent-skills","ai-agents","awesome","awesome-list","claude-code","decompilation","file-formats","game-decompilation","hacktoberfest","home-assistant"],"readmeSha":"f21cb11edaeeeadf67ae17a8675544a0d6de1a1b"},
 "members": [
 "morluto/rea",
 "NationalSecurityAgency/ghidra",
@@ -67,18 +67,13 @@
 "pebble-dev/mobile-app",
 "vacuula/fang",
 "xtekky/gpt4free",
-"goodnight000/api-anything",
-"tonieninja/zenith-player",
-"wtfmydarling/open-sbsar",
-"nic0lasm/zeus-poseidon-arm64",
-"DeLuca92/DuskOnPS3",
 "router-for-me/CLIProxyAPI",
 "elder-plinius/CL4R1T4S",
 "team-spotube/spotube",
 "x64dbg/x64dbg",
-"DIYgod/RSSHub",
+"Wei-Shaw/sub2api",
 "mitmproxy/mitmproxy",
-"Wei-Shaw/sub2api"
+"DIYgod/RSSHub"
 ],
 "dropped": [
 ["2026-10-31","testerSunshine/12306"],
@@ -117,6 +112,11 @@
 ["2026-11-29","Steprant/LostOdysseyRecomp-Android"],
 ["2026-11-29","centrevilletech/battlefront-eternal"],
 ["2026-11-29","k0nnect/harald"],
-["2026-11-29","darek225/offsides-improved"]
+["2026-11-29","darek225/offsides-improved"],
+["2026-12-21","goodnight000/api-anything"],
+["2026-12-21","tonieninja/zenith-player"],
+["2026-12-21","wtfmydarling/open-sbsar"],
+["2026-12-21","nic0lasm/zeus-poseidon-arm64"],
+["2026-12-21","DeLuca92/DuskOnPS3"]
 ]
 }

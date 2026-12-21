@@ -1,7 +1,9 @@
 {
-"meta": {"description":"100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.","defaultBranch":"main","topics":["llms","rag","python","agents"],"readmeSha":"72a0efc52aca54120ff1809c45fdd5fe8124fd25"},
+"meta": {"description":"100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.","defaultBranch":"main","topics":["llms","rag","python","agents"],"readmeSha":"3eddbf66bc20ba87c32282b54aea77b145366296"},
 "members": [
-"accomplish-ai/coworker",
-"akshayaggarwal99/jarvis-ai-assistant"
+"accomplish-ai/coworker"
+],
+"dropped": [
+["2026-12-21","akshayaggarwal99/jarvis-ai-assistant"]
 ]
 }

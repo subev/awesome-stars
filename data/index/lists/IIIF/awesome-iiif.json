@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Awesome IIIF-related resources","defaultBranch":"main","topics":["iiif","iiif-apis","iiif-image","iiif-presentations","community","awesome-list"],"readmeSha":"c59778872c3d7acd05a8493ef0011333b9bacd7c"},
+"meta": {"description":"Awesome IIIF-related resources","defaultBranch":"main","topics":["iiif","iiif-apis","iiif-image","iiif-presentations","community","awesome-list"],"readmeSha":"ba65da8e30637c52464d96cb4944134de40c874c"},
 "members": [
 "sindresorhus/awesome",
 "vt-digital-libraries-platform/aws-batch-iiif-generator",
@@ -48,6 +48,7 @@
 "Princeton-CDH/piffle",
 "dainst/iiif_image_plug",
 "dezoomify/dezoomify-rs",
+"y22t19053/han-forensics",
 "ClaudioMartino/IIIF-Downloader",
 "ryanfb/iiif-dl",
 "jbhoward-dublin/iiif-imageManipulation",
@@ -89,6 +90,7 @@
 "altomator/IIIF",
 "regisrob/Atelier_IIIF_Conference_DHNord_2020",
 "ryanfb/iiif-universe",
+"pablosancheznunez/image-archive-py",
 "armadillo-systems/inquire",
 "atomotic/iiif.link",
 "2SC1815J/open-in-iiif-viewer",

@@ -1,5 +1,5 @@
 {
-"meta": {"description":" :sunglasses: A curated awesome list for Composer, Packagist, Satis, Plugins, Scripts, Composer related resources, tutorials.","defaultBranch":"main","topics":["composer-plugin","composer-installers","composer-best-practices","packagist","composer-packages","composer","composer-tutorial","awesome-list","awesome","list"],"readmeSha":"2eff0c6f501de3a47f858eb3b899f5804d8e4594"},
+"meta": {"description":" :sunglasses: A curated awesome list for Composer, Packagist, Satis, Plugins, Scripts, Composer related resources, tutorials.","defaultBranch":"main","topics":["composer-plugin","composer-installers","composer-best-practices","packagist","composer-packages","composer","composer-tutorial","awesome-list","awesome","list"],"readmeSha":"a6005855e92f01db3eac22d09cd1527125d0b702"},
 "members": [
 "sindresorhus/awesome",
 "ziadoz/awesome-php",
@@ -15,7 +15,7 @@
 "bamarni/composer-bin-plugin",
 "theofidry/composer-inheritance-plugin",
 "beberlei/composer-monorepo-plugin",
-"netresearch/composer-patches-plugin",
+"lufox-digital/composer-patches-plugin",
 "cweagans/composer-patches",
 "vaimo/composer-patches",
 "mageops/php-composer-plugin-patchset",
@@ -101,5 +101,8 @@
 "project-satisfy/satisfy",
 "realshadow/satis-control-panel",
 "benschw/satis-go"
+],
+"dropped": [
+["2026-12-21","netresearch/composer-patches-plugin"]
 ]
 }

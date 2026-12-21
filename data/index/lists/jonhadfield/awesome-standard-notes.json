@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of tools and information relating to Standard Notes.","defaultBranch":"master","topics":["standard-notes","awesome","awesome-list"],"readmeSha":"1663b3c88e082b303f8112ed5b11406ccf50fcbc"},
+"meta": {"description":"A curated list of tools and information relating to Standard Notes.","defaultBranch":"master","topics":["standard-notes","awesome","awesome-list"],"readmeSha":"2a493ba511d0c9b65593eae1252f96352d49a67b"},
 "members": [
 "standardnotes/plugins",
 "antonheitz/standard-notes-arm",
@@ -30,7 +30,7 @@
 "PASSK3YS/standard-blue",
 "PASSK3YS/standard-blue-dark",
 "PASSK3YS/dark-mint-theme",
-"JoeC-Dev/SN_Catppuccin",
+"JoeC-Dev/standard-notes_Catppuccin",
 "nickstruglia/standard-notes-cypherpunk",
 "dataprolet/standard-notes-editor-comparison",
 "MaxLap/standard-notes-indent-editor",
@@ -63,7 +63,9 @@
 "kylejbrk/standard-notes-open-extended",
 "sentriz/standardnotes-extensions",
 "lozit/mcp-standardnotes",
+"standardnotes/decrypt",
 "ArneTR/standardnotes_day_one_importer",
+"danielnetop/notesnook-to-standardnotes",
 "vantezzen/Google-Keep-to-Standardnotes-Converter",
 "edas/simplenote2standardnote",
 "oxhacks/onestandard",
@@ -74,10 +76,13 @@
 "BrunoBernardino/standardnotes-folder-export-cli",
 "danielnetop/sn-export-to-folder",
 "jayb-g/bbrem2sn",
+"nienow/sn-extension-api",
 "jonhadfield/gosn-v2",
 "standardnotes/server",
 "mdouchement/standardfile",
-"standardnotes/app"
+"standardnotes/app",
+"Mikescher/AlephNote",
+"PeterCxy/paprika"
 ],
 "dropped": [
 ["2026-09-25","codemirror/codemirror5"],
@@ -97,6 +102,7 @@
 ["2026-12-13","JoeC-Dev/SN-catppuccin-mocha"],
 ["2026-12-13","JoeC-Dev/SN-catppuccin-latte"],
 ["2026-12-13","JoeC-Dev/SN-catppuccin-frappe"],
-["2026-12-13","JoeC-Dev/SN-catppuccin-macchiato"]
+["2026-12-13","JoeC-Dev/SN-catppuccin-macchiato"],
+["2026-12-21","JoeC-Dev/SN_Catppuccin"]
 ]
 }

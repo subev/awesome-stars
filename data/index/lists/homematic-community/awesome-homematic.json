@@ -1,11 +1,10 @@
 {
-"meta": {"description":"A curated list of Homematic related links :sparkles:","defaultBranch":"master","topics":["homematic","smarthome","awesome-list","awesome","list"],"readmeSha":"2a5282bc9cd377111c70a24656800ca30334bdee"},
+"meta": {"description":"A curated list of Homematic related links :sparkles:","defaultBranch":"master","topics":["homematic","smarthome","awesome-list","awesome","list"],"readmeSha":"8d86c26d9584c95bb1ea2ee6502dea8b42cbe4f3"},
 "members": [
 "sindresorhus/awesome",
 "homematic-community/ccu-addon-howto",
 "OpenCCU/OpenCCU",
 "alexreinert/debmatic",
-"hobbyquaker/openccu-lite",
 "alexreinert/piVCCU",
 "jp112sdl/Beispiel_AskSinPP",
 "pa-pa/AskSinPP",
@@ -13,7 +12,7 @@
 "Xerolux/HB-RF-ETH-ng",
 "jp112sdl/HB-UNI-Sen-WEA",
 "hobbyquaker/ccu-addon-battery",
-"hobbyquaker/ccu-addon-longpressdim",
+"homematic-community/ccu-addon-longpressdim",
 "firsttris/ccu-addon-mui",
 "jens-maus/cuxd",
 "homematic-community/CUxD-Highcharts",
@@ -74,7 +73,6 @@
 "hahn-th/homematicip-rest-api",
 "hobbyquaker/homematic-rega",
 "hobbyquaker/homematic-xmlrpc",
-"hobbyquaker/occulite-client",
 "SukramJ/openccu-loom-client",
 "LarsMichelsen/pmatic",
 "ioBroker/ioBroker.hm-rpc",
@@ -92,6 +90,9 @@
 ["2026-09-11","thkl/Homematic-Virtual-Interface"],
 ["2026-09-11","coreGreenberet/homematicip-rest-api"],
 ["2026-10-03","eq-3/occu"],
-["2026-10-03","thkl/hap-homematic"]
+["2026-10-03","thkl/hap-homematic"],
+["2026-12-21","hobbyquaker/openccu-lite"],
+["2026-12-21","hobbyquaker/ccu-addon-longpressdim"],
+["2026-12-21","hobbyquaker/occulite-client"]
 ]
 }

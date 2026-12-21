@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of OpenTofu tools, resources, and related projects.","defaultBranch":"main","topics":["opentf","awesome","awesome-list","list","opentofu","tofu","devops","infrastructure-as-code"],"readmeSha":"ed1db624f8fec610792d6d1a176c67dfd9635cdd"},
+"meta": {"description":"A curated list of OpenTofu tools, resources, and related projects.","defaultBranch":"main","topics":["opentf","awesome","awesome-list","list","opentofu","tofu","devops","infrastructure-as-code"],"readmeSha":"1d0ab3f2f17120fd7e3a905964c04ec8d5506630"},
 "members": [
 "opentofu/opentofu",
 "opentofu/registry",
@@ -42,6 +42,7 @@
 "minamijoyo/tfschema",
 "diggerhq/digger",
 "InditexTech/kumoss",
+"D10S0VSkY-OSS/Stack-Lifecycle-Deployment",
 "stackorder/stackorder",
 "terrakube-io/terrakube",
 "tofutf/tofutf",

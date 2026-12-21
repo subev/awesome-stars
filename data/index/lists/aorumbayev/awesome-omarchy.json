@@ -1,5 +1,5 @@
 {
-"meta": {"description":"⚡A curated list of awesome omarchy resources","defaultBranch":"main","topics":["archlinux","hyprland","omarchy","omarchy-theme","walker","waybar","wayland","awesome","awesome-list","awesome-omarchy"],"readmeSha":"2058437a0fbd155b5806de52f1a822f10e07b4e0"},
+"meta": {"description":"⚡A curated list of awesome omarchy resources","defaultBranch":"main","topics":["archlinux","hyprland","omarchy","omarchy-theme","walker","waybar","wayland","awesome","awesome-list","awesome-omarchy"],"readmeSha":"1fe5aa3780ca161028fd8ba6e29073c1f83fdc55"},
 "members": [
 "omacom/omarchy",
 "nilszeilon/armarchy",
@@ -25,6 +25,7 @@
 "mryll/claudebar",
 "Saikomantisu/omarchy-commandbar",
 "rosakodu/omarchy-dock",
+"kristofferR/omarchy-expose",
 "mtolhuys/fathom",
 "robzolkos/omarchy-github",
 "konradk/hass",
@@ -64,6 +65,7 @@
 "ax1g/quickshell-screentime-plugin",
 "HANCORE-linux/Shibumi-Shell",
 "rkocosmergon/shikigon",
+"gmchande/omarchy-stonks",
 "Aryan-Techie/omarchy-todoist",
 "iamcheyan/omarchy-voxtype-enhance",
 "timurguseynov/omarchy-x-mode",

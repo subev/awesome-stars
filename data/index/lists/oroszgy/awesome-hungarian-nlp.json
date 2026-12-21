@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of NLP resources for Hungarian","defaultBranch":"master","topics":["nlp","natural-language-processing","text-mining","information-retrieval","information-extraction","hungarian","hungarian-language","awesome","awesome-list","nlu"],"readmeSha":"49dd799fe8814b243cb7e404f2bd6ab9282846bd"},
+"meta": {"description":"A curated list of NLP resources for Hungarian","defaultBranch":"master","topics":["nlp","natural-language-processing","text-mining","information-retrieval","information-extraction","hungarian","hungarian-language","awesome","awesome-list","nlu"],"readmeSha":"31155d3bace847de624bfd750780d4fc098b3310"},
 "members": [
 "zseder/huntoken",
 "nytud/quntoken",
@@ -51,6 +51,7 @@
 "nytud/HuLU",
 "opendatalab/OpenHuEval",
 "nytud/hugme",
+"k3net/docai-evals",
 "uveges/HunEmPoli_corpus",
 "UniversalDependencies/UD_Hungarian-Szeged",
 "vadno/korkor_pilot",

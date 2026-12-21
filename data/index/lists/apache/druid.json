@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Apache Druid: a high performance real-time analytics database.","defaultBranch":"master","topics":["druid"],"readmeSha":"78464d533d7fb311f52140687f63d477925fd085"},
+"meta": {"description":"Apache Druid: a high performance real-time analytics database.","defaultBranch":"master","topics":["druid"],"readmeSha":"d37b20d46cbe47d677ec19c605b99156a52dccfe"},
 "members": [
 "asdf2014/druid-helm",
 "apache/druid-operator",

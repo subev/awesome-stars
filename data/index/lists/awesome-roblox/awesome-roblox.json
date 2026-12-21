@@ -1,8 +1,6 @@
 {
-"meta": {"description":"A curated list of awesome things related to Roblox OSS.","defaultBranch":"main","topics":["awesome","awesome-list","roblox","list","lists","luau"],"readmeSha":"2ed0e0b616893a5a539b4bc7cd74aa72320e105e"},
+"meta": {"description":"A curated list of awesome things related to Roblox OSS.","defaultBranch":"main","topics":["awesome","awesome-list","roblox","list","lists","luau"],"readmeSha":"8a2551c5dd83c07ea04615a44b9d294ee0e1f289"},
 "members": [
-"AntiBoomz/BTRoblox",
-"selvoxel/corestrap",
 "MaximumADHD/Roblox-Studio-Mod-Manager",
 "vinegarhq/vinegar",
 "flipbook-labs/flipbook",
@@ -79,6 +77,8 @@
 ["2026-11-29","matter-ecs/matter"],
 ["2026-11-29","red-blox/Red"],
 ["2026-12-06","fizzyhex/price-point"],
-["2026-12-06","littensy/slither"]
+["2026-12-06","littensy/slither"],
+["2026-12-21","AntiBoomz/BTRoblox"],
+["2026-12-21","selvoxel/corestrap"]
 ]
 }

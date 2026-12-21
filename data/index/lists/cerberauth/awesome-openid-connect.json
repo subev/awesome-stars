@@ -1,5 +1,5 @@
 {
-"meta": {"description":"OpenID Connect, the authentication protocol and identity layer on top of OAuth 2.0 used in many SSO and adopted in many social logins (Apple, Facebook, Google, ...etc). Find this curated list of providers, services, libraries, and resources to adopt it and know more about existing specs.","defaultBranch":"main","topics":["awesome-list","oauth","oauth2","openid-connect","identity","oidc","authorization","awesome","security","cybersecurity"],"readmeSha":"7fd3bb4b146c4b222a021b85af81f7b43b7e8059"},
+"meta": {"description":"OpenID Connect, the authentication protocol and identity layer on top of OAuth 2.0 used in many SSO and adopted in many social logins (Apple, Facebook, Google, ...etc). Find this curated list of providers, services, libraries, and resources to adopt it and know more about existing specs.","defaultBranch":"main","topics":["awesome-list","oauth","oauth2","openid-connect","identity","oidc","authorization","awesome","security","cybersecurity"],"readmeSha":"17519b53ee585e21cc4b20458c9d4c31b052d581"},
 "members": [
 "goauthentik/authentik",
 "dexidp/dex",

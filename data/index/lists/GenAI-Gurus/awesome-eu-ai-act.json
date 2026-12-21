@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Curated tools, official sources, OSS, templates, and guides for EU AI Act compliance.","defaultBranch":"main","topics":["artificial-intelligence","awesome","awesome-list","compliance","eu-ai-act","ai-compliance","ai-governance","ai-policy","european-union","regtech"],"readmeSha":"968f0b2dfbaa9709be9694690cc484a2b8811594"},
+"meta": {"description":"Curated tools, official sources, OSS, templates, and guides for EU AI Act compliance.","defaultBranch":"main","topics":["artificial-intelligence","awesome","awesome-list","compliance","eu-ai-act","ai-compliance","ai-governance","ai-policy","european-union","regtech"],"readmeSha":"582690545f031d7be5d19f0dd7941ca51273448a"},
 "members": [
 "NlDev-hub/ai-interaction-transparency-snippets",
 "juw12/retrace",
@@ -40,6 +40,7 @@
 "solvi-ai/solvi",
 "Rayyan-Oumlil/OpenProxyAI",
 "huv0310-arch/verdict-ledger",
+"yagobski/agentleak",
 "EthicalML/awesome-artificial-intelligence-regulation",
 "AthenaCore/AwesomeResponsibleAI",
 "nelsambrose/ISO-42001-Visual-Library",

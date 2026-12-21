@@ -1,10 +1,10 @@
 {
-"meta": {"description":"A comprehensive and up-to-date compilation of datasets, tools, methods, review papers, and competitions for remote sensing change detection.","defaultBranch":"master","topics":["awesome","change-detection","remote-sensing","dataset","deep-learning"],"readmeSha":"17a027f05093123a5f0baa4dd98a541def48702e"},
+"meta": {"description":"A comprehensive and up-to-date compilation of datasets, tools, methods, review papers, and competitions for remote sensing change detection.","defaultBranch":"master","topics":["awesome","change-detection","remote-sensing","dataset","deep-learning"],"readmeSha":"24890ddf0d819336814fd265835851891bb8cd67"},
 "members": [
 "sindresorhus/awesome",
-"Bili-Sakura/RSCC",
 "tangkai-RS/DreamCD",
 "abdelpy/FOTBCD-datasets",
+"Bili-Sakura/RSCC",
 "ChangeCapsInRS/MOSAIC-SEN2-CC",
 "long123524/CPGNet",
 "long123524/HGINet-torch",

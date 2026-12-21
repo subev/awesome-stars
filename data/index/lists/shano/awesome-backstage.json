@@ -1,15 +1,18 @@
 {
-"meta": {"description":"📋 A curated list of awesome Backstage resources!","defaultBranch":"main","topics":["backstage","developer-portal","developer-tools","idp","awesome","awesome-list"],"readmeSha":"e25c2e9ce485c2b0e72abcef5c2b14dca0a938dc"},
+"meta": {"description":"📋 A curated list of awesome Backstage resources!","defaultBranch":"main","topics":["backstage","developer-portal","developer-tools","idp","awesome","awesome-list"],"readmeSha":"2577d77a432f6964036b3fa9ec7021e475bc58ed"},
 "members": [
 "backstage/backstage",
 "backstage/community-plugins",
 "drodil/backstage-plugin-qeta",
-"purple-technology/backstage-aws-cloudformation-plugin",
 "drodil/backstage-plugin-toolbox",
 "wiz-sec-public/backstage-plugin-wiz",
+"backstage/codemods",
 "backstage/charts",
 "backstage/community",
 "GoogleChrome/lighthouse-ci",
 "kubestellar/console"
+],
+"dropped": [
+["2026-12-21","purple-technology/backstage-aws-cloudformation-plugin"]
 ]
 }

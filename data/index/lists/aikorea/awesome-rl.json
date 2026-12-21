@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Reinforcement learning resources curated","defaultBranch":"master","topics":[],"readmeSha":"c79a7599fbd41af834ed07ed4e5b19f2dd816a53"},
+"meta": {"description":"Reinforcement learning resources curated","defaultBranch":"master","topics":[],"readmeSha":"cbdc7e1b14108892611df1446030627229bf2af3"},
 "members": [
 "sindresorhus/awesome",
 "kjw0612/awesome-rnn",
@@ -40,6 +40,7 @@
 "geek-ai/MAgent",
 "kengz/SLM-Lab",
 "Unity-Technologies/ml-agents",
-"opendilab/DI-engine"
+"opendilab/DI-engine",
+"datamllab/rlcard"
 ]
 }

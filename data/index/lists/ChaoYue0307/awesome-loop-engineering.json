@@ -1,5 +1,5 @@
 {
-"meta": {"description":"🔁 Build reliable recurring AI-agent systems: 1022 resources, 22 operational patterns, 22 loop contracts, 8 runtime starters, an interactive atlas, and a structured dataset.","defaultBranch":"main","topics":["agentic-workflows","ai-agents","coding-agents","context-engineering","harness-engineering","llm-agents","loop-engineering","awesome-list","agent-orchestration","background-agents"],"readmeSha":"d2926a4502a36ccb93aa9080f68086d259affc55"},
+"meta": {"description":"🔁 Build reliable recurring AI-agent systems: 1022 resources, 22 operational patterns, 22 loop contracts, 8 runtime starters, an interactive atlas, and a structured dataset.","defaultBranch":"main","topics":["agentic-workflows","ai-agents","coding-agents","context-engineering","harness-engineering","llm-agents","loop-engineering","awesome-list","agent-orchestration","background-agents"],"readmeSha":"42e7b0904489b14405db6b8ae5b2c6a46dffe06d"},
 "members": [
 "sindresorhus/awesome",
 "alchaincyf/loop-engineering-orange-book",
@@ -15,7 +15,6 @@
 "xiaotianfotos/homerail",
 "deerwork-ai/deer-workflow",
 "microsoft/skill-recorder",
-"SWE-agent/SWE-agent",
 "OpenHands/OpenHands",
 "OpenAutoCoder/Agentless",
 "AutoCodeRoverSG/auto-code-rover",
@@ -38,7 +37,7 @@
 "asklokesh/loki-mode",
 "ksimback/looper",
 "ray-r-ren/agent-apprenticeship",
-"renee-jia/scholar-loop",
+"r2m-ai/scholar-loop",
 "cobusgreyling/loop-engineering",
 "larlarua/AutoCVE",
 "baidu-baige/LoongFlow",
@@ -74,7 +73,7 @@
 "Miguok/fable-harness",
 "cosmtrek/mindwalk",
 "modiqo/waggle",
-"jbwinters/jacquard-lang",
+"FriendMachine/jacquard-lang",
 "Brain0-ai/brain0",
 "oxbshw/watch-skill",
 "RightNow-AI/auto",
@@ -105,14 +104,14 @@
 "microsoft/agent-framework",
 "langchain-ai/langgraph",
 "crewAIInc/crewAI",
+"agi-inc/agent-protocol",
 "inngest/agent-kit",
 "langchain-ai/deepagents",
 "OrchestratorInc/agent-orchestrator",
 "omnigent-ai/omnigent",
 "vercel/eve",
 "sipyourdrink-ltd/bernstein",
-"aeonfun/aeon",
-"h5i-dev/h5i",
+"aeonfun/diel-cloud",
 "a5c-ai/babysitter",
 "funador/claude-code-merge-queue",
 "Nanako0129/pilotfish",
@@ -160,6 +159,11 @@
 "dropped": [
 ["2026-11-07","ghuntley/how-to-ralph-wiggum"],
 ["2026-11-07","microsoft/autogen"],
-["2026-11-07","YoanWai/agent-manager"]
+["2026-11-07","YoanWai/agent-manager"],
+["2026-12-21","SWE-agent/SWE-agent"],
+["2026-12-21","renee-jia/scholar-loop"],
+["2026-12-21","jbwinters/jacquard-lang"],
+["2026-12-21","aeonfun/aeon"],
+["2026-12-21","h5i-dev/h5i"]
 ]
 }

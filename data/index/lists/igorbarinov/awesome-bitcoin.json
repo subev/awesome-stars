@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of bitcoin services and tools for software developers","defaultBranch":"master","topics":[],"readmeSha":"3d78e9982ca98300014d17cd613f99044b9ed578"},
+"meta": {"description":"A curated list of bitcoin services and tools for software developers","defaultBranch":"master","topics":[],"readmeSha":"ff4d5c9cf47b6c1905e03aede6035260f54c7259"},
 "members": [
 "sindresorhus/awesome",
 "vulpemventures/nigiri",
@@ -17,6 +17,7 @@
 "singularityjason/lightning-memory",
 "devdavidejesus/btc-toolkit",
 "Kernel-Hunter/kandle",
+"thesolominer/SoloMiner",
 "Blockstream/esplora",
 "bitpay/insight",
 "yasaricli/chainradar-api",
@@ -38,6 +39,7 @@
 "forgesworn/toll-booth",
 "coinspark/php-OP_RETURN",
 "blocktrail/blocktrail-sdk-php",
+"chvaja/bitcoin-donations-php",
 "lian/bitcoin-ruby",
 "chaintope/bitcoinrb",
 "azuchi/bech32rb",

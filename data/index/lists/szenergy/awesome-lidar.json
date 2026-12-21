@@ -1,5 +1,5 @@
 {
-"meta": {"description":"😎 Awesome LIDAR list. The list includes LIDAR manufacturers, datasets, point cloud-processing algorithms, point cloud frameworks and simulators.","defaultBranch":"main","topics":["awesome-list","awesome","lidar","pointcloud","point-cloud","3d-lidar","3d","autonomous-driving","obstacle-detection","slam"],"readmeSha":"64d294d7cfc91ebe8bba4fe534dbeceec6547b0b"},
+"meta": {"description":"😎 Awesome LIDAR list. The list includes LIDAR manufacturers, datasets, point cloud-processing algorithms, point cloud frameworks and simulators.","defaultBranch":"main","topics":["awesome-list","awesome","lidar","pointcloud","point-cloud","3d-lidar","3d","autonomous-driving","obstacle-detection","slam"],"readmeSha":"b85f09993633dc9cd971fd4877c4875c2534a983"},
 "members": [
 "ros-drivers/velodyne",
 "valgur/velodyne_decoder",
@@ -62,7 +62,6 @@
 "Yochengliu/awesome-point-cloud-analysis",
 "kiloreux/awesome-robotics",
 "jslee02/awesome-robotics-libraries",
-"fkromer/awesome-ros2",
 "owainlewis/awesome-artificial-intelligence",
 "jbhuang0604/awesome-computer-vision",
 "josephmisiti/awesome-machine-learning",
@@ -76,6 +75,7 @@
 "neng-wang/Awesome-LiDAR-MOS",
 "sjtuyinjie/awesome-LiDAR-Visual-SLAM",
 "danielcamposramos/awesome-ar",
+"flatlogic/cadground",
 "philipturner/ARHeadsetKit",
 "philipturner/scene-color-reconstruction",
 "marian42/pointcloudprinter",
@@ -88,6 +88,12 @@
 "lichtblick-suite/lichtblick",
 "rerun-io/rerun",
 "cnr-isti-vclab/meshlab",
-"Geekgineer/CloudPeek"
+"Geekgineer/CloudPeek",
+"smk762/argus-survey",
+"FL-AntoineDurand/dioramap-lab",
+"Iconem/terrain-viewer"
+],
+"dropped": [
+["2026-12-21","fkromer/awesome-ros2"]
 ]
 }

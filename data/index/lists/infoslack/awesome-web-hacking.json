@@ -1,15 +1,15 @@
 {
-"meta": {"description":"A list of web application security","defaultBranch":"master","topics":["penetration-testing","web-hacking","vulnerabilities","scanner","hacking","hacking-tools","metasploit","web-security","appsec","owasp"],"readmeSha":"883ec1971f7fd53fff317d0d026920fd26a07002"},
+"meta": {"description":"A list of web application security","defaultBranch":"master","topics":["penetration-testing","web-hacking","vulnerabilities","scanner","hacking","hacking-tools","metasploit","web-security","appsec","owasp"],"readmeSha":"e83bbfe542654b2e2e9a8821e79ed792f76e2bdd"},
 "members": [
 "bad-antics/nullsec-linux",
 "bad-antics/nullsec-webfuzz",
 "poszothebuilder/nextjs-security-headers-starter",
-"bountyyfi/lonkero",
 "BlessedRebuS/Krawl",
 "bjeborn/basic-auth-pot",
 "ASCIT31/Dark-Moon",
 "BugTraceAI/BugTraceAI",
 "tayfuryldz/headerproof",
+"PastLiiight/supabase-rls-browser-checker",
 "ANVEAI/anve-offsec",
 "sullo/nikto",
 "nccgroup/Scout2",
@@ -25,6 +25,7 @@
 "RUB-NDS/WS-Attacker",
 "wpscanteam/wpscan",
 "own2pwn-fr/wp2shell-detect",
+"hoehyeonlab/php-cve-2026-109618-check",
 "sensepost/wikto",
 "neuroo/grabber",
 "future-architect/vuls",
@@ -48,12 +49,21 @@
 "MarkCyber/BadUSB",
 "flibustier/jwt-online-cracker",
 "mohelobeid/jwt-auditor",
+"ReazGan/jwtlint",
 "lukechilds/reverse-shell",
 "momenbasel/keyFinder",
 "DenisPodgurskii/pentestkit",
 "inflictx/Arsenal",
 "okdkebm/UpClaw",
 "ai-blueteam/http-detection-agent",
+"samugit83/redamon",
+"DrXOps/pentool",
+"gencay-e/scanfuse",
+"BobongKu/rust-suite",
+"ares-369/oniops",
+"Strategic-Automation/violin",
+"Safe3/uusec-waf",
+"JiuZero/z0scan",
 "zaproxy/zaproxy",
 "aaaguirrep/offensive-docker",
 "bee-san/RustScan",
@@ -74,6 +84,7 @@
 "0xsauby/yasuo"
 ],
 "dropped": [
-["2026-10-31","TayfurYldz/headerproof"]
+["2026-10-31","TayfurYldz/headerproof"],
+["2026-12-21","bountyyfi/lonkero"]
 ]
 }

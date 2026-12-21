@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A collaborative list of awesome Zig libraries and resources. ","defaultBranch":"main","topics":["zig","ziglang","bun","mach","andrew-kelley","awesome-list","zig-lib","zig-library","zig-package","awesome"],"readmeSha":"f75d058ed392dde635f34cf1945c5e6a127f2cf1"},
+"meta": {"description":"A collaborative list of awesome Zig libraries and resources. ","defaultBranch":"main","topics":["zig","ziglang","bun","mach","andrew-kelley","awesome-list","zig-lib","zig-library","zig-package","awesome"],"readmeSha":"8e1617021bd70ef36b62cd9cccaeaab5e7138e19"},
 "members": [
 "Zigistry/Zigistry",
 "jinzhongjia/znvim",
@@ -164,6 +164,7 @@
 "JacobCrabill/zigdown",
 "guanchzhou/zig-pkl",
 "h0rv/jsonschema.zig",
+"kristoff-it/ziggy",
 "scento/zig-date",
 "chronotope/chrono",
 "frmdstryr/zig-datetime",
@@ -323,6 +324,7 @@
 "llllOllOOll/spider",
 "h0rv/zchema",
 "deatil/zig-vin",
+"kamalogudah/zoda",
 "Syndica/sig",
 "lithdew/rheia",
 "zen-eth/multiformats-zig",
@@ -421,6 +423,8 @@
 "h0rv/anthropic.zig",
 "h0rv/openresponses.zig",
 "efesozen/codebale",
+"syuchua/zpi",
+"chy3xyz/zaif",
 "zerotech-studio/zack",
 "Thomvanoorschot/zigma",
 "gernest/base32",

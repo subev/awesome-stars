@@ -1,5 +1,5 @@
 {
-"meta": {"description":":scream: A curated list of amazingly awesome OSINT","defaultBranch":"master","topics":["awesome-list","osint","website"],"readmeSha":"8036ad6e6fa6a444d5a4df95767380a07b6347a9"},
+"meta": {"description":":scream: A curated list of amazingly awesome OSINT","defaultBranch":"master","topics":["awesome-list","osint","website"],"readmeSha":"e6a50146ef9cd44c35a753cb7278a65c56e3ddb3"},
 "members": [
 "sindresorhus/awesome",
 "amnottdevv/AtDork",
@@ -43,8 +43,10 @@
 "thalha-a9/helix",
 "soxoj/maigret",
 "thewhiteh4t/nexfil",
+"cybergah/parmakizi",
 "seekr-osint/seekr",
 "sherlock-project/sherlock",
+"ashhal-kaleem/sherlock-rs",
 "snooppr/snoop",
 "qeeqbox/social-analyzer",
 "kaifcodec/user-scanner",
@@ -95,6 +97,7 @@
 "ahmadouniass/Subdomains-finder-subhunt",
 "tg12/phantomtide",
 "mantisfury/ArkhamMirror",
+"iblamemateus/basedrecon",
 "Bevigil/BeVigil-OSINT-CLI",
 "devdavidejesus/btc-toolkit",
 "stanfrbd/cyberbro",

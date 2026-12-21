@@ -1,5 +1,5 @@
 {
-"meta": {"description":":sparkling_heart: A list of awesome Angular (:two::heavy_plus_sign:) resources","defaultBranch":"master","topics":["angular","angular2","angular2-components","angular2-directive","angular-components","ng2","angular2-library","awsome-list","angular-component","awsome"],"readmeSha":"bbca9ed7c5da9635518a4863ff78ab0d5a9a0ead"},
+"meta": {"description":":sparkling_heart: A list of awesome Angular (:two::heavy_plus_sign:) resources","defaultBranch":"master","topics":["angular","angular2","angular2-components","angular2-directive","angular-components","ng2","angular2-library","awsome-list","angular-component","awsome"],"readmeSha":"995dae79d805f2079df689d2b302bf784eae3852"},
 "members": [
 "angular/angular",
 "compodoc/compodoc",
@@ -7,7 +7,6 @@
 "angular/angular-cli",
 "ngx-rocket/starter-kit",
 "pkozlowski-opensource/ng2-play",
-"rolandjitsu/angular-lab",
 "shuhei/babel-angular2-app",
 "PatrickJS/angular-webpack-starter",
 "panacloud/learn-angular",
@@ -103,6 +102,7 @@
 "jmvtrinidad/angular2-datagrid",
 "dennis-b/NG2TableView",
 "andyperlitch/ngx-super-table",
+"orwa-mahmoud/adapttable",
 "CirclonGroup/angular-tree-component",
 "valor-software/ng2-tree",
 "leovo2708/ngx-treeview",
@@ -150,6 +150,7 @@
 "ghostboyzone/angular-simditor",
 "Simon-He95/markstream-vue",
 "shteynu/render-policy",
+"JackUait/blok",
 "sebholstein/angular-google-maps",
 "ng2-ui/map",
 "infusion-code/angular-maps",
@@ -205,6 +206,10 @@
 "FranzDiebold/ng-google-sheets-db-library",
 "iamartyom/ngx-flag-picker",
 "nigrosimone/ng-lock",
-"shteynu/ngx-json-render"
+"shteynu/ngx-json-render",
+"intbot/ng2-pdfjs-viewer"
+],
+"dropped": [
+["2026-12-21","rolandjitsu/angular-lab"]
 ]
 }

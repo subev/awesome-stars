@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A collection of several hundred online tools for OSINT","defaultBranch":"main","topics":["osint","socmint","geoint","humint","hacking","tools","toolset","cybersecurity","awesome","awesome-list"],"readmeSha":"e1e86790bf4655a3ac0008d8b920b9b37245238a"},
+"meta": {"description":"A collection of several hundred online tools for OSINT","defaultBranch":"main","topics":["osint","socmint","geoint","humint","hacking","tools","toolset","cybersecurity","awesome","awesome-list"],"readmeSha":"e0b45192ae555f078b3ebf341930084698b8d978"},
 "members": [
 "netlas-io/netlas-cookbook",
 "mcasrom/nearme-osint",
@@ -66,6 +66,7 @@
 "jsvine/waybackpack",
 "soimort/you-get",
 "lunnlew/stream-downloader",
+"everyinfra/xiaohongshu-downloader",
 "tejado/telegram-nearby-map",
 "chigwell/telegram-mcp",
 "soxoj/telegram-bot-dumper",

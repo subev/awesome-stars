@@ -1,5 +1,5 @@
 {
-"meta": {"description":"与 Halo 相关的周边生态资源列表","defaultBranch":"main","topics":["awesome","awesome-list","halo"],"readmeSha":"69407a2937059598914820d9b0009519607f2861"},
+"meta": {"description":"与 Halo 相关的周边生态资源列表","defaultBranch":"main","topics":["awesome","awesome-list","halo"],"readmeSha":"f10b8db0525e35421e95a9710698b4c54ac2d2a8"},
 "members": [
 "halo-dev/halo",
 "halo-dev/theme-starter",
@@ -93,6 +93,7 @@
 "xzyone/halo-theme-halorum",
 "mulingyuer/Typecho_Theme_JJ",
 "Aziteee/halo-theme-vahlok",
+"sky121666/theme-sky-blog-4",
 "halo-dev/plugin-app-store",
 "halo-dev/plugin-starter",
 "halo-sigs/plugin-links",
@@ -208,7 +209,7 @@
 "nieshilin/plugin-safe-redirect",
 "hyrchen/halo-plugin-schedule-calendar",
 "iszkq/halo-plugin-register",
-"Zyx-2012/plugin-online",
+"AitfenRillwain/plugin-online",
 "HowieHz/halo-plugin-transformer",
 "Avrinbai/halo-plugin-dishes",
 "miaochong/halo-private-posts",
@@ -239,6 +240,7 @@
 ],
 "dropped": [
 ["2026-11-22","sunnyhmz7010/halo-plugin-schedule-calendar"],
-["2026-11-22","BairongLuo/halo-private-posts"]
+["2026-11-22","BairongLuo/halo-private-posts"],
+["2026-12-21","Zyx-2012/plugin-online"]
 ]
 }

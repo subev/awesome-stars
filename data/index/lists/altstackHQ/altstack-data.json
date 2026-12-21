@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of 450+ awesome open-source alternatives to proprietary SaaS. Deployment configs, self-hosting guides, and tool directory.","defaultBranch":"main","topics":["awesome","awesome-list","devops","docker","open-source","productivity","saas-alternatives","self-hosted"],"readmeSha":"4bba47831db215938b0a5f357578fd76ccaaedee"},
+"meta": {"description":"Open-source alternatives to proprietary SaaS: a tool directory with draft deployment configs and self-hosting guides.","defaultBranch":"main","topics":["awesome","awesome-list","devops","docker","open-source","productivity","saas-alternatives","self-hosted"],"readmeSha":"4ac1e2f896056ee5a377abc4a1ade728880470d7"},
 "members": [
 
 ]

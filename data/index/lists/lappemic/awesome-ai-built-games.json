@@ -1,13 +1,16 @@
 {
-"meta": {"description":"A curated list of vibe-coded games: playable games built with AI coding agents like Claude Code, Cursor, Codex, Gemini and Grok, with Three.js, Phaser, Godot and more.","defaultBranch":"main","topics":["ai-games","awesome","awesome-list","game-development","vibe-coding","ai-coding","ai-game-development","browser-games","claude-code","codex"],"readmeSha":"9484d68f0134c29ec79f931d2525a8c556db2974"},
+"meta": {"description":"A curated list of vibe-coded games: playable games built with AI coding agents like Claude Code, Cursor, Codex, Gemini and Grok, with Three.js, Phaser, Godot and more.","defaultBranch":"main","topics":["ai-games","awesome","awesome-list","game-development","vibe-coding","ai-coding","ai-game-development","browser-games","claude-code","codex"],"readmeSha":"1db6833faf41a0bd749778bb97dd2425b9f90ce6"},
 "members": [
 "cleak/quasar-saz",
 "416rehman/spinlings",
 "Donchitos/Claude-Code-Game-Studios",
 "f-o-x11/deed-page-skill",
+"edgegap/llm-agent-skills",
 "IvanMurzak/Godot-MCP",
 "krastranseu-lang/klyo-games-mcp",
+"skulitom/Pixelbolt",
 "typeonce-dev/ritmo",
+"MarkusMeyer1/threepilot-mcp",
 "IvanMurzak/Unity-MCP",
 "IvanMurzak/Unreal-MCP",
 "instructa/viber3d",

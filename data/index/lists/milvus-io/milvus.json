@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search","defaultBranch":"master","topics":["anns","nearest-neighbor-search","faiss","vector-search","image-search","hnsw","vector-database","embedding-database","embedding-store","vector-store"],"readmeSha":"b58d32ac92464d0fcbf2ec440a471cf18e6dd0e2"},
+"meta": {"description":"Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search","defaultBranch":"master","topics":["anns","nearest-neighbor-search","faiss","vector-search","image-search","hnsw","vector-database","embedding-database","embedding-store","vector-store"],"readmeSha":"49792b5534233076e8f032f1c0619f7cc4cc0a09"},
 "members": [
 "NVIDIA/cuvs",
 "zilliztech/attu",

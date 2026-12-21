@@ -1,6 +1,19 @@
 {
-"meta": {"description":"Privacy and Security focused Segment-alternative, in Golang and React  ","defaultBranch":"master","topics":["privacy","warehouse-management","data-warehouse","customer-data","customer-data-pipeline","customer-data-platform","customer-data-lake","segment-alternative","data-integration","data-synchronization"],"readmeSha":"35927499aff8f876538b3b4abe09e5087790f6c3"},
+"meta": {"description":"Privacy and Security focused Segment-alternative, in Golang and React  ","defaultBranch":"master","topics":["privacy","warehouse-management","data-warehouse","customer-data","customer-data-pipeline","customer-data-platform","customer-data-lake","segment-alternative","data-integration","data-synchronization"],"readmeSha":"1898ed6e4fc7375839bf98e61c3b79b7d3d5ff1a"},
 "members": [
-
+"rudderlabs/rudder-iac",
+"rudderlabs/rudder-agent-skills",
+"rudderlabs/rudderstack-mcp",
+"rudderlabs/rudder-transformer",
+"rudderlabs/rudder-integrations-config",
+"rudderlabs/rudder-sdk-js",
+"rudderlabs/rudder-sdk-swift",
+"rudderlabs/rudder-sdk-kotlin",
+"rudderlabs/rudderstack-helm",
+"rudderlabs/keydb",
+"rudderlabs/rudder-load",
+"rudderlabs/rudder-go-kit",
+"rudderlabs/sqlconnect-go",
+"rudderlabs/parquet-go"
 ]
 }

@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Curated list of kubectl plugins","defaultBranch":"master","topics":["kubectl-plugins","awesome-list","kubectl","kubernetes"],"readmeSha":"f3c0cfda148b0749827c67a96e8fcc395bc9e1eb"},
+"meta": {"description":"Curated list of kubectl plugins","defaultBranch":"master","topics":["kubectl-plugins","awesome-list","kubectl","kubernetes"],"readmeSha":"7acbed629fe488bb5e23a41bcf4332e1df598744"},
 "members": [
 "sindresorhus/awesome",
 "kubernetes-sigs/krew",
@@ -113,6 +113,7 @@
 "somaz94/kube-diff",
 "andronaft/kube-belay",
 "mochiwright/can-i-lose-data",
+"andronaft/k8s-guardian",
 "jordanwilson230/kubectl-plugins",
 "ahmetb/kubectl-extras",
 "FikaWorks/kubectl-plugins",

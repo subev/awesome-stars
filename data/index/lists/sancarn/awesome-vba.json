@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome VBA/VB6 frameworks, libraries, software and resources","defaultBranch":"main","topics":["awesome","awesome-list","vba","vb6","visual-basic-6","visual-basic-for-applications"],"readmeSha":"ecd2b79e1472e9fc6bddd34c0ea97eb02ba5cdca"},
+"meta": {"description":"A curated list of awesome VBA/VB6 frameworks, libraries, software and resources","defaultBranch":"main","topics":["awesome","awesome-list","vba","vb6","visual-basic-6","visual-basic-for-applications"],"readmeSha":"b23310353610aef6a6df1b33a07bd3dc75f6034a"},
 "members": [
 "kellyethridge/VBCorLib",
 "RelaxTools/Hidennotare",
@@ -37,6 +37,7 @@
 "thetrik/VbTrickTimer",
 "cristianbuse/VBA-SafeTimer",
 "cristianbuse/VBA-UserForm-MouseScroll",
+"cristianbuse/VBA-CustomListBox",
 "tarboh/WebView2-For-Excel-VBA",
 "KallunWillock/vbaImageSearch",
 "cristianbuse/VBA-MemoryTools",

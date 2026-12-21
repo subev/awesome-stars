@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of amazingly awesome open-source sysadmin resources.","defaultBranch":"master","topics":["awesome","awesome-list","sysadmin","list","devops","ops","software","sre","self-hosted"],"readmeSha":"13e689ebdbca1c3f16641447428c18bd6f079a36"},
+"meta": {"description":"A curated list of amazingly awesome open-source sysadmin resources.","defaultBranch":"master","topics":["awesome","awesome-list","sysadmin","list","devops","ops","software","sre","self-hosted"],"readmeSha":"de9ce725dc76792f813cde759e8719937b959cd2"},
 "members": [
 "sindresorhus/awesome",
 "awesome-foss/awesome-sysadmin-data",
@@ -76,6 +76,7 @@
 "jgraph/drawio",
 "yuzutech/kroki",
 "mermaid-js/mermaid-live-editor",
+"scanopy/scanopy",
 "ceph/ceph",
 "LINBIT/drbd",
 "gluster/glusterfs",
@@ -129,7 +130,6 @@
 "glpi-project/glpi",
 "opendcim/openDCIM",
 "RackTables/racktables",
-"allegro/ralph",
 "grokability/snipe-it",
 "fluent/fluentd",
 "apache/logging-flume",
@@ -242,6 +242,7 @@
 "dropped": [
 ["2026-09-18","dmarcguardhq/dmarcguard"],
 ["2026-09-18","OpenTSDB/tcollector"],
-["2026-10-10","brackets-cont/brackets"]
+["2026-10-10","brackets-cont/brackets"],
+["2026-12-21","allegro/ralph"]
 ]
 }

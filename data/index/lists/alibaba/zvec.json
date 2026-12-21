@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A lightweight, lightning-fast, in-process vector database","defaultBranch":"main","topics":["rag","agent-skills","embedded","faiss","hnsw","llm-memory","search-engine","semantic-search","similarity-search","vector-database"],"readmeSha":"949b8ad217d476171a734b90e3f329f771c3a917"},
+"meta": {"description":"A lightweight, lightning-fast, in-process vector database","defaultBranch":"main","topics":["rag","agent-skills","embedded","faiss","hnsw","llm-memory","search-engine","semantic-search","similarity-search","vector-database"],"readmeSha":"4336edb90444abfb33e7af8d562696a473b81d48"},
 "members": [
 "zvec-ai/zvec-node",
 "zvec-ai/zvec-go",

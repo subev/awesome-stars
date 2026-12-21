@@ -1,5 +1,5 @@
 {
-"meta": {"description":":video_game: A curated list of awesome game datasets, and tools to artificial intelligence in games","defaultBranch":"master","topics":["game","dataset","database","games","data-mining","artificial-intelligence","awesome-list","awesome","awesome-game"],"readmeSha":"00d32d7f59a4c2c468966ab7e6287068b126ba59"},
+"meta": {"description":":video_game: A curated list of awesome game datasets, and tools to artificial intelligence in games","defaultBranch":"master","topics":["game","dataset","database","games","data-mining","artificial-intelligence","awesome-list","awesome","awesome-game"],"readmeSha":"954e4e74ec35ece92eee06f3a027320009711702"},
 "members": [
 "pnxenopoulos/csgo",
 "leomaurodesenv/smm-course-search",
@@ -42,6 +42,7 @@
 "hasuwini77/push-fold-ranges",
 "OSTDB/soundtracks",
 "odebo/planet-zoo-2-dataset",
+"reflexkik-blip/poker-open-data",
 "Biuni/PokemonGO-Pokedex",
 "onzie9/Quackle_Self_Play",
 "TorchCraft/StarData",

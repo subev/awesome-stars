@@ -1,5 +1,5 @@
 {
-"meta": {"description":":sunglasses: A curated list of awesome MLOps tools","defaultBranch":"main","topics":["awesome","machine-learning","machine-learning-engineering","mle","mlops","data-science","ml","ai"],"readmeSha":"d40a12a078fa0f394d7d10d3f9327f8ef34a6bcf"},
+"meta": {"description":":sunglasses: A curated list of awesome MLOps tools","defaultBranch":"main","topics":["awesome","machine-learning","machine-learning-engineering","mle","mlops","data-science","ml","ai"],"readmeSha":"ec0f76f5faea3c4d4a030778d8e2fb668036233b"},
 "members": [
 "sindresorhus/awesome",
 "vinta/awesome-python",
@@ -92,7 +92,6 @@
 "aimhubio/aim",
 "Oxid15/cascade",
 "comet-ml/comet-examples",
-"replicate/keepsake",
 "VertaAI/modeldb",
 "IDSIA/sacred",
 "wandb/wandb",
@@ -103,6 +102,7 @@
 "gradio-app/gradio",
 "Hydrospheredata/hydro-serving",
 "tomerglick57/Jevstiller",
+"nace-ai/kapitsa",
 "kserve/kserve",
 "mudler/LocalAI",
 "caraml-dev/merlin",
@@ -181,6 +181,7 @@
 "GokuMohandas/Made-With-ML"
 ],
 "dropped": [
-["2026-10-31","mnfst/manifest"]
+["2026-10-31","mnfst/manifest"],
+["2026-12-21","replicate/keepsake"]
 ]
 }

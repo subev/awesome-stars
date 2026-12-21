@@ -1,5 +1,5 @@
 {
-"meta": {"description":"⚡A curated list of awesome resources related to the Ⱥlgorand Blockchain ⛓","defaultBranch":"main","topics":["awesome","awesome-list","algorand","algorand-blockchain","algorand-standard-assets","blockchain","cryptocurrency","dapp","defi","blockchain-technology"],"readmeSha":"62e89b8bee1cd032d173977a70b13f097f1bd48b"},
+"meta": {"description":"⚡A curated list of awesome resources related to the Ⱥlgorand Blockchain ⛓","defaultBranch":"main","topics":["awesome","awesome-list","algorand","algorand-blockchain","algorand-standard-assets","blockchain","cryptocurrency","dapp","defi","blockchain-technology"],"readmeSha":"352bd452c77a4ec21e7c59ade65e143d3d67215e"},
 "members": [
 "algorandfoundation/devportal",
 "algorandfoundation/specs",
@@ -29,7 +29,6 @@
 "algorandfoundation/xchain-accounts",
 "algorandfoundation/xHD-Wallet-API-ts",
 "runtimeverification/avm-semantics",
-"vantagepointreports/releases",
 "algorandfoundation/ac2",
 "algorandfoundation/algorand-agent-skills",
 "GoPlausible/algorand-mcp",
@@ -41,6 +40,7 @@
 "akita-protocol/akita-sc",
 "cusma/d-asa",
 "algorandfoundation/TEALScript",
+"manuelmauro/algonaut",
 "thencc/algonautjs",
 "algorandfoundation/asa-metadata-registry-ts",
 "algorand/conduit",
@@ -53,7 +53,6 @@
 "algorand/js-algorand-sdk",
 "perawallet/connect",
 "algorand/py-algorand-sdk",
-"manuelmauro/algonaut",
 "tinymanorg/tinyman-py-sdk",
 "CareBoo/unity-algorand-sdk",
 "Hipo/algojig",
@@ -61,11 +60,11 @@
 "algorand/sandbox",
 "algorand/algorand-sdk-testing",
 "algorand/graviton",
-"thencc/Irulan",
 "algorand/messagepack-debugger",
 "kibis-is/web-extension",
 "algorandfoundation/liquid-auth",
 "algorandfoundation/liquid-auth-js",
+"xarmian/voi_wallet",
 "dragmz/rsagg",
 "TxnLab/use-wallet",
 "algorandfoundation/wallet-provider",
@@ -174,6 +173,8 @@
 ["2026-12-13","algorand-devrel/algorand-agent-skills"],
 ["2026-12-13","corvid-agent/corvid-agent"],
 ["2026-12-13","dept/algomart"],
-["2026-12-13","corvid-agent/nft-gallery"]
+["2026-12-13","corvid-agent/nft-gallery"],
+["2026-12-21","vantagepointreports/releases"],
+["2026-12-21","thencc/Irulan"]
 ]
 }

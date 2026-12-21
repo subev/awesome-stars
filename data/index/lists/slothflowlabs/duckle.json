@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Open-source ETL/ELT on DuckDB for every environment: build data pipelines on a visual canvas, in Python or in SQL, then run them self-hosted on your servers, in Docker or Kubernetes, or in any cloud. 440+ components: dbt, CDC, data quality, reverse ETL, lineage, Talend job import, MCP for AI agents. No account, no per-row billing.","defaultBranch":"main","topics":["data-engineering","data-integration","data-pipeline","data-quality","duckdb","elt","etl","cdc","connectors","dbt"],"readmeSha":"d85f540d3bd16ccc8c4a83dcda110096953ad7fe"},
+"meta": {"description":"Open-source ETL/ELT on DuckDB for every environment: build data pipelines on a visual canvas, in Python or in SQL, then run them self-hosted on your servers, in Docker or Kubernetes, or in any cloud. 440+ components: dbt, CDC, data quality, reverse ETL, lineage, Talend job import, MCP for AI agents. No account, no per-row billing.","defaultBranch":"main","topics":["data-engineering","data-integration","data-pipeline","data-quality","duckdb","elt","etl","cdc","connectors","dbt"],"readmeSha":"39fb68312c6c76f497b4c0a808f752e3512bc119"},
 "members": [
 "anthropics/anthropic-cli",
 "SouravRoy-ETL/slothdb",

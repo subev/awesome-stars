@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A JavaScript library aimed at visualizing graphs of thousands of nodes and edges","defaultBranch":"main","topics":["javascript","graph-drawing","data-visualization","graph-drawing-framework","webgl","graph","graphs"],"readmeSha":"934aa30c8b5ac2db0fdd0be3dbe734b3706dcb28"},
+"meta": {"description":"A JavaScript library aimed at visualizing graphs of hundreds of thousands of nodes and edges","defaultBranch":"main","topics":["javascript","graph-drawing","data-visualization","graph-drawing-framework","webgl","graph","graphs"],"readmeSha":"56c27cd538718e9a2bfb8ff7a2158aa785d53c44"},
 "members": [
 
 ]

@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A categorized collection of awesome opensource Unreal Engine 4 and 5 repos","defaultBranch":"master","topics":[],"readmeSha":"164ebd720f6862562b3f9db6f695a0653aa0b1d9"},
+"meta": {"description":"A categorized collection of awesome opensource Unreal Engine 4 and 5 repos","defaultBranch":"master","topics":[],"readmeSha":"69226c623eec60a347f49cdbdaa04188a0757819"},
 "members": [
 "RemRemRemRe/RemAbilityUtility",
 "OversizedSunCoreDev/ArtilleryEco",
@@ -99,6 +99,7 @@
 "gtreshchev/AndroidNative",
 "atenfyr/UAssetAPI",
 "modio/modio-ue",
+"EncidXVII/PortXR",
 "ufna/VaRest",
 "getnamo/SocketIOClient-Unreal",
 "vizor-games/InfraworldRuntime",
@@ -137,6 +138,7 @@
 "pragmagic/nimue4",
 "hiperbou/kotlin-unreal",
 "proletariatgames/unreal.hx",
+"Hazelight/UnrealEngine-Angelscript",
 "devcat-studio/SilvervineUE4Lua",
 "MaikKlein/unreal-rust",
 "rfioly/ue-remote-exec",

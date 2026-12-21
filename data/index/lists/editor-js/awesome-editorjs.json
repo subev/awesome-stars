@@ -1,5 +1,5 @@
 {
-"meta": {"description":"🤩 A curated list of awesome Editor.js tools, libraries and resources.","defaultBranch":"master","topics":["awesome","awesome-list","editorjs","tools","libraries"],"readmeSha":"0a2131da5c9dc5858dcc6fadbfafe94422b07ad3"},
+"meta": {"description":"🤩 A curated list of awesome Editor.js tools, libraries and resources.","defaultBranch":"master","topics":["awesome","awesome-list","editorjs","tools","libraries"],"readmeSha":"9ddabd12027cfdaf60e7bed0cd35fffea862c86b"},
 "members": [
 "sindresorhus/awesome",
 "editor-js/paragraph",
@@ -19,10 +19,12 @@
 "Matergi/editorjs-color-picker",
 "cychann/editorjs-quote",
 "skchawala/editorjs-text-style",
+"speedfreakhorror/editorjs-faq",
 "editor-js/list",
 "editor-js/list",
 "editor-js/checklist",
 "calumk/editorjs-nested-checklist",
+"speedfreakhorror/editorjs-rich-list",
 "editor-js/image",
 "editor-js/simple-image",
 "editor-js/link",
@@ -43,6 +45,9 @@
 "cychann/editorjs-group-image",
 "jingjunm/editorjs-gif",
 "mohdaffann/editorjs-image-crop-resize",
+"speedfreakhorror/editorjs-picture",
+"speedfreakhorror/editorjs-gallery",
+"speedfreakhorror/editorjs-video",
 "editor-js/table",
 "codinova-tech/editorjs-table",
 "Alkosik/editorjs-chartjs",
@@ -55,9 +60,11 @@
 "hsnfirdaus/ace-code-editorjs",
 "rajatxs/editor-js-code",
 "kaaaaaaaaaaai/editorjs-button",
+"speedfreakhorror/editorjs-cta",
 "hata6502/editorjs-layout",
 "calumk/editorjs-columns",
 "sebmeister2077/editorjs-accordion",
+"speedfreakhorror/editorjs-text-picture",
 "editor-js/marker",
 "editor-js/inline-code",
 "editor-js/underline",
@@ -74,6 +81,7 @@
 "Stuhl/editorjs-inline-hotkey",
 "izotikov/editor-js-tg-spoiler",
 "Vinsurs/editorjs-color",
+"speedfreakhorror/editorjs-inline-marks",
 "editor-js/text-variant-tune",
 "VolgaIgor/editorjs-anchor",
 "VolgaIgor/editorjs-notice",
@@ -109,7 +117,6 @@
 "Edd-G/editorjs-simple-html-parser",
 "pentiminax/ux-editor",
 "2ik/django-editorjs-fields",
-"SKevo18/pyEditorJS",
 "ceritium/render_editorjs",
 "micheleriva/editorjs-go",
 "davidscottmills/goeditorjs",
@@ -125,5 +132,8 @@
 "codex-team/codex.docs",
 "codex-team/codex.media",
 "codex-team/codex.notes"
+],
+"dropped": [
+["2026-12-21","SKevo18/pyEditorJS"]
 ]
 }

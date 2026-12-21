@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Curated list of open-source quantum software projects.","defaultBranch":"master","topics":["quantum-computing","quantum-algorithms","quantum-chemistry","quantum-computer-simulator","quantum-annealing","quantum-programming-language","compilers","quantum-compiler","quantum-computer","quantum-circuits"],"readmeSha":"31d7838787799ba611ef8f6c96964ffa190682a9"},
+"meta": {"description":"Curated list of open-source quantum software projects.","defaultBranch":"master","topics":["quantum-computing","quantum-algorithms","quantum-chemistry","quantum-computer-simulator","quantum-annealing","quantum-programming-language","compilers","quantum-compiler","quantum-computer","quantum-circuits"],"readmeSha":"95ec2282717f559c5baa67cd44283dabecec0d4c"},
 "members": [
 "desireevl/awesome-quantum-computing",
 "avalon-lang/avaloni",
@@ -42,7 +42,7 @@
 "intel/intel-qs",
 "munich-quantum-toolkit/ddsim",
 "PennyLaneAI/pennylane-lightning",
-"ngnrsaa/qflex",
+"AstroPilot-AI/qflex",
 "Qiskit/qiskit-aer",
 "llens/QuantumComputingEvolutionaryAlgorithmDesign",
 "aromanro/QCSim",
@@ -56,7 +56,7 @@
 "mapmeld/jsquil",
 "quantastica/quantum-circuit",
 "Strilanc/Quirk",
-"gwroblew/Quantum-Computing-Playground",
+"greg31337/Quantum-Computing-Playground",
 "Quantum-Flytrap/quantum-tensors",
 "benoitseron/BosonSampling.jl",
 "QuantumSavory/QuantumClifford.jl",
@@ -96,6 +96,7 @@
 "tqsd/QuNetSim",
 "XanaduAI/thewalrus",
 "QuEraComputing/tsim",
+"AbeCoull/prism-q",
 "libtangle/qcgpu",
 "PietroZanotta/quriust",
 "Renmusxd/RustQIP",
@@ -160,7 +161,6 @@
 "Quantinuum/tket",
 "Q-Compiler/UniversalQCompiler",
 "harshangrjn/QuantumCircuitOpt.jl",
-"cleitonaugusto/CleitonForge",
 "FedorShind/EMRG",
 "unitaryfoundation/mitiq",
 "munich-quantum-toolkit/ionshuttler",
@@ -287,6 +287,9 @@
 "Spooky-Manufacturing/8Q"
 ],
 "dropped": [
-["2026-09-26","BBN-Q/Cliffords.jl"]
+["2026-09-26","BBN-Q/Cliffords.jl"],
+["2026-12-21","ngnrsaa/qflex"],
+["2026-12-21","gwroblew/Quantum-Computing-Playground"],
+["2026-12-21","cleitonaugusto/CleitonForge"]
 ]
 }

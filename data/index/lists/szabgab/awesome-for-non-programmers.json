@@ -1,5 +1,5 @@
 {
-"meta": {"description":"","defaultBranch":"master","topics":["awesome","awesome-list","awesome-lists","readme"],"readmeSha":"04fabe39b6b4af27fff649b51a337b222c4f29d1"},
+"meta": {"description":"","defaultBranch":"master","topics":["awesome","awesome-list","awesome-lists","readme"],"readmeSha":"d644bc6d44f28da72cd13dfb213ef66eec5ca226"},
 "members": [
 "MunGell/awesome-for-beginners",
 "szabgab/awesome-lists",
@@ -10,8 +10,9 @@
 "RichardLitt/awesome-fantasy",
 "Jahenr/CheatSheets",
 "cncf/glossary",
-"wyattowalsh/data-science-notes",
+"wyatt9000/data-science-notes",
 "shrutikapoor08/devjoke",
+"healthvietnam/healthvietnam.com",
 "languagetool-org/languagetool",
 "DenverCoder1/latex-gboard-dictionary",
 "alfg/opendrinks",
@@ -23,7 +24,7 @@
 "hendricius/the-sourdough-framework",
 "swapagarwal/swag-for-dev",
 "the-turing-way/the-turing-way",
-"dipakkr/A-to-Z-Resources-for-Students",
+"dipakkr/awesome-ai-engineering",
 "swapagarwal/awesome-eli5",
 "swapagarwal/awesome-inspiration",
 "LiviaGitHub/basic-github-commands",
@@ -34,5 +35,9 @@
 "Aatmaj-Zephyr/A-collection-of-useful-repositories",
 "szabgab/codeandtalk.com",
 "amphinomid/liar"
+],
+"dropped": [
+["2026-12-21","wyattowalsh/data-science-notes"],
+["2026-12-21","dipakkr/A-to-Z-Resources-for-Students"]
 ]
 }

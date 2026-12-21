@@ -1,5 +1,5 @@
 {
-"meta": {"description":"✏︎ Curated list about digital typography 🔥","defaultBranch":"main","topics":["opentype","truetype","fonts","awesome-list","typography","otf","ttf","opentype-fonts","color-fonts","typeface"],"readmeSha":"a32accce22b70885b46d34d71ff81739b41d0a4c"},
+"meta": {"description":"✏︎ Curated list about digital typography 🔥","defaultBranch":"main","topics":["opentype","truetype","fonts","awesome-list","typography","otf","ttf","opentype-fonts","color-fonts","typeface"],"readmeSha":"e3de8dce7c0859db509ed2eb3272f1fab1ab447c"},
 "members": [
 "Pomax/the-cff-table",
 "harfbuzz/boring-expansion-spec",
@@ -110,7 +110,7 @@
 "ecomfe/fontmin",
 "dotcore64/fontfacegen",
 "kevinzweerink/ntype",
-"omnidan/node-emoji",
+"danielbugl/node-emoji",
 "forwardemail/custom-fonts-in-emails",
 "thisarmy/fontsinfo",
 "mnater/Hyphenopoly",
@@ -157,7 +157,7 @@
 "typesupply/woffTools",
 "twardoch/fonttools-opentype-feature-freezer",
 "robotools/robofab",
-"googlefonts/pyfontaine",
+"davelab6/pyfontaine",
 "typesupply/glyph-nanny",
 "hodefoting/kernagic",
 "huertatipografica/HTLetterspacer",
@@ -302,6 +302,8 @@
 ["2026-10-24","harfbuzz/rustybuzz"],
 ["2026-11-14","googlefonts/fontview"],
 ["2026-11-14","googlefonts/fontdiff"],
-["2026-11-14","PageBot/PageBot"]
+["2026-11-14","PageBot/PageBot"],
+["2026-12-21","omnidan/node-emoji"],
+["2026-12-21","googlefonts/pyfontaine"]
 ]
 }

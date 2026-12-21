@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A collaborative list of public APIs for developers","defaultBranch":"main","topics":["apis","lists","open-source","public-api","public-apis","resources","awesome","awesome-list","hacktoberfest"],"readmeSha":"4e7d0e3e2e6800487998f78c79b0236266a38888"},
+"meta": {"description":"A collaborative list of public APIs for developers","defaultBranch":"main","topics":["apis","lists","open-source","public-api","public-apis","resources","awesome","awesome-list","hacktoberfest"],"readmeSha":"96b5eb5fac7faf02cee0b8c54e5d526eda0c3e6b"},
 "members": [
 "justadudewhohacks/face-api.js",
 "wh-iterabb-it/meowfacts",
@@ -34,8 +34,10 @@
 "macsplit/urltomarkdown",
 "sameerkumar18/corporate-bs-generator-api",
 "TankObliterator/yo-mama-api",
+"trifectasignals/public-api",
 "trifectasignals/fear-gauge-feed",
 "Real-time-finance/finance-websocket-API",
+"trifectasignals/oscillator-feed",
 "surhud004/Foodish",
 "alxiw/punkapi",
 "evz/tacofancy-api",
@@ -69,6 +71,7 @@
 "theoldreader/api",
 "datastreamapp/api-docs",
 "algocry/lowy-index-api-docs",
+"suzhe-ai/ai-pricing-mcp",
 "Hipo/university-domains-list",
 "anuraghazra/github-readme-stats",
 "Medium/medium-api-docs",
@@ -97,6 +100,7 @@
 "koch-t/KV78Turbo-OVAPI",
 "1pt-co/api",
 "Axorax/urlmskr",
+"gondas33/evita-amenzi-api",
 "shevabam/breaking-bad-quotes",
 "Thatskat/btvs-angel-api",
 "TelegramPlayground/Free-Movie-Series-DB-API",
