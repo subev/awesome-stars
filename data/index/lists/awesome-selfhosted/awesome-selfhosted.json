@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A list of Free Software network services and web applications which can be hosted on your own servers","defaultBranch":"master","topics":["selfhosted","awesome","awesome-list","privacy","hosting","cloud","self-hosted","free-software"],"readmeSha":"c4051b6e9bb55dfcb5469faa0cce7c5309eaca39"},
+"meta": {"description":"A list of Free Software network services and web applications which can be hosted on your own servers","defaultBranch":"master","topics":["selfhosted","awesome","awesome-list","privacy","hosting","cloud","self-hosted","free-software"],"readmeSha":"5d49cbe0e2cc4aa97d9f763b090d26ad423bddc2"},
 "members": [
 "sindresorhus/awesome",
 "awesome-selfhosted/awesome-selfhosted-data",
@@ -648,8 +648,7 @@
 "hyeonsangjeon/youtube-dl-nas",
 "nbr23/youtube-dl-server",
 "ampache/ampache",
-"advplyr/audiobookshelf",
-"advplyr/audiobookshelf-app",
+"audiobookshelf/audiobookshelf",
 "izderadicka/audioserve",
 "AzuraCast/AzuraCast",
 "beetbox/beets",
@@ -876,7 +875,7 @@
 "Turbootzz/Nimbus",
 "Volmarg/personal-management-system",
 "kodehat/portkey",
-"IgnisDa/ryot",
+"ignisda/ryot",
 "notclickable-jordan/starbase-80",
 "Yooooomi/your_spotify",
 "chevereto/chevereto",
@@ -1193,6 +1192,9 @@
 ["2026-12-13","traggo/server"],
 ["2026-12-13","shlinkio/shlink"],
 ["2026-12-20","mynaparrot/plugNmeet-server"],
-["2026-12-20","depado/goploader"]
+["2026-12-20","depado/goploader"],
+["2026-12-27","advplyr/audiobookshelf"],
+["2026-12-27","advplyr/audiobookshelf-app"],
+["2026-12-27","IgnisDa/ryot"]
 ]
 }

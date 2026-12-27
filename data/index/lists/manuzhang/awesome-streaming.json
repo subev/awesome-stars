@@ -1,5 +1,5 @@
 {
-"meta": {"description":"a curated list of awesome streaming frameworks, applications, etc","defaultBranch":"master","topics":["awesome-list","stream-processing","awesome","list"],"readmeSha":"877ff145064548db2979c1d8a796bfa862962ac7"},
+"meta": {"description":"a curated list of awesome streaming frameworks, applications, etc","defaultBranch":"master","topics":["awesome-list","stream-processing","awesome","list"],"readmeSha":"9f095494421ef3649490fa7160413f3e6f734dd4"},
 "members": [
 "sindresorhus/awesome",
 "aeron-io/aeron",
@@ -27,6 +27,7 @@
 "hailstorm-hs/hailstorm",
 "hazelcast/hazelcast-jet",
 "hstreamdb/hstream",
+"apache/iggy",
 "confluentinc/ksql",
 "laminardb/laminardb",
 "lsds/LightSaber",

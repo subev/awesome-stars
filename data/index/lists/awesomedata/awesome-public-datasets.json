@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A topic-centric list of HQ open datasets.","defaultBranch":"master","topics":["opendata","aaron-swartz","awesome-public-datasets","datasets"],"readmeSha":"c89ab156021c8d924ace6e1ca3e061e93790b5d1"},
+"meta": {"description":"A topic-centric list of HQ open datasets.","defaultBranch":"master","topics":["opendata","aaron-swartz","awesome-public-datasets","datasets"],"readmeSha":"13101fd3e923ed434282347f8e9df0172f5096fb"},
 "members": [
 "sindresorhus/awesome",
 "awesomedata/apd-core",
@@ -15,7 +15,7 @@
 "ababaian/serratus",
 "aroblase/thailand-flood-data",
 "vedacta/cbam-default-values",
-"guillermollopis/soma-ai-emission-factors",
+"soma-ai-earth/soma-ai-emission-factors",
 "washingtonpost/data-2C-beyond-the-limit-usa",
 "data-poems/steam-network-data",
 "alternatefutures/ai-crawler-access-reference",
@@ -104,6 +104,7 @@
 "GMAntics/party-data",
 "phescobbar/mobile-games-data",
 "AlonDrilich/radio-playlists",
+"marksixdata/marksix-draws-dataset",
 "suboss87/my-kids-tv",
 "OSTDB/soundtracks",
 "odebo/planet-zoo-2-dataset",
@@ -148,6 +149,7 @@
 "BlondDev-Art/passport-photo-specs",
 "atlasprzetargow/polish-tenders-dataset",
 "civillizard/Saudi-Real-Estate-Data",
+"PabloTheBlink/datos-abiertos-espana",
 "huayreview/thai-lottery-results",
 "evangambit/JsonOfCounties",
 "perbowl/pet-food-recalls",
@@ -250,6 +252,7 @@
 "gavinr/usa-soccer",
 "ryanmoalemi/wnba-finals-attendance",
 "ricardovvargas/3w_dataset",
+"Doefin/bitcoin-mining-data",
 "alan-turing-institute/TCPD",
 "marcc992/atlaszbe-datos",
 "BetaNYC/Bike-Share-Data-Best-Practices",
@@ -296,6 +299,7 @@
 ["2026-11-14","myjr0629-hue/options-market-structure-daily"],
 ["2026-11-21","kanevu93/us-severe-weather-warning-counts"],
 ["2026-11-28","shortformkit/free-remote-mcp-servers"],
-["2026-12-05","data-poems/joshua-project-data"]
+["2026-12-05","data-poems/joshua-project-data"],
+["2026-12-27","guillermollopis/soma-ai-emission-factors"]
 ]
 }

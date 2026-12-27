@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome Common Lisp frameworks, libraries and other shiny stuff.","defaultBranch":"master","topics":["common-lisp","awesome","lisp","common-lisp-tools","quicklisp","libraries"],"readmeSha":"89dc3a0912858b6fef6d3b29ac9c40e07c448437"},
+"meta": {"description":"A curated list of awesome Common Lisp frameworks, libraries and other shiny stuff.","defaultBranch":"master","topics":["common-lisp","awesome","lisp","common-lisp-tools","quicklisp","libraries"],"readmeSha":"a7b52edd6927f539cf4a338d92387903c9d38792"},
 "members": [
 "sindresorhus/awesome",
 "azzamsa/awesome-cl-software",

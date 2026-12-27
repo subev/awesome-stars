@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated collection of awesome OCaml tools, frameworks, libraries and articles.","defaultBranch":"master","topics":["ocaml","awesome","resources","programming-language"],"readmeSha":"bd4b7ea52de13763d50a4ada25b2559e5b1c0c0f"},
+"meta": {"description":"A curated collection of awesome OCaml tools, frameworks, libraries and articles.","defaultBranch":"master","topics":["ocaml","awesome","resources","programming-language"],"readmeSha":"b872368e3720e3de03f2e61430326c74127b41fc"},
 "members": [
 "ocaml-community/awesome-ocaml",
 "backtracking/ocamlgraph",
@@ -23,8 +23,8 @@
 "Chris00/ocaml-benchmark",
 "MassD/pearls",
 "semgrep/pfff",
-"facebook/infer",
-"facebook/flow",
+"meta/infer",
+"meta/flow",
 "microsoft/SLAyer",
 "Antique-team/memcad",
 "upenn-cis1xx/camelot",
@@ -85,7 +85,7 @@
 "let-def/sublime-text-merlin",
 "reynir/ocp-index-top",
 "let-def/ocp-indent-vim",
-"aantron/bisect_ppx",
+"ocaml-ppx/bisect_ppx",
 "MassD/99",
 "exercism/ocaml",
 "johnwhitington/camlpdf",
@@ -217,7 +217,7 @@
 "klakplok/goji",
 "Cumulus/Syndic",
 "rgrinberg/ocaml-mustache",
-"barko/atdjs",
+"melange-re/melange",
 "tategakibunko/jingoo",
 "inhabitedtype/ocaml-dispatch",
 "aantron/lambdasoup",
@@ -226,5 +226,11 @@
 "anuragsoni/routes",
 "Cumulus/Cumulus",
 "bayandin/awesome-awesomeness"
+],
+"dropped": [
+["2026-12-27","facebook/infer"],
+["2026-12-27","facebook/flow"],
+["2026-12-27","aantron/bisect_ppx"],
+["2026-12-27","barko/atdjs"]
 ]
 }

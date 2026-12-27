@@ -1,5 +1,5 @@
 {
-"meta": {"description":":gem: A collection of awesome Crystal libraries, tools, frameworks and software","defaultBranch":"master","topics":["awesome","crystal","shards","list","awesome-list"],"readmeSha":"65a0cbe6e8f6d41e907961f64064bc32f356a5fe"},
+"meta": {"description":":gem: A collection of awesome Crystal libraries, tools, frameworks and software","defaultBranch":"master","topics":["awesome","crystal","shards","list","awesome-list"],"readmeSha":"e51db5b729e737a6ef03f51874812898d8fcf168"},
 "members": [
 "vshymanskyy/StandWithUkraine",
 "sindresorhus/awesome",
@@ -52,6 +52,8 @@
 "konovod/nlopt.cr",
 "maiha/pcap.cr",
 "chris-huxtable/pledge.cr",
+"Sija/serialport.cr",
+"sigrokproject/libserialport",
 "spider-gazelle/ssh2.cr",
 "chris-huxtable/syslog.cr",
 "spider-gazelle/v4l2.cr",
@@ -188,7 +190,6 @@
 "grkek/iu",
 "Fusion/libui.cr",
 "hedron-crystal/hedron",
-"stephannv/blueprint",
 "westonganger/form_builder.cr",
 "sbsoftware/to_html.cr",
 "shootingfly/water",
@@ -290,6 +291,7 @@
 "automatico/mac-address",
 "luckyframework/avram",
 "anykeyh/clear",
+"azutoolkit/cql",
 "Crecto/crecto",
 "amberframework/granite",
 "imdrasil/jennifer.cr",
@@ -383,6 +385,7 @@
 "Nicolab/crystal-validator",
 "amberframework/amber",
 "athena-framework/athena",
+"azutoolkit/azu",
 "grip-framework/grip",
 "kemalcr/kemal",
 "luckyframework/lucky",
@@ -406,6 +409,7 @@
 "crystal-china/port_ruby_to_crystal",
 "toddsundsted/public_suffix",
 "CorbanR/ansible-crystal",
+"jbox-web/crystalreleaser",
 "DFabric/dppm",
 "weirdbricks/krikri",
 "ilanpillemer/acmecrystal",
@@ -433,6 +437,7 @@
 ["2026-10-24","NeuraLegion/shainet"],
 ["2026-10-24","NeuraLegion/sslscan.cr"],
 ["2026-10-24","NeuraLegion/wafalyzer"],
-["2026-11-28","facebook/zstd"]
+["2026-11-28","facebook/zstd"],
+["2026-12-27","stephannv/blueprint"]
 ]
 }

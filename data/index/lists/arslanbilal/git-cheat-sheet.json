@@ -1,5 +1,5 @@
 {
-"meta": {"description":":octocat: git and git flow cheat sheet","defaultBranch":"main","topics":["git-flow","git","cheatsheet","github"],"readmeSha":"0336be7df1ed143d4bb894112acead1ce190799b"},
+"meta": {"description":":octocat: git and git flow cheat sheet","defaultBranch":"main","topics":["git-flow","git","cheatsheet","github"],"readmeSha":"4dcb66b2a77e5cd7f95cff39d60d83688b1ed14e"},
 "members": [
 "sindresorhus/awesome",
 "petervanderdoes/gitflow-avh"

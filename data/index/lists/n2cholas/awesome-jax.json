@@ -1,5 +1,5 @@
 {
-"meta": {"description":"JAX - A curated list of resources https://github.com/google/jax","defaultBranch":"main","topics":["awesome","awesome-list","jax","machine-learning","neural-network","deep-learning","xla","autograd","numpy"],"readmeSha":"16e82b696964c3f86bb6f5ba81c258716c3dcae3"},
+"meta": {"description":"JAX - A curated list of resources https://github.com/google/jax","defaultBranch":"main","topics":["awesome","awesome-list","jax","machine-learning","neural-network","deep-learning","xla","autograd","numpy"],"readmeSha":"028563c48baa9a95aed153647d2e4ad75e10872f"},
 "members": [
 "jax-ml/jax",
 "jax-ml/jax",
@@ -16,6 +16,7 @@
 "marin-community/levanter",
 "young-geng/EasyLM",
 "pyro-ppl/numpyro",
+"google/orbax",
 "google-deepmind/chex",
 "google-deepmind/optax",
 "google-deepmind/rlax",
@@ -43,6 +44,7 @@
 "DifferentiableUniverseInitiative/jax_cosmo",
 "NeilGirdhar/efax",
 "mpi4jax/mpi4jax",
+"flatironinstitute/jaxmg",
 "4rtemi5/imax",
 "rolandgvc/flaxvision",
 "tensorflow/probability",

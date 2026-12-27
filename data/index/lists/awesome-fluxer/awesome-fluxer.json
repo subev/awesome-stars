@@ -1,9 +1,10 @@
 {
-"meta": {"description":"A community-maintained list of Fluxer projects, libraries, utilities, and more.","defaultBranch":"main","topics":["awesome","awesome-list","bots","bridges","fluxer","libraries","list","tools"],"readmeSha":"5a48e2f3d4e7f82db3a4ecae75013e42f4316858"},
+"meta": {"description":"A community-maintained list of Fluxer projects, libraries, utilities, and more.","defaultBranch":"main","topics":["awesome","awesome-list","bots","bridges","fluxer","libraries","list","tools"],"readmeSha":"213938d6bcfb85fb496648612d2dd20da7b685cb"},
 "members": [
 "Fluxer-py/fluxer.py",
 "beennnii/fluxerpy3",
 "Eschryn/Fluxify",
+"JJConsulting/Fluxer",
 "zeroxs/fluxer.ts",
 "tinsever/talos",
 "fluxergo/fluxergo",
@@ -32,8 +33,10 @@
 "KetaLP-hub/Fluxer-Spotify",
 "KorryKatti/fluxer-forge",
 "KorryKatti/nameplate",
+"donacord/donaflux",
 "AIVirtuoso/fluxter",
 "Patrosi73/Fluxtop",
+"AvaLilac/fluxer",
 "RoxyBoxxy/BetterFluxer",
 "Its3rr0rsWRLD/Reflux",
 "BubbaXM/Midnight-Tools",

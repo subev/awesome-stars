@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome developer-first tools products.","defaultBranch":"main","topics":["awesome-list","awesome","developer-tools","developer-first"],"readmeSha":"773e8c8b2c7e9a5b6940d7aae5c0b06cd23244d7"},
+"meta": {"description":"A curated list of awesome developer-first tools products.","defaultBranch":"main","topics":["awesome-list","awesome","developer-tools","developer-first"],"readmeSha":"1e5ec4885145f27c1d006474a4091f3074f1eb2a"},
 "members": [
 "Aider-AI/aider",
 "Asymptote-Labs/agent-beacon",
@@ -35,6 +35,7 @@
 "vercel/ai",
 "hashicorp/terraform",
 "stategraph/stategraph",
+"hookdeck/outpost",
 "NangoHQ/nango",
 "panoratech/Panora",
 "revertinc/revert",

@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome Machine Learning frameworks, libraries and software.","defaultBranch":"master","topics":[],"readmeSha":"6562cd4b83c766ed99d97b4768c7d95a26cd3fbc"},
+"meta": {"description":"A curated list of awesome Machine Learning frameworks, libraries and software.","defaultBranch":"master","topics":[],"readmeSha":"32c5c0fdeef154ccc429690c3dc31d75f8f76b04"},
 "members": [
 "sindresorhus/awesome",
 "mattcunningham/naive-apl",
@@ -237,6 +237,7 @@
 "mil-tokyo/webdnn",
 "final-kk/kandle",
 "ai-on-browser/ai-on-browser.github.io",
+"benjaminharringtonrose/react-native-learnkit",
 "stdlib-js/stdlib",
 "jcoglan/sylvester",
 "simple-statistics/simple-statistics",
@@ -613,6 +614,7 @@
 "eigenorbit/eigenkit",
 "aigensys-labs/aidflow",
 "DashAISoftware/dashAI",
+"gxlarson/splytters",
 "capitalone/datacompy",
 "Shanky-21/Data_visualization",
 "AutoViML/AutoViz",

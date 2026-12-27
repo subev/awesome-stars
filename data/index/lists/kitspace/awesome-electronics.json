@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome resources for Electronic Engineers and hobbyists","defaultBranch":"master","topics":["awesome","electronics","hardware","pcb","kicad","eagle","gerber","altium"],"readmeSha":"a7a1ff64c0b5782eb6e72a75b187f4b113376037"},
+"meta": {"description":"A curated list of awesome resources for Electronic Engineers and hobbyists","defaultBranch":"master","topics":["awesome","electronics","hardware","pcb","kicad","eagle","gerber","altium"],"readmeSha":"afc3b4b23b1121c7326486e2f9ed46f4bc6d3396"},
 "members": [
 "upb-lea/Inkscape_electric_Symbols",
 "geckocircuits/GeckoCIRCUITS",
@@ -14,6 +14,7 @@
 "sparkfun/SparkFun-Eagle-Libraries",
 "Part-DB/Part-DB-legacy",
 "Alhadis/language-pcb",
+"nhivp/Awesome-Embedded",
 "0xjmux/InsanelyCheapElectronics",
 "ajaymnk/open-electronics",
 "Vitorian/awesome-fpga",

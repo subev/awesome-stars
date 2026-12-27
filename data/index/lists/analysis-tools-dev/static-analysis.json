@@ -1,5 +1,5 @@
 {
-"meta": {"description":"⚙️ A curated list of static analysis (SAST) tools and linters for all programming languages, config files, build tools, and more. The focus is on tools which improve code quality.","defaultBranch":"master","topics":["static-analysis","static-analyzers","linter","code-quality","awesome-list","static-code-analysis","sast","analysis","hacktoberfest"],"readmeSha":"e3b09c83afdbc9d94c3086a35e32340738a36603"},
+"meta": {"description":"⚙️ A curated list of static analysis (SAST) tools and linters for all programming languages, config files, build tools, and more. The focus is on tools which improve code quality.","defaultBranch":"master","topics":["static-analysis","static-analyzers","linter","code-quality","awesome-list","static-code-analysis","sast","analysis","hacktoberfest"],"readmeSha":"5fa20bcb5dc3ff7359042e8d234cb323ab73ff72"},
 "members": [
 "analysis-tools-dev/dynamic-analysis",
 "KDE/clazy",
@@ -83,7 +83,6 @@
 "jendrikseipp/vulture",
 "tonybaloney/wily",
 "rubik/radon",
-"duncantl/CodeDepends",
 "flowr-analysis/flowr",
 "flowr-analysis/rstudio-addin-flowr",
 "flowr-analysis/flowr-r-adapter",
@@ -192,6 +191,7 @@
 "markdownlint/markdownlint",
 "hougesen/mdsf",
 "secure-software-engineering/FlowDroid",
+"linkedin/qark",
 "astro/deadnix",
 "oppiliappan/statix",
 "lirantal/lockfile-lint",
@@ -286,6 +286,7 @@
 ["2026-12-05","channable/dbcritic"],
 ["2026-12-05","dotnet/format"],
 ["2026-12-05","dotnet/roslyn-analyzers"],
-["2026-12-05","duriantaco/skylos"]
+["2026-12-05","duriantaco/skylos"],
+["2026-12-27","duncantl/CodeDepends"]
 ]
 }

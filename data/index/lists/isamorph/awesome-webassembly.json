@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curation of WebAssembly (Wasm) resources, projects, and communities.","defaultBranch":"main","topics":["awesome","awesome-list","wasm","webassembly","awesome-wasm","awesome-webassembly","awesome-lists","resources"],"readmeSha":"2d0455e258b5326d40992d028545dcf956db86c6"},
+"meta": {"description":"A curation of WebAssembly (Wasm) resources, projects, and communities.","defaultBranch":"main","topics":["awesome","awesome-list","wasm","webassembly","awesome-wasm","awesome-webassembly","awesome-lists","resources"],"readmeSha":"ee7380067d28fdc680b49cfbaf66e83f43dd74ff"},
 "members": [
 "WebAssembly/spec",
 "WebAssembly/binaryen",
@@ -19,6 +19,8 @@
 "aaronaltherr1-png/sqlite-lens",
 "jurecki007/nyxiontech-tools",
 "ZerologCH/proxy-converter",
+"soler-yang/facial-geometry-ratios",
+"d1ff1cult0/OpenFlux",
 "leptos-rs/leptos",
 "xuckless/parallax",
 "isamorph/awesome-webassembly"

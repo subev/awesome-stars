@@ -1,5 +1,5 @@
 {
-"meta": {"description":":memo: An awesome Data Science repository to learn and apply for real world problems.","defaultBranch":"live","topics":["data-science","machine-learning","data-visualization","science","data-mining","awesome-list","deep-learning","analytics","data-scientists","hacktoberfest"],"readmeSha":"6213c48b70aae9e6ec8f8181959c57a3030c550b"},
+"meta": {"description":":memo: An awesome Data Science repository to learn and apply for real world problems.","defaultBranch":"live","topics":["data-science","machine-learning","data-visualization","science","data-mining","awesome-list","deep-learning","analytics","data-scientists","hacktoberfest"],"readmeSha":"6518f9f456ce72b7dcf9df46598b50d6d6037971"},
 "members": [
 "sindresorhus/awesome",
 "microsoft/Data-Science-For-Beginners",
@@ -30,6 +30,7 @@
 "khangich/machine-learning-interview",
 "DataTalksClub/machine-learning-zoomcamp",
 "FareedKhan-dev/train-llm-from-scratch",
+"Kanakbaghel/The_Data_Science_Journey",
 "ossu/data-science",
 "AMAI-GmbH/AI-Expert-Roadmap",
 "jacopotagliabue/MLSys-NYU-2022",
@@ -172,6 +173,7 @@
 "tensorchord/envd",
 "iterative/mlem",
 "cleanlab/cleanlab",
+"ohalukdemirhan/datagrade",
 "autogluon/autogluon",
 "comet-ml/comet-examples",
 "comet-ml/opik",
@@ -206,7 +208,6 @@
 "whatfontis/WhatFontIs-Bench",
 "thomasthinks/college-roi-data",
 "rrh1441/pokemon-card-centering-measurements",
-"rrh1441/pokemon-card-sold-price-reference",
 "MarvinBregiosa/vision-zero-fars",
 "akshaykrsingh25/folkroom-open-data",
 "datasciencemasters/data",
@@ -265,6 +266,7 @@
 ["2026-11-21","Agnuxo1/CAJAL"],
 ["2026-11-28","onestardao/WFGY"],
 ["2026-12-13","perpetual-ml/perpetual"],
-["2026-12-20","Deesmo/Arch-AI-Tools"]
+["2026-12-20","Deesmo/Arch-AI-Tools"],
+["2026-12-27","rrh1441/pokemon-card-sold-price-reference"]
 ]
 }

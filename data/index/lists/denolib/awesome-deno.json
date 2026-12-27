@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Curated list of awesome things related to Deno","defaultBranch":"main","topics":["awesome","deno","awesome-list"],"readmeSha":"ff9dc32496a0a2da52cbffeac8cb127654e6d4a9"},
+"meta": {"description":"Curated list of awesome things related to Deno","defaultBranch":"main","topics":["awesome","deno","awesome-list"],"readmeSha":"e7486b4f8f69430501adca14799ee6eb8996bfa4"},
 "members": [
 "zuke-build/zuke",
 "cacjs/cac",
@@ -69,6 +69,7 @@
 "hviana/faster_react",
 "honojs/hono",
 "middleapi/orpc",
+"qinojs/qino",
 "deno-libs/forwarded",
 "deno-libs/gql",
 "deno-libs/graphql_tag",

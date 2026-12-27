@@ -1,8 +1,9 @@
 {
-"meta": {"description":"A curated list of awesome Jupyter projects, libraries and resources","defaultBranch":"master","topics":["jupyter-notebook","jupyter","jupyterhub","jupyterlab","awesome","awesome-list","python","visualization","frontend","jupyterlab-extension"],"readmeSha":"e209fa9df19683bbfde616475fa307b29b4f8a2f"},
+"meta": {"description":"A curated list of awesome Jupyter projects, libraries and resources","defaultBranch":"master","topics":["jupyter-notebook","jupyter","jupyterhub","jupyterlab","awesome","awesome-list","python","visualization","frontend","jupyterlab-extension"],"readmeSha":"ac76635214b1e186374900b198b996e62db4ab99"},
 "members": [
 "jupyter/docker-stacks",
 "nteract/hydrogen",
+"samox73/jotter",
 "jupyter/notebook",
 "jupyterhub/jupyterhub",
 "jupyterlab/jupyterlab",
@@ -10,6 +11,7 @@
 "jupyterlite/jupyterlite",
 "tweag/jupyenv",
 "Kaggle/docker-python",
+"marimo-team/marimo",
 "ml-tooling/ml-workspace",
 "nteract/nteract",
 "holoviz/panel",
@@ -17,7 +19,7 @@
 "voila-dashboards/voila",
 "osteele/callgraph",
 "IllumiChat/illumidesk",
-"Kamuyin/ipygame",
+"moehrlii/ipygame",
 "jiffyclub/ipythonblocks",
 "jupyter/jupyter-drive",
 "jmshea/jupyterquiz",
@@ -29,6 +31,7 @@
 "vega/altair",
 "vega/vega-lite",
 "bqplot/bqplot",
+"dataviz-rs/dataviz",
 "evidentlyai/evidently",
 "flex-analytics/flexviz",
 "nicohlr/ipychart",
@@ -121,6 +124,7 @@
 "dnanhkhoa/nb_black",
 "psf/black",
 "jtpio/jupyterlab-python-bytecode",
+"qrcode-ai-com/qrcode-barcode-scanner-rust",
 "jupyterlab-contrib/jupyterlab-quickopen",
 "jupyterlab/jupyterlab-shortcutui",
 "jupyter-widgets/jupyterlab-sidecar",
@@ -155,10 +159,12 @@
 "markusschanta/talks",
 "jrjohansson/scientific-python-lectures",
 "jupyter-naas/awesome-notebooks",
+"vim4all/Jupyter_workshop",
 "norvig/pytudes"
 ],
 "dropped": [
 ["2026-09-11","jtpio/jupyterlab-system-monitor"],
-["2026-09-25","OpenGeoscience/geonotebook"]
+["2026-09-25","OpenGeoscience/geonotebook"],
+["2026-12-27","Kamuyin/ipygame"]
 ]
 }

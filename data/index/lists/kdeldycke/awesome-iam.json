@@ -1,5 +1,5 @@
 {
-"meta": {"description":"👤 Identity and Access Management knowledge for cloud platforms","defaultBranch":"main","topics":["iam","secret-management","pki","hardware-security-module","openid","anonymization","awesome","awesome-list","abac","fido2"],"readmeSha":"73b8245f6235d886e4e69a5661590ed0211001c9"},
+"meta": {"description":"👤 Identity and Access Management knowledge for cloud platforms","defaultBranch":"main","topics":["iam","secret-management","pki","hardware-security-module","openid","anonymization","awesome","awesome-list","abac","fido2"],"readmeSha":"bcd00ba1677cb15ab40a091b2c7db3f7f0c43789"},
 "members": [
 "kdeldycke/awesome-billing",
 "sindresorhus/awesome",
@@ -70,7 +70,6 @@
 "ZYSzys/awesome-captcha",
 "TecharoHQ/anubis",
 "StevenBlack/hosts",
-"nextdns/metadata",
 "publicsuffix/list",
 "herrbischoff/country-ip-blocks",
 "sandeepshetty/subdomain-blacklist",
@@ -87,5 +86,8 @@
 "LINCnil/GDPR-Developer-Guide",
 "jruizaranguren/best-of-digital-identity",
 "priyankavergadia/google-cloud-4-words"
+],
+"dropped": [
+["2026-12-27","nextdns/metadata"]
 ]
 }

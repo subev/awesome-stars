@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome big data frameworks, ressources and other awesomeness.","defaultBranch":"master","topics":["awesome","bigdata","data-warehouse","data-analytics","data-visualization","data-stream","database","data-science","data","awesome-list"],"readmeSha":"95940ed14322b206fa151fae3e7ccc82b61f4224"},
+"meta": {"description":"A curated list of awesome big data frameworks, ressources and other awesomeness.","defaultBranch":"master","topics":["awesome","bigdata","data-warehouse","data-analytics","data-visualization","data-stream","database","data-science","data","awesome-list"],"readmeSha":"074e2789a056c6c87bf7ee3ebd9f766accc75757"},
 "members": [
 "sindresorhus/awesome",
 "ziadoz/awesome-php",
@@ -94,6 +94,7 @@
 "cocoindex-io/cocoindex",
 "slothflowlabs/duckle",
 "facebookarchive/scribe",
+"galaxy-io/filament",
 "gazette/core",
 "mozilla-services/heka",
 "sonalgoyal/hiho",
@@ -111,6 +112,7 @@
 "DataKitchen/dataops-testgen",
 "exmergo/dex",
 "pacocartones/market-data-sanity-checker",
+"Quorum-Proof/quorumproof-verify",
 "Hydrospheredata/mist",
 "mara/mara-pipelines",
 "spotify/luigi",
@@ -188,6 +190,7 @@
 "lightdash/lightdash",
 "mthomason/MAD",
 "metabase/metabase",
+"ashishsinha1602/schemagate",
 "airbnb/airpal",
 "samizdatco/arbor",
 "lucidworks/banana",

@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome things related to Ruby on Rails","defaultBranch":"master","topics":["awesome-list","rails","opensource-apps","awesome"],"readmeSha":"958249d9b6f01226efe5909f454aae2fb1d52cb4"},
+"meta": {"description":"A curated list of awesome things related to Ruby on Rails","defaultBranch":"master","topics":["awesome-list","rails","opensource-apps","awesome"],"readmeSha":"cabfdaa688f34a8655b86a77534e15acc2790f7e"},
 "members": [
 "sindresorhus/awesome",
 "lukasz-madon/awesome-remote-job",
@@ -73,6 +73,7 @@
 "loomio/loomio",
 "mastodon/mastodon",
 "maybe-finance/maybe",
+"NicolasMauro/monitormamdani",
 "obl-ong/panel",
 "natew/obtvse2",
 "seven1m/onebody",
@@ -151,6 +152,7 @@
 "caxlsx/caxlsx_rails",
 "magnusvk/counter_culture",
 "krzysztoff1/db-validator",
+"rubydevro/dead_bro",
 "heartcombo/devise",
 "doorkeeper-gem/doorkeeper",
 "drapergem/draper",
@@ -183,6 +185,7 @@
 "mattbrictson/pgcli-rails",
 "fphilipe/premailer-rails",
 "prerender/prerender_rails",
+"Privatus-Analytics/rails",
 "brownboxdev/rabarber-authorization",
 "voormedia/rails-erd",
 "koedame/rails-mermaid_erd",

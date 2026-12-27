@@ -1,5 +1,5 @@
 {
-"meta": {"description":"List of awesome CSS frameworks in 2026","defaultBranch":"master","topics":["css","css-framework","awesome","awesome-list","list","collection","scss","framework"],"readmeSha":"d3172eb7e6ba323e014dd98f4d9be1c53b8c412b"},
+"meta": {"description":"List of awesome CSS frameworks in 2027","defaultBranch":"master","topics":["css","css-framework","awesome","awesome-list","list","collection","scss","framework"],"readmeSha":"a5ceb42dbea646acd5bcf51a693092fc46b08d6d"},
 "members": [
 "sindresorhus/modern-normalize",
 "filipelinhares/ress",
@@ -49,11 +49,11 @@
 "jenil/chota",
 "BlazeSoftware/atoms",
 "ConciseCSS/concise.css",
-"ResponsiveBP/Responsive",
 "badges/shields"
 ],
 "dropped": [
 ["2026-11-14","foundation/foundation-sites"],
-["2026-11-14","kognise/water.css"]
+["2026-11-14","kognise/water.css"],
+["2026-12-27","ResponsiveBP/Responsive"]
 ]
 }

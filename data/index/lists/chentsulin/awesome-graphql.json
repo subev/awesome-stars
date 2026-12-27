@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Awesome list of GraphQL","defaultBranch":"master","topics":["awesome-list","awesome","list","graphql"],"readmeSha":"eaabfb5b1458fcb924cbda3c0222aedf7c3b8069"},
+"meta": {"description":"Awesome list of GraphQL","defaultBranch":"master","topics":["awesome-list","awesome","list","graphql"],"readmeSha":"6d5f74e0b9a3b95ccf168405af347bc77f579ce2"},
 "members": [
 "graphql/graphql-spec",
 "graphql/graphql-over-http",
@@ -140,6 +140,7 @@
 "jhnnsrs/turms",
 "jhnnsrs/rath",
 "profusion/sgqlc",
+"Checho3388/graphql-complexity",
 "graphql-python/swapi-graphene",
 "graphql-java/graphql-java",
 "graphql-java/java-dataloader",

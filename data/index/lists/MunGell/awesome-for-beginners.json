@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A list of awesome beginners-friendly projects.","defaultBranch":"main","topics":["awesome","beginner-project","awesome-list","list","beginners-friendly"],"readmeSha":"e024831b0c853222f278a20214749e092c91a765"},
+"meta": {"description":"A list of awesome beginners-friendly projects.","defaultBranch":"main","topics":["awesome","beginner-project","awesome-list","list","beginners-friendly"],"readmeSha":"28f12b8b123454d8414b3cba41e22c9f5fdafd2d"},
 "members": [
 "sindresorhus/awesome",
 "szabgab/awesome-for-non-programmers",
@@ -213,6 +213,7 @@
 "rupali-codes/LinksHub",
 "litmuschaos/litmus",
 "mnfst/llm-gateway",
+"onlyreadai/onlyread",
 "reatom/reatom",
 "supabase/supabase",
 "tinyhttp/tinyhttp",

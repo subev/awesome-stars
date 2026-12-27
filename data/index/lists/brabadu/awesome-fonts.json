@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Curated list of fonts and everything","defaultBranch":"master","topics":["icon-font","free-fonts","google-fonts","programming-fonts","fonts","awesome","awesome-list","list"],"readmeSha":"c4c77e2fc44edfb18ebb6bb96128af2871c3ae6e"},
+"meta": {"description":"Curated list of fonts and everything","defaultBranch":"master","topics":["icon-font","free-fonts","google-fonts","programming-fonts","fonts","awesome","awesome-list","list"],"readmeSha":"5c9418911e00bda89782285ccff3cac8923a35dd"},
 "members": [
 "sindresorhus/awesome",
 "ayaanahad/font-contrast",
@@ -14,6 +14,7 @@
 "googlefonts/amstelvar-beta",
 "aftertheflood/sparks",
 "jpt/barlow",
+"Instrument/instrument-sans",
 "rsms/inter",
 "impallari/Libre-Franklin",
 "evilmartians/mono",
@@ -26,6 +27,8 @@
 "truthofmatthew/vazirmatn-soft",
 "vigilantkeno/vigilfont",
 "weiweihuanghuang/Work-Sans",
+"ipython/xkcd-font",
+"elalmy/yafta",
 "carlosgaldino/alfred-emoji-workflow",
 "ruppde/crypto_puzzles",
 "WebpageFX/emoji-cheat-sheet.com",
@@ -112,6 +115,7 @@
 "fontforge/fontforge",
 "recursive-ai-oss/onefont-csharp",
 "powerline/fonts",
+"monlex13/squigglist",
 "trufont/trufont"
 ],
 "dropped": [

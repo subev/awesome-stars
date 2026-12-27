@@ -1,5 +1,5 @@
 {
-"meta": {"description":"GeoJSON utilities that will make your life easier.","defaultBranch":"main","topics":["awesome-list","awesome","list","geojson"],"readmeSha":"3d1d21bbee75ebf28a7862818a27d118e1d4965e"},
+"meta": {"description":"GeoJSON utilities that will make your life easier.","defaultBranch":"main","topics":["awesome-list","awesome","list","geojson"],"readmeSha":"ba127b8b9c8979ddcc055e26e4fbc869c6015fda"},
 "members": [
 "sindresorhus/awesome",
 "funkeinteraktiv/cogran",
@@ -27,6 +27,7 @@
 "micolous/geojsontools",
 "ArmanJR/geojson-indoor-tools",
 "ben-nour/geojson-shave",
+"felt/tippecanoe",
 "anandthakker/gjv",
 "brycejohnston/geojson2image",
 "spider-hand/vector-tile-lab",

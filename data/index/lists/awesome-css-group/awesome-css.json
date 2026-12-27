@@ -1,5 +1,5 @@
 {
-"meta": {"description":":art: A curated contents of amazing CSS :)","defaultBranch":"master","topics":["css","awesome","awesome-list"],"readmeSha":"63b5f895982a153062247a3d437fc58ef2ead100"},
+"meta": {"description":":art: A curated contents of amazing CSS :)","defaultBranch":"master","topics":["css","awesome","awesome-list"],"readmeSha":"487f55a44d8fcaa95320b44cf8795edc34cc55a7"},
 "members": [
 "sindresorhus/awesome",
 "w3c/css-houdini-drafts",
@@ -16,6 +16,7 @@
 "stylecow/stylecow",
 "thysultan/stylis",
 "rich1richard/HasserCSS",
+"magicuidesign/magicui",
 "material-components/material-components-web",
 "shorthandcss/shorthand",
 "jfet97/strawberry",

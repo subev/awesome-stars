@@ -1,5 +1,5 @@
 {
-"meta": {"description":"An awesome & curated list of tools and apps for Windows 10/11.","defaultBranch":"main","topics":["awesome","awesome-list","microsoft","windows"],"readmeSha":"961b02323c67bd10e9012850a9eaae46e43dd510"},
+"meta": {"description":"An awesome & curated list of tools and apps for Windows 10/11.","defaultBranch":"main","topics":["awesome","awesome-list","microsoft","windows"],"readmeSha":"162d83abd02001b805464aa27a8b09d8000c032b"},
 "members": [
 "sindresorhus/awesome",
 "0PandaDEV/senn",
@@ -77,6 +77,7 @@
 "JosefNemec/Playnite",
 "aseprite/aseprite",
 "ente/ente",
+"riyasy/FlyPhotos",
 "woelper/oculante",
 "arduino/arduino-ide",
 "apache/netbeans",
