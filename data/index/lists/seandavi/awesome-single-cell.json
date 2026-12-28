@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Community-curated list of software packages and data resources for single-cell, including RNA-seq, ATAC-seq, etc.","defaultBranch":"master","topics":["rna-seq-data","gene-expression","scrna-seq-data","bioinformatics","awesome-list","dimensionality-reduction","atac-seq","cell-differentiation","python","clustering"],"readmeSha":"0f33f9e90cd81515263b1d3831d85a426364ef75"},
+"meta": {"description":"Community-curated list of software packages and data resources for single-cell, including RNA-seq, ATAC-seq, etc.","defaultBranch":"master","topics":["rna-seq-data","gene-expression","scrna-seq-data","bioinformatics","awesome-list","dimensionality-reduction","atac-seq","cell-differentiation","python","clustering"],"readmeSha":"9297097d08b590222bc3e5be6479abf6179174f1"},
 "members": [
 "COMBINE-lab/alevin-fry",
 "YeoLab/anchor",
@@ -266,6 +266,7 @@
 "OmicsML/CellPLM",
 "ElliotXie/autozyme",
 "bnprks/BPCells",
+"alex00010/cellgemma-measured",
 "KChen-lab/CytoSpill",
 "kharchenkolab/dropEst",
 "Hoohm/dropSeqPipe",

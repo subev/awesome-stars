@@ -1,5 +1,5 @@
 {
-"meta": {"description":":sunglasses: A curated list of awesome Free Open Source Softwares(FOSS).","defaultBranch":"master","topics":["awesome","awesome-list","lists","resources","crm","lms","discussion-forums","knowledge-center","cms","erp"],"readmeSha":"382f93861355487c8e4093f05fcc2593884e8a76"},
+"meta": {"description":":sunglasses: A curated list of awesome Free Open Source Softwares(FOSS).","defaultBranch":"master","topics":["awesome","awesome-list","lists","resources","crm","lms","discussion-forums","knowledge-center","cms","erp"],"readmeSha":"f69e7e308d99aa9822c979702a4722da25570088"},
 "members": [
 "sindresorhus/awesome",
 "akaunting/akaunting",
@@ -38,7 +38,7 @@
 "LemmyNet/lemmy",
 "NodeBB/NodeBB",
 "docsifyjs/docsify",
-"facebook/docusaurus",
+"meta/docusaurus",
 "egoist/docute",
 "mkdocs/mkdocs",
 "readthedocs/readthedocs.org",
@@ -89,6 +89,7 @@
 "elastic/apm-server",
 "getsentry/sentry",
 "kubestellar/console",
+"bluewave-labs/Checkmate",
 "louislam/uptime-kuma",
 "knadh/listmonk",
 "appsmithorg/appsmith",
@@ -115,6 +116,7 @@
 "friendica/friendica",
 "humhub/humhub",
 "mastodon/mastodon",
+"getopenpost/openpost",
 "gohugoio/hugo",
 "jekyll/jekyll",
 "tighten/jigsaw",
@@ -140,5 +142,8 @@
 "gitbucket/gitbucket",
 "gogs/gogs",
 "jitsi/jitsi-meet"
+],
+"dropped": [
+["2026-12-28","facebook/docusaurus"]
 ]
 }

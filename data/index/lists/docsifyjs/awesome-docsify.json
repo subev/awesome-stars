@@ -1,5 +1,5 @@
 {
-"meta": {"description":"💖 A curated list of awesome things related to docsify","defaultBranch":"master","topics":["awesome","awesome-list","docsify","docsify-plugin"],"readmeSha":"6a8f0cd2db214978795d480434e810bddc28006b"},
+"meta": {"description":"💖 A curated list of awesome things related to docsify","defaultBranch":"master","topics":["awesome","awesome-list","docsify","docsify-plugin"],"readmeSha":"ddd7baa2e7ab742bc5d88a15b2b56e63e90d36d4"},
 "members": [
 "vudash/vudash",
 "njleonzhang/vue-data-tables",
@@ -120,6 +120,8 @@
 "sherlockmen/docsify-pytutor",
 "julienbusset/docsify-sigma",
 "pikapikapikaori/docsify-simple-dark-mode",
+"plandalf/docsify-plandalf",
+"smart-sites/grades-reviews-js",
 "FlippedCodes/docsify-simple-themeable",
 "sushantrahate/docsify-darkly-theme",
 "boopathikumar018/docsify-darklight-theme",

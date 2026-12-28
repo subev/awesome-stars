@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Awesome Node.js Security resources","defaultBranch":"main","topics":["nodejs","security","cybersecurity","web-security","owasp","vulnerabilities","pentest","infosec","hacktoberfest","awesome"],"readmeSha":"132ff9616b8d8a004eec3557b1dbdd2c6153db20"},
+"meta": {"description":"Awesome Node.js Security resources","defaultBranch":"main","topics":["nodejs","security","cybersecurity","web-security","owasp","vulnerabilities","pentest","infosec","hacktoberfest","awesome"],"readmeSha":"02a35461f7e58db005e13b0f4018358f0e83bc76"},
 "members": [
 "nlf/blankie",
 "hapijs/hapi",
@@ -16,7 +16,6 @@
 "verifynpm/tbv",
 "lirantal/lockfile-lint",
 "RedpointArchive/pkgsign",
-"spaceraccoon/npm-scan",
 "NodeSecure/js-x-ray",
 "lirantal/eslint-plugin-anti-trojan-source",
 "mbalabash/sdc-check",
@@ -25,6 +24,9 @@
 "DataDog/guarddog",
 "lirantal/repolyze",
 "ofri-peretz/eslint",
+"ai-guard-dev/eslint-plugin-ai-guard",
+"lambdasec/frame",
+"Corgea/Sighthound",
 "validatorjs/validator.js",
 "cure53/DOMPurify",
 "af/envalid",
@@ -42,6 +44,7 @@
 "zizmorcore/zizmor",
 "Releaserun/releaserun-cli",
 "OWASP/cve-lite-cli",
+"howells/monogrove",
 "firefart/hijagger",
 "snyk-labs/snync",
 "snyk-labs/nopp",
@@ -59,6 +62,7 @@
 "WebDecoy/FCaptcha",
 "pompelmi/pompelmi",
 "hamzaydia/verifyfetch",
+"jas-/kruptein",
 "open-source-peace/protestware-list",
 "axios/axios",
 "web-infra-dev/rspack",
@@ -68,9 +72,12 @@
 "eslint/eslint-scope",
 "RocketChat/Rocket.Chat",
 "conventional-changelog/conventional-changelog",
-"spaceraccoon/npm-zoo",
 "lirantal/npm-security-best-practices",
 "fraxken/ebook_nodejs",
 "OWASP/NodeGoat"
+],
+"dropped": [
+["2026-12-28","spaceraccoon/npm-scan"],
+["2026-12-28","spaceraccoon/npm-zoo"]
 ]
 }

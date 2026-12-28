@@ -1,11 +1,10 @@
 {
-"meta": {"description":"A list of awesome YNAB projects. A lot of these projects use the YNAB API, and can be used to improve your YNAB experience.","defaultBranch":"main","topics":[],"readmeSha":"994f3ac5c4684f7879a33a891e363b1f429935a3"},
+"meta": {"description":"A list of awesome YNAB projects. A lot of these projects use the YNAB API, and can be used to improve your YNAB experience.","defaultBranch":"main","topics":[],"readmeSha":"1caefea603d12361c9a54787d4095a9c5b201265"},
 "members": [
 "samdenty/ynab-amazon-gappscript-sync",
-"GraysonCAdams/amazon-ynab-sync",
-"GraysonCAdams/amex-ynab-import",
 "bank2ynab/bank2ynab",
 "wesselt/bunq2ynab",
+"brafdlog/caspion",
 "plmrph/budget-helper",
 "syncforynab/fintech-to-ynab",
 "NikolaInvernizzi/GoCardlessToYnabSync",
@@ -17,12 +16,16 @@
 "akashpjames/sms-import-for-ynab",
 "toolkit-for-ynab/toolkit-for-ynab",
 "samdenty/ynab-trading212-sync",
-"nielsmaerten/ynab-buddy",
 "DeLuca21/ynab-ha",
-"jaboc83/ynab-sdk-dotnetcore",
 "SathyaBhat/ynab-weekly-wrap",
 "troylar/ynab-a-day",
 "ivallesp/YNAB-reporter",
 "sindresorhus/awesome"
+],
+"dropped": [
+["2026-12-28","GraysonCAdams/amazon-ynab-sync"],
+["2026-12-28","GraysonCAdams/amex-ynab-import"],
+["2026-12-28","nielsmaerten/ynab-buddy"],
+["2026-12-28","jaboc83/ynab-sdk-dotnetcore"]
 ]
 }

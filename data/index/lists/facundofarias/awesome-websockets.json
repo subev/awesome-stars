@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of Websocket libraries and resources.","defaultBranch":"master","topics":["websockets","websocket-server","websocket-protocol","websocket-node","websocket-api","websocket-rails","websocket","websocket-client","websocket-chat","websocket-library"],"readmeSha":"8b111d88d0a4276b74713ff34847dcc0110302b1"},
+"meta": {"description":"A curated list of Websocket libraries and resources.","defaultBranch":"master","topics":["websockets","websocket-server","websocket-protocol","websocket-node","websocket-api","websocket-rails","websocket","websocket-client","websocket-chat","websocket-library"],"readmeSha":"1f6b02959c0e239f0d813ff28fb7fbd0c552e9e3"},
 "members": [
 "sindresorhus/awesome",
 "disconnect/apache-websocket",
@@ -86,7 +86,9 @@
 "JuliaWeb/HTTP.jl",
 "JuliaWeb/WebSockets.jl",
 "faye/faye-websocket-node",
+"nigrosimone/fulmine.js",
 "enisdenjo/graphql-ws",
+"BetterTyped/hyper-fetch",
 "sitegui/nodejs-websocket",
 "partykit/partykit",
 "elpheria/rpc-websockets",
@@ -105,6 +107,7 @@
 "Devristo/phpws",
 "aio-libs/aiohttp",
 "crossbario/autobahn-python",
+"chanx-dev/chanx",
 "fastapi/fastapi",
 "miguelgrinberg/python-socketio",
 "Pithikos/python-websocket-server",
@@ -147,6 +150,7 @@
 "isaackogan/TikTokLive",
 "zerodytrash/TikTok-Live-Connector",
 "jwdeveloper/TikTokLiveJava",
+"VoidenHQ/voiden",
 "robtaussig/react-use-websocket",
 "melishev/wsgo",
 "foxglove/ws-protocol",

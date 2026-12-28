@@ -1,7 +1,8 @@
 {
-"meta": {"description":"The awesome list for everything rclone.","defaultBranch":"main","topics":["awesome","awesome-list","rclone"],"readmeSha":"66fc0307670b746abe5bac4ebb4426c417caf526"},
+"meta": {"description":"The awesome list for everything rclone.","defaultBranch":"main","topics":["awesome","awesome-list","rclone"],"readmeSha":"00599854af21d5c05fb8780f13c5b91417ddb5c5"},
 "members": [
 "rclone/rclone",
+"Patopatetico2-lab/ducksdrive",
 "rclone/rclone-ui",
 "liriliri/rem",
 "Zarestia-Dev/rclone-manager",

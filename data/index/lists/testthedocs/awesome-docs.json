@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome documentation tools","defaultBranch":"main","topics":["docs","awesome","awesome-list"],"readmeSha":"62e43548416d99723cecfa4b15e9ae89e23ee669"},
+"meta": {"description":"A curated list of awesome documentation tools","defaultBranch":"main","topics":["docs","awesome","awesome-list"],"readmeSha":"d7fcb510d9a2861d7a1f63b14918982fb897309b"},
 "members": [
 "dequelabs/axe-cli",
 "JakePartusch/lumberjack",
@@ -28,6 +28,7 @@
 "technote-space/toc-generator",
 "alstr/todo-to-issue-action",
 "vale-cli/vale-action",
+"ClickHouse/loom",
 "evergreen-it-dev/folio",
 "oxynote/oxynote",
 "littletuna4/reqlan",
@@ -48,6 +49,7 @@
 "RootX22/plumbline",
 "cisco-open/inclusive-language",
 "scarletkc/seiso",
+"Mine-FNL/skillmd-lint",
 "vipulgupta2048/awesome-documentation",
 "mifi/editly",
 "wulkano/Kap",
@@ -93,6 +95,7 @@
 "microsoft/playwright",
 "rubymorillo/pocket-marketing-tech-list",
 "reasoning-formats/reasoning-formats",
+"repository-standards/core",
 "rstcheck/rstcheck",
 "shipshapecode/shepherd",
 "alexandrascript/tech-writing-tools",

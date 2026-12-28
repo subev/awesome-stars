@@ -1,5 +1,5 @@
 {
-"meta": {"description":"hand-picked places to promote your developer-first product","defaultBranch":"main","topics":["developer-first","awesome","awesome-list","directories","startups","github","medium","open-source-software","reddit","beta-testing"],"readmeSha":"cd9237b753c787140f0d31cd027531d39a158420"},
+"meta": {"description":"hand-picked places to promote your developer-first product","defaultBranch":"main","topics":["developer-first","awesome","awesome-list","directories","startups","github","medium","open-source-software","reddit","beta-testing"],"readmeSha":"cf27ac7333b952a9fe88abccce2244ffc6c51095"},
 "members": [
 "agamm/awesome-developer-first",
 "mmccaff/PlacesToPostYourStartup",
@@ -11,6 +11,7 @@
 "workos/awesome-developer-experience",
 "e2b-dev/awesome-ai-sdks",
 "flatlogic/awesome-ai-software-development-agents",
+"nowork-studio/awesome-ai-startups",
 "agarrharr/awesome-cli-apps",
 "DataDaoDe/awesome-foss-apps",
 "steven2358/awesome-generative-ai",

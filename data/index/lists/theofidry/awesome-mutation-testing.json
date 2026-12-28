@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Mutation testing resources: how to make better code by introducing bugs","defaultBranch":"main","topics":["mutation-testing","mutation-analysis","awesome","awesome-list"],"readmeSha":"1b0ee6cfd3a9483a9fc02ae590f4d17789d0b013"},
+"meta": {"description":"Mutation testing resources: how to make better code by introducing bugs","defaultBranch":"main","topics":["mutation-testing","mutation-analysis","awesome","awesome-list"],"readmeSha":"9f89a523b0cb469a3c34706e5b5d74dfa370b16f"},
 "members": [
 "kaiyuanw/MuAlloy",
 "gpetiot/Frama-C-Mutation",
@@ -15,6 +15,7 @@
 "Faultify/Faultify",
 "jstepien/mutant",
 "hanneskaeufler/crytic",
+"domohuhn/mutation-test",
 "JordiPolo/mutation",
 "parsifal-47/muterl",
 "jonbaldie/go-mutesting",

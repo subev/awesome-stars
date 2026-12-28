@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of storage open source tools. Backups, redundancy, sharing, distribution, encryption, etc.","defaultBranch":"master","topics":["curated-lists","awesome","awesome-list","awesome-lists","storage","backup","replication","redundancy","encription","high-availability"],"readmeSha":"623621c9f42e4375dc94045f7346181b6610cf0b"},
+"meta": {"description":"A curated list of storage open source tools. Backups, redundancy, sharing, distribution, encryption, etc.","defaultBranch":"master","topics":["curated-lists","awesome","awesome-list","awesome-lists","storage","backup","replication","redundancy","encription","high-availability"],"readmeSha":"0099ef30c6621893cea12f45c861255f161e5a86"},
 "members": [
 "chrislusf/seaweedfs",
 "scality/Zenko",
@@ -10,6 +10,7 @@
 "gilbertchen/duplicacy",
 "kopia/kopia",
 "guiofsaints/backup-anything",
+"uttam-gelot/nodh",
 "treeverse/lakeFS",
 "styletronix/cfapiSync",
 "okhosting/awesome-cyber-security"

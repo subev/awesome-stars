@@ -1,0 +1,8 @@
+{
+"meta": {"description":"Text-to-SQL access control: schema selection that gives the LLM only the tables the caller is allowed to read. Row-level-security-aware table pruning for LangChain, MCP and any SQL agent. Postgres, Oracle, MySQL, SQL Server. 75% fewer prompt tokens.","defaultBranch":"main","topics":["llm","mcp","mcp-server","nl2sql","oracle","postgresql","rag","ai-agents","data-engineering","database"],"readmeSha":"37dddf2feae7385c011c0e5ff0a05ca005ff7414"},
+"members": [
+"bird-bench/bird-bench.github.io",
+"Mause/duckdb_engine",
+"Sheltercosmo/jev4pg"
+]
+}

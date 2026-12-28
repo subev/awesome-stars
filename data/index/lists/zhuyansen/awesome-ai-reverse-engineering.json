@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Open-source AI reverse engineering tools for coding agents: Ghidra MCP, IDA Pro MCP, jadx, Frida, skills and REA. 122 repos, each read and security-graded. EN + 中文.","defaultBranch":"main","topics":["agent-skills","awesome","awesome-list","decompiler","ghidra","ida-pro","mcp","reverse-engineering"],"readmeSha":"91c8a70c09010c3d1a66804183b384ab8170eddd"},
+"meta": {"description":"Open-source AI reverse engineering tools for coding agents: Ghidra MCP, IDA Pro MCP, jadx, Frida, skills and REA. 122 repos, each read and security-graded. EN + 中文.","defaultBranch":"main","topics":["agent-skills","awesome","awesome-list","decompiler","ghidra","ida-pro","mcp","reverse-engineering"],"readmeSha":"72125fdb140d4361ce3e4ffa22b4cafe86186f3d"},
 "members": [
 "morluto/rea",
 "mrexodia/ida-pro-mcp",
@@ -31,14 +31,14 @@
 "Recurse-Labs/recurse",
 "index-login/MobileRE-Skill",
 "namename333/idapromcp_333",
-"saileaxh/iida-mcp",
 "akiselev/ghidra-cli",
+"saileaxh/iida-mcp",
 "JameZUK/Arkana",
 "mrphrazer/binary-ninja-headless-mcp",
 "Captain-AI-Hub/IDA-MCP",
-"bilieebiliee1-design/SOMCP",
 "sjkim1127/Reversecore_MCP",
-"OwenPawl/cerberus-re-skill",
+"bilieebiliee1-design/SOMCP",
+"OwenPawling/cerberus-re-skill",
 "banteg/bn",
 "dariushoule/x64dbg-skills",
 "biniamf/ai-reverse-engineering",
@@ -53,8 +53,8 @@
 "WPeace-HcH/WPeGPT-Analyzer",
 "TsingShui/ida-agent-bridge",
 "fdrechsler/mcp-server-idapro",
-"themixednuts/GhidraMCP",
 "president-xd/revula",
+"themixednuts/GhidraMCP",
 "sgInnora/sentinel-reverse",
 "elliottophellia/Ryuumonbuchi",
 "icloudza/algokiller-plugin",
@@ -93,7 +93,6 @@
 "s4dp4nd4/frida-c2-mcp",
 "samanL33T/jadx-xvision-plugin",
 "vmoranv/jshookmcp",
-"WhiteNightShadow/wx-mp-mcp",
 "wuji66dde/jshook-skill",
 "amd2g2zz/kunglao-agent",
 "zhaoxuya520/reverse-skill",
@@ -121,6 +120,8 @@
 "zhuyansen/awesome-codex-ppt-skills"
 ],
 "dropped": [
-["2026-11-15","Mo271-del/BloxAgent-Studio-Bridge"]
+["2026-11-15","Mo271-del/BloxAgent-Studio-Bridge"],
+["2026-12-28","OwenPawl/cerberus-re-skill"],
+["2026-12-28","WhiteNightShadow/wx-mp-mcp"]
 ]
 }

@@ -1,5 +1,5 @@
 {
-"meta": {"description":"This is a repo with links to everything you'd ever want to learn about data engineering","defaultBranch":"main","topics":["apachespark","awesome","bigdata","data","dataengineering","sql"],"readmeSha":"2151276b4fb9c336a49b488932fb64e8a4b950d6"},
+"meta": {"description":"This is a repo with links to everything you'd ever want to learn about data engineering","defaultBranch":"main","topics":["apachespark","awesome","bigdata","data","dataengineering","sql"],"readmeSha":"f9523f94062b43840adb002080fd4ab88c75321f"},
 "members": [
 "apache/hamilton",
 "MigoXLab/dingo",

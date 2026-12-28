@@ -1,5 +1,5 @@
 {
-"meta": {"description":"🚨 Collection of Prometheus alerting rules","defaultBranch":"master","topics":["prometheus","alertmanager","alert","rule","collection","awesome","monitoring","alerting","query","promql"],"readmeSha":"009bbdf7acdd60aedffcdbfa01149412992e1367"},
+"meta": {"description":"🚨 Collection of Prometheus alerting rules","defaultBranch":"master","topics":["prometheus","alertmanager","alert","rule","collection","awesome","monitoring","alerting","query","promql"],"readmeSha":"945e381851caceceb55338e612b40decac4648d4"},
 "members": [
 "samber/awesome-ai-native",
 "samber/awesome-olap",

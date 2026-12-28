@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of JUCE modules, templates, plugins, oh my!","defaultBranch":"main","topics":["awesome-list","juce","juce-framework"],"readmeSha":"d7e6c05fa8422dabf1c07e41902656c7bf74b65e"},
+"meta": {"description":"A curated list of JUCE modules, templates, plugins, oh my!","defaultBranch":"main","topics":["awesome-list","juce","juce-framework"],"readmeSha":"94d78228a0cba14839d1321c04323856d4f52f72"},
 "members": [
 "FigBug/Gin",
 "Chowdhury-DSP/chowdsp_utils",
@@ -252,8 +252,8 @@
 "tomduncalf/WebUISynth",
 "DBraun/TD-JUCE",
 "MTG/freesound-juce",
-"nikeocom/qt_with_juce_example",
 "atsushieno/aap-juce",
+"nikeocom/qt_with_juce_example",
 "COx2/juce_meets_link",
 "ffont/FreesoundSimpleSampler",
 "lvtk/jlv2",

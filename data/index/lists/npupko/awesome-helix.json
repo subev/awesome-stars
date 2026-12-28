@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome Helix editor resources, plugins, themes, and tools.","defaultBranch":"main","topics":["awesome","awesome-list","helix","helix-editor","lists","resources","text-editor"],"readmeSha":"878de393d4962f8c2345544d29efe6f8bf37baec"},
+"meta": {"description":"A curated list of awesome Helix editor resources, plugins, themes, and tools.","defaultBranch":"main","topics":["awesome","awesome-list","helix","helix-editor","lists","resources","text-editor"],"readmeSha":"bade9ca824e596f77c44ecbe0ec5e11c9e96cab8"},
 "members": [
 "helix-editor/helix",
 "Vyrnexis/codesnap.hx",
@@ -37,6 +37,7 @@
 "Xerxes-2/wakatime.hx",
 "notnmeyer/zen-mode.hx",
 "wolf/alabaster-for-helix",
+"iwe-org/iwe",
 "Ra77a3l3-jar/nhx",
 "Yazelix/nova"
 ]

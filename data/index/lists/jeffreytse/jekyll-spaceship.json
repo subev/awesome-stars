@@ -1,8 +1,9 @@
 {
-"meta": {"description":"🚀 A Jekyll plugin to provide powerful supports for table, mathjax, plantuml, mermaid, emoji, video, audio, youtube, vimeo, dailymotion, soundcloud, spotify, etc.","defaultBranch":"master","topics":["jekyll","latex","plantuml","mathjax","emoji","video","markdown","polyfill","awesome","jekyll-plugin"],"readmeSha":"a2255b87f8258d5f155383a802a6edf0d2cc167c"},
+"meta": {"description":"🚀 A Jekyll plugin to provide powerful supports for table, mathjax, plantuml, mermaid, emoji, video, audio, youtube, vimeo, dailymotion, soundcloud, spotify, etc.","defaultBranch":"develop","topics":["jekyll","latex","plantuml","mathjax","emoji","video","markdown","polyfill","awesome","jekyll-plugin"],"readmeSha":"a30071c44f20580b62cbfa5a020dc71008ec06d0"},
 "members": [
 "jeffreytse/jekyll-deploy-action",
 "jeffreytse/jekyll-jeffreytse-blog",
+"mermaid-js/mermaid-cli",
 "github/gemoji",
 "jekyll/jekyll",
 "redbug312/markdown-it-multimd-table",

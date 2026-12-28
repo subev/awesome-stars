@@ -1,6 +1,7 @@
 {
-"meta": {"description":"The curated hub for migrating to Rust and eliminating memory-safety vulnerabilities: AI-assisted rewrites, C2Rust case studies, production adoptions at scale, interop tooling, and the evidence behind it. Originally based on malisper/awesome-ai-rust-rewrites (CC0).","defaultBranch":"main","topics":["awesome","awesome-list","c2rust","memory-safety","migration","rust","security","code-migration","rewrite-in-rust","rust-lang"],"readmeSha":"bd0e8dcd1220f6864450ad3f80d97426f5733d18"},
+"meta": {"description":"The curated hub for migrating to Rust and eliminating memory-safety vulnerabilities: AI-assisted rewrites, C2Rust case studies, production adoptions at scale, interop tooling, and the evidence behind it. Originally based on malisper/awesome-ai-rust-rewrites (CC0).","defaultBranch":"main","topics":["awesome","awesome-list","c2rust","memory-safety","migration","rust","security","code-migration","rewrite-in-rust","rust-lang"],"readmeSha":"a173c47d3ce9c1ba9f1be6ce60153112972b1782"},
 "members": [
+"systemd/systemd",
 "oven-sh/bun",
 "gitbutlerapp/grit",
 "pnpm/pacquet",
@@ -18,6 +19,7 @@
 "tursodatabase/turso",
 "signalapp/libsignal",
 "openai/codex",
+"anomalyco/opencode",
 "astral-sh/ty",
 "astral-sh/uv",
 "astral-sh/ruff",
@@ -25,6 +27,7 @@
 "parcel-bundler/lightningcss",
 "carthage-software/mago",
 "carthage-software/php-toolchain-benchmarks",
+"rui314/mold",
 "moonrepo/proto",
 "immunant/c2rust",
 "jameysharp/corrode",

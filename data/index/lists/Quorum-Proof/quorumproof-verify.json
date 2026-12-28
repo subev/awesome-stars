@@ -1,0 +1,6 @@
+{
+"meta": {"description":"Offline SHA-256/Ed25519 release evidence verifier (stdlib SHA-256, optional cryptography extra for Ed25519) and .NET vs SQL rounding CLI, paired with free MCP at quorumproof.com/mcp.","defaultBranch":"main","topics":["bankers-rounding","business-central","deterministic-testing","dynamics-gp","ed25519","erp-migration","payroll-audit","release-verification","sha256","sql-server"],"readmeSha":"fd400bfdf151488ac8e88d8f9bc3c65bdbeb1c93"},
+"members": [
+
+]
+}

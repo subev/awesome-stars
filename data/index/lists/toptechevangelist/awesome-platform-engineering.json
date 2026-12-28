@@ -1,5 +1,5 @@
 {
-"meta": {"description":"An awesome list of Platform Engineering 平台工程列表","defaultBranch":"main","topics":["awesome-list","engineering","platform","pe","platform-engineering","idp","dx","internal-developer-platform","cicd","developer-experience"],"readmeSha":"7b55ec1a89518f0402d7191671ff4b68322136c9"},
+"meta": {"description":"An awesome list of Platform Engineering 平台工程列表","defaultBranch":"main","topics":["awesome-list","engineering","platform","pe","platform-engineering","idp","dx","internal-developer-platform","cicd","developer-experience"],"readmeSha":"284c2e9f1a35dd63c951c84802ae7bb81ffcbece"},
 "members": [
 "PECommunity/platform-engineering-glossary",
 "syntasso/kratix",
@@ -10,6 +10,12 @@
 "cloud-in-a-bottle/cloud-in-a-bottle",
 "salemalem/npmscan-mcp-plugin",
 "reliant-labs/forge",
+"iLLeniumStudios/protem",
+"aai-labs/agent-barn",
+"ammar-hassoun/envmap",
+"optimiware/kodema",
+"efekaya-devops/crossplane-doctor",
+"efekaya-devops/openchoreo-starter-kit",
 "salaboy/platforms-on-k8s",
 "mchittineni/ultimate-platform-engineering-guide"
 ]

@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated dataset of global electrical grid maps, datasets and resources.","defaultBranch":"main","topics":["electrical-grid","gridmap","openstreetmap","powergrid","awesome","renewable-energy"],"readmeSha":"1006d66ab5b35ceaaa20dc4dfa839617f17de1b9"},
+"meta": {"description":"A curated dataset of global electrical grid maps, datasets and resources.","defaultBranch":"main","topics":["electrical-grid","gridmap","openstreetmap","powergrid","awesome","renewable-energy"],"readmeSha":"445dba55b184cc09b10630977977a068e3c3d6b7"},
 "members": [
 "openinframap/openinframap",
 "carderne/gridfinder",

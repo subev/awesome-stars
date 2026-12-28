@@ -1,8 +1,8 @@
 {
-"meta": {"description":"🐵 A curated list of awesome Blender add-ons, 3D assets, tutorials, and AI/MCP tools — with a web app & MCP server.","defaultBranch":"master","topics":["blender","awesome","awesome-list","blender-addon","3d","3d-models","blender-extension","blender3d","gamedev","blender-scripts"],"readmeSha":"ea5b9c557a5b2dab70fbfcd6e814d819b1f9662c"},
+"meta": {"description":"🐵 A curated list of awesome Blender add-ons, 3D assets, tutorials, and AI/MCP tools — with a web app & MCP server.","defaultBranch":"master","topics":["blender","awesome","awesome-list","blender-addon","3d","3d-models","blender-extension","blender3d","gamedev","blender-scripts"],"readmeSha":"40577910876cdc5a8abc96b25878071a624e18e1"},
 "members": [
 "mifsopo1/MifBlender",
-"codepawl/foil",
+"alphadl/mesh-repair-mcp",
 "maxivz/interactivetoolsblender",
 "Dangry98/PolyQuilt-for-Blender-4.0",
 "perarnia/fSpy-Blender",
@@ -157,6 +157,7 @@
 "TripoGrowthLab/awesome-astra-prompts",
 "BeatAPI/awesome-3d-prompts",
 "nasa/NASA-3D-Resources",
+"mintdotgg/mint-blender-addon",
 "mintdotgg/free-3d-models",
 "jvm-graphics-labs/awesome-3d-meshes",
 "kevintngo/handcraft",
@@ -185,6 +186,7 @@
 "cnr-isti-vclab/meshlab",
 "CloudCompare/CloudCompare",
 "wjakob/instant-meshes",
+"codepawl/foil",
 "guillaumechereau/goxel",
 "perarnia/fSpy",
 "allusion-app/Allusion",

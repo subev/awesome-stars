@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of reproducible research case studies, projects, tutorials, and media","defaultBranch":"master","topics":["awesome-list","awesome","reproducibility","reproducible-research","reproducible-science","reproducible-analysis","reproducible-workflows"],"readmeSha":"1f13cc1afe5e308851bc1f482a39115eab05e9c6"},
+"meta": {"description":"A curated list of reproducible research case studies, projects, tutorials, and media","defaultBranch":"master","topics":["awesome-list","awesome","reproducibility","reproducible-research","reproducible-science","reproducible-analysis","reproducible-workflows"],"readmeSha":"9380d3a8ca55e1e3775141c6f4ed8d87d4550575"},
 "members": [
 "sindresorhus/awesome",
 "krassowski/multi-omics-state-of-the-field",
@@ -24,6 +24,10 @@
 "luizfnsilva/closure_drift",
 "hayagrivai-labs/sciproof",
 "bharatsikka/hermeval",
+"temple-compute/horus-runtime",
+"ztxtech/ztxexp",
+"Ziqi/truthlens-openaudit",
+"darg-labs/graith",
 "JimmyXtesla/BILN",
 "lennart-rth/server-spy",
 "Continuum-AI-Corp/OrcaReplay",
@@ -35,6 +39,7 @@
 "heidihelena/citevahti",
 "RetrogradeLabs/lune-mcp-server",
 "SomnaiseResearch/sixsentences",
+"mgao6767/dvn",
 "falsify-dev/falsify",
 "extremal-values-registry/supremum",
 "jupyter/jupyter",

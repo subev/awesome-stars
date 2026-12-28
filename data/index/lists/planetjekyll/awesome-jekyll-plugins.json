@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A collection of awesome Jekyll plugins (gems, scripts, pasties, etc.)","defaultBranch":"master","topics":[],"readmeSha":"5be4496b742da1e37e3c7bcad8edb27062210566"},
+"meta": {"description":"A collection of awesome Jekyll plugins (gems, scripts, pasties, etc.)","defaultBranch":"master","topics":[],"readmeSha":"39642254b7d43ec56f70771e75d64f0453b0dab0"},
 "members": [
 "planetjekyll/awesome-jekyll",
 "planetjekyll/awesome-jekyll-themes",
@@ -17,7 +17,7 @@
 "prometheus-ev/jekyll-localization",
 "algolia/jekyll-algolia",
 "omc/searchyll",
-"phothinmg/jekykll-pagefind",
+"phothinmg/jekyll-pagefind",
 "jekyll/jekyll-feed",
 "feedreader/planet.rb",
 "JuanVqz/jekyll-devto",
@@ -108,6 +108,8 @@
 "jchance/jekyll-callout",
 "jchance/jekyll-timeline",
 "jchance/jekyll-color-copy-tag",
+"plandalf/jekyll-plandalf",
+"smart-sites/jekyll-grades-reviews",
 "skatkov/jekyll-news-sitemap",
 "jekyll/jekyll-seo-tag",
 "jekyll/jekyll-sitemap",
@@ -121,9 +123,10 @@
 "abhinavs/jekyll-llms-output",
 "abhinavs/jekyll-markdown-output",
 "hendrikschneider/jekyll-analytics",
+"Privatus-Analytics/jekyll",
 "FastComments/fastcomments-jekyll",
 "jchance/jekyll-webmentions-static",
-"webmilmind1/jekyll-deskcrew",
+"deskcrew-io/jekyll-deskcrew",
 "yihangho/emoji-for-jekyll",
 "ivantsepp/jekyll-autolink_email",
 "ivantsepp/jekyll-git_metadata",
@@ -135,6 +138,7 @@
 "jekyll/jekyll-compose",
 "JustinAiken/jekyll-gitlab-letsencrypt",
 "jekyll/jekyll-import",
+"gjtorikian/jekyll-last-modified-at",
 "ai-domain-data/jekyll-ai-domain-data",
 "jekyll/github-metadata",
 "jeffreytse/jekyll-spaceship",
@@ -174,6 +178,8 @@
 "gemfarmer/jekyll-debug"
 ],
 "dropped": [
-["2026-11-29","bagandev/jekykll-pagefind"]
+["2026-11-29","bagandev/jekykll-pagefind"],
+["2026-12-28","phothinmg/jekykll-pagefind"],
+["2026-12-28","webmilmind1/jekyll-deskcrew"]
 ]
 }

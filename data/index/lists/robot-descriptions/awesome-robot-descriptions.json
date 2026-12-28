@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome robot descriptions (URDF, MJCF)","defaultBranch":"main","topics":["awesome","awesome-list","urdf-descriptions","urdf-models","biped","humanoid","quadruped","robot","urdf","legged-robots"],"readmeSha":"5e7f8a2226cb11e687de70745bce54725c382e16"},
+"meta": {"description":"A curated list of awesome robot descriptions (URDF, MJCF)","defaultBranch":"main","topics":["awesome","awesome-list","urdf-descriptions","urdf-models","biped","humanoid","quadruped","robot","urdf","legged-robots"],"readmeSha":"4ea6d24a463753ef2d118c2b300b57fd68dc098d"},
 "members": [
 "ianathompson/eDO_description",
 "google-deepmind/mujoco_menagerie",
@@ -22,7 +22,7 @@
 "flexivrobotics/flexiv_description",
 "RethinkRobotics/sawyer_robot",
 "TheRobotStudio/SO-ARM100",
-"roboninecom/SO-ARM-102",
+"roboninecom/SO-ARM102",
 "ros-industrial/universal_robot",
 "Interbotix/interbotix_ros_manipulators",
 "unitreerobotics/unitree_ros",
@@ -54,7 +54,7 @@
 "ros-industrial-attic/robotiq",
 "SCHUNK-SE-Co-KG/schunk_description",
 "SCHUNK-SE-Co-KG/schunk_svh_ros_driver",
-"roboninecom/SO-ARM100-101-Parallel-Gripper",
+"roboninecom/SO-ARM100-101-102-Parallel-Gripper",
 "AgibotTech/agibot_x1_train",
 "openai/roboschool",
 "HybridRobotics/berkeley_humanoid_description",
@@ -89,7 +89,7 @@
 "jrl-umi3218/pepper_description",
 "ankurhanda/robot-assets",
 "PR2/pr2_common",
-"userguide-galaxea/URDF",
+"userguide-galaxea/robot_descriptions",
 "RobotnikAutomation/robotnik_description",
 "aubrune/reachy_description",
 "uynitsuj/rby1_description",
@@ -117,6 +117,9 @@
 ],
 "dropped": [
 ["2026-09-12","TetherIA/aero-hand-open"],
-["2026-09-12","bxirobotics/robot_models"]
+["2026-09-12","bxirobotics/robot_models"],
+["2026-12-28","roboninecom/SO-ARM-102"],
+["2026-12-28","roboninecom/SO-ARM100-101-Parallel-Gripper"],
+["2026-12-28","userguide-galaxea/URDF"]
 ]
 }

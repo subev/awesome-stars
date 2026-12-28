@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome things related to Pion","defaultBranch":"main","topics":["pion","webrtc","golang","rtc","go"],"readmeSha":"cce800ed779e5b4c4b4920ea2e2983e5708e6f91"},
+"meta": {"description":"A curated list of awesome things related to Pion","defaultBranch":"main","topics":["pion","webrtc","golang","rtc","go"],"readmeSha":"97200906a9feea6d51aeffde8ac6817864912067"},
 "members": [
 "pion/webrtc",
 "pion/example-webrtc-applications",
@@ -39,6 +39,7 @@
 "pion/rtwatch",
 "pion/webrtc-voicemail",
 "porjo/babelcast",
+"rstreamlabs/rstream-examples",
 "screego/server",
 "sipeed/NanoKVM",
 "sipeed/picoclaw",

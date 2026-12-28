@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Curated list of KeePass-related projects","defaultBranch":"main","topics":["keepass","awesome","awesome-list","keepass-related","keepassx","keepassxc","keepasshttp","keepass-database","keepass-plugin","keepass2android"],"readmeSha":"60708a4911e2fc162699f9658f3799422bb3f895"},
+"meta": {"description":"Curated list of KeePass-related projects","defaultBranch":"main","topics":["keepass","awesome","awesome-list","keepass-related","keepassx","keepassxc","keepasshttp","keepass-database","keepass-plugin","keepass2android"],"readmeSha":"2e835b8f3f7b24433012b4367f263c490ff1c98b"},
 "members": [
 "dlech/KeePass2.x",
 "keepassxreboot/keepassxc",
@@ -54,6 +54,7 @@
 "PhilippC/keepass2android",
 "bpellin/keepassdroid",
 "Kunzisoft/KeePassDX",
+"Al3x1n0/KeePassGo",
 "sorz/TinyKeePass",
 "aivanovski/keepassvault",
 "OneKashLabs/KashPass",
@@ -69,7 +70,7 @@
 "belaviyo/keepass-macpass-helper",
 "keeform/keeform",
 "erichgoldman/add-url-to-window-title",
-"subdavis/Tusk",
+"brandonadavis/Tusk",
 "KeePassFerry/KeePassFerry",
 "ususdei/qute-keepassxc",
 "DannyGB/KeePassTouch",
@@ -436,6 +437,7 @@
 ["2026-12-07","pfn/passifox"],
 ["2026-12-07","gkardava/WinPass"],
 ["2026-12-14","gynet/keewebx"],
-["2026-12-14","CennoxX/KeePass_plugins"]
+["2026-12-14","CennoxX/KeePass_plugins"],
+["2026-12-28","subdavis/Tusk"]
 ]
 }

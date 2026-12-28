@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list on AI token economics: what tokens cost, where they get wasted, and how to cut the bill. Tools, benchmarks, papers, and copy-paste configs for the token economy of LLMs and coding agents.","defaultBranch":"main","topics":["agentic-coding","ai","awesome","awesome-list","claude-code","cost-optimization","llm","token-economics","tokenomics","ai-agents"],"readmeSha":"acad4767486bdc3ba614e1e185ceff9c73759788"},
+"meta": {"description":"A curated list on AI token economics: what tokens cost, where they get wasted, and how to cut the bill. Tools, benchmarks, papers, and copy-paste configs for the token economy of LLMs and coding agents.","defaultBranch":"main","topics":["agentic-coding","ai","awesome","awesome-list","claude-code","cost-optimization","llm","token-economics","tokenomics","ai-agents"],"readmeSha":"7dda2f5c8eb3ad6abf62f1300bd132ede4a3a650"},
 "members": [
 "antiburn/antiburn",
 "ccusage/ccusage",
@@ -14,6 +14,7 @@
 "robinebers/openusage",
 "comet-ml/opik",
 "xiufengsun/TokenTracker",
+"benthompsondev/usageloop",
 "eunomia-bpf/agentsight",
 "traceloop/openllmetry",
 "open-telemetry/semantic-conventions-genai",
@@ -43,8 +44,10 @@
 "anthropics/claude-code",
 "maximhq/bifrost",
 "higress-group/higress",
+"logicplanes/kaeso",
 "BerriAI/litellm",
 "QuantumNous/new-api",
+"zhexusun10/pi-trim",
 "lucasrosati/claude-code-memory-setup",
 "thedotmack/claude-mem",
 "ClickHouse/loom",
@@ -52,6 +55,7 @@
 "langchain-ai/langmem",
 "letta-ai/letta-code",
 "mem0ai/mem0",
+"mirabase/mirabase",
 "supermemoryai/supermemory",
 "crewAIInc/crewAI",
 "langchain-ai/langchain",

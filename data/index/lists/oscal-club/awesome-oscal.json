@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A list of tools, blog posts, and other resources that further the use and adoption of OSCAL standards.","defaultBranch":"main","topics":[],"readmeSha":"f8b9247f6fe3a2fd6bd8ab5193d11114dbf2b14c"},
+"meta": {"description":"A list of tools, blog posts, and other resources that further the use and adoption of OSCAL standards.","defaultBranch":"main","topics":[],"readmeSha":"f95249913d6a310234267374040168a6af007a9b"},
 "members": [
 "sindresorhus/awesome",
 "CISecurity/CISControls_OSCAL",
@@ -9,7 +9,9 @@
 "GovTechSG/tech-standards",
 "RedHatProductSecurity/oscal-component-definitions",
 "RedHatProductSecurity/oscal-profiles",
+"Mihirajmera/agent-access-review",
 "Agh42/oscal4neo4j",
+"Mihirajmera/aws-compliance-as-code",
 "brian-ruf/OSCAL-GUI",
 "CivicActions/compliance-io",
 "CivicActions/ssp-toolkit",
@@ -28,6 +30,7 @@
 "oscal-compass/compliance-trestle",
 "oscal-compass/compliance-to-policy",
 "JJediny/oscal-static-site-playground",
+"Mihirajmera/llm-redteam-evidence",
 "metanorma/coradoc-oscal",
 "lutaml/oscal",
 "mitre/inspec-oscal",
@@ -48,7 +51,6 @@
 "SHRGroup/oscal-cli",
 "Venturalitica/venturalitica-sdk",
 "wendellpiez/XMLjellysandwich",
-"Mihirajmera/agent-access-review",
 "antonbabenko/awesome-terraform-compliance",
 "bradh/ism-oscal",
 "badenh/nzism-oscal",

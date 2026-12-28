@@ -1,0 +1,6 @@
+{
+"meta": {"description":"Pluggable data replication with checkpointing, batching, and integrity events","defaultBranch":"main","topics":["change-data-capture","data","data-collection","data-integration","data-pipeline","data-replication","elt","etl","golang","apache-arrow"],"readmeSha":"ae88479b431ec75013f9096d9c77586088fae2c0"},
+"members": [
+
+]
+}

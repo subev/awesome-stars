@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of Nintendo 64 development resources including toolchains, documentation, emulators, example code, and more","defaultBranch":"main","topics":["awesome","documentation","nintendo","nintendo-64","resources","tools","awesome-list","cartridge","assembler","gamedev"],"readmeSha":"796cf363e4d68eecdcadd5fedf6903d468efe44c"},
+"meta": {"description":"A curated list of Nintendo 64 development resources including toolchains, documentation, emulators, example code, and more","defaultBranch":"main","topics":["awesome","documentation","nintendo","nintendo-64","resources","tools","awesome-list","cartridge","assembler","gamedev"],"readmeSha":"08672c6d92acdb64ca8f5e66824d6521228305da"},
 "members": [
 "LuigiBlood/64dd",
 "ChrisPVille/64dd-schematics",
@@ -136,7 +136,7 @@
 "mariopartyrd/marioparty3",
 "DellM-79/MarioTennisN64",
 "Drahsid/mischief-makers",
-"klorfmorf/mnsg",
+"klorfmorf/momoyama",
 "farisawan-2000/evangelion",
 "Ryan-Myers/onegaimonsters",
 "pmret/papermario",
@@ -145,6 +145,7 @@
 "pret/pokestadium",
 "pret/pokestadiumgs",
 "Rainchus/Quest64-Decomp",
+"PandaPandel/Resident-Evil-2-N64-Decomp",
 "RocketRet/Rocket-Robot-On-Wheels",
 "Jhynjhiruu/sharkwire",
 "Rainchus/ShadowGate64",
@@ -184,6 +185,7 @@
 "Decompollaborate/rabbitizer",
 "Decompollaborate/spimdisasm",
 "blueberry077/y64_linker",
+"N64Recomp/N64Recomp",
 "PeterLemon/N64",
 "fraser125/N64-ASM-Tutorial",
 "is06/n64-assembly",
@@ -257,6 +259,7 @@
 ["2026-11-08","xoorath/xo-tt64"],
 ["2026-11-08","pseudophpt/pseultra"],
 ["2026-12-21","anacierdem/libdragon-docker"],
-["2026-12-21","DragonMinded/libdragon"]
+["2026-12-21","DragonMinded/libdragon"],
+["2026-12-28","klorfmorf/mnsg"]
 ]
 }

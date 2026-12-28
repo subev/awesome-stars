@@ -1,5 +1,5 @@
 {
-"meta": {"description":"","defaultBranch":"master","topics":[],"readmeSha":"0b1c7316f306a732596b200a59803d077818100b"},
+"meta": {"description":"","defaultBranch":"master","topics":[],"readmeSha":"47e89883c852615cb7e65b48c6c799a47ef0bb63"},
 "members": [
 "arcboxlabs/expo-libghostty",
 "jiahaog/flutter_ghostty",
@@ -11,6 +11,7 @@
 "remorses/ghostty-opentui",
 "briannadoubt/GhosttyKit",
 "mitchellh/go-libghostty",
+"mfat/gtkghostty",
 "Uzaaft/libghostty-cpp",
 "elias8/libghostty",
 "mizchi/libghostty-mbt",

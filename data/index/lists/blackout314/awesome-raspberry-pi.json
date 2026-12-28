@@ -1,5 +1,5 @@
 {
-"meta": {"description":"curated list of projects with raspberry pi","defaultBranch":"master","topics":["raspberry-pi","3d-printing","kubernetes","cluster","energy"],"readmeSha":"8e47d62e7cc5be93259e803fca49b3f1be3a0c8b"},
+"meta": {"description":"curated list of projects with raspberry pi","defaultBranch":"master","topics":["raspberry-pi","3d-printing","kubernetes","cluster","energy"],"readmeSha":"85523300405f948f5ea1edb9d04185b7aca1e869"},
 "members": [
 "LorenzoRogai/RaspberryRemoteControl",
 "gajjartejas/PiGo",
@@ -46,11 +46,14 @@
 "simonmonk/raspberrypi_cookbook",
 "GeiserX/PiSpot-Show",
 "ierolsen/coffee-edition-kit",
+"Guciolek/DropLight",
+"estcarisimo/smoking-pi",
 "solidping/solidping",
 "VoltrusID/voltrus-scada",
 "haiwen/seafile-rpi",
 "RorschachUK/meArmPi",
 "willoc2023/rasrobot-tb6612fng-4wd",
+"abdumutalipabay0/itwalks",
 "motioneye-project/motioneyeos",
 "pageauc/pi-timolo",
 "af001/pi-detector",
@@ -79,6 +82,8 @@
 "initialstate/pi-process-dashboard",
 "WiringPi/WiringPi",
 "jizzzzz/PiRemote",
+"oscarlosu-lab/USBAnywhere",
+"Iman/caspian",
 "GeiserX/PiSpot-Watch",
 "Manoj-nathwani/raspberry-pi-timelapse-camera"
 ],

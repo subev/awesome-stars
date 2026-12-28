@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A collaborative list of awesome Zig libraries and resources. ","defaultBranch":"main","topics":["zig","ziglang","bun","mach","andrew-kelley","awesome-list","zig-lib","zig-library","zig-package","awesome"],"readmeSha":"8e1617021bd70ef36b62cd9cccaeaab5e7138e19"},
+"meta": {"description":"A collaborative list of awesome Zig libraries and resources. ","defaultBranch":"main","topics":["zig","ziglang","bun","mach","andrew-kelley","awesome-list","zig-lib","zig-library","zig-package","awesome"],"readmeSha":"75c577da701acef05003b3fe7972ed80a0b9b8bb"},
 "members": [
 "Zigistry/Zigistry",
 "jinzhongjia/znvim",
@@ -265,6 +265,7 @@
 "omdxp/chip8",
 "tw4452852/zbpf",
 "navidys/oci-spec-zig",
+"navidys/thorcon",
 "Nyarum/zigtgshka",
 "sleep3r/mtproto.zig",
 "Vexu/routez",
@@ -304,6 +305,7 @@
 "lightpanda-io/browser",
 "zigzap/zap",
 "karlseguin/websocket.zig",
+"jiacai2050/lighting",
 "nikneym/ws",
 "kivikakk/htmlentities.zig",
 "shritesh/zigfmt-web",
@@ -382,6 +384,7 @@
 "im-ng/cassandra.zig",
 "im-ng/mongodb.zig",
 "im-ng/mysql.zig",
+"companyjupiter/zig-orm",
 "kooparse/zalgebra",
 "ziglibs/zlm",
 "omaraaa/VecFns",
@@ -534,6 +537,7 @@
 "Avokadoen/ecez",
 "Avokadoen/ecez_vulkan",
 "deckarep/CosmicInvaders",
+"raylib-zig/raylib-zig",
 "orhun/linuxwave",
 "hexops-graveyard/mach-sysaudio",
 "Hejsil/zig-midi",

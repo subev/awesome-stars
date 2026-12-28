@@ -1,5 +1,5 @@
 {
-"meta": {"description":"This repo contains a curative list of scene change detection(SCD), including papers, videos, codes, and related websites.","defaultBranch":"main","topics":["awesome","change-detection","scene-change-detection"],"readmeSha":"f72e46a3b32d5b0d1bd77aadda691c68eb7cde4e"},
+"meta": {"description":"This repo contains a curative list of scene change detection(SCD), including papers, videos, codes, and related websites.","defaultBranch":"main","topics":["awesome","change-detection","scene-change-detection"],"readmeSha":"6c3cbafe6841df6600c8b32642e57bdc879a92fe"},
 "members": [
 "wenhwu/awesome-remote-sensing-change-detection",
 "chickenbestlover/awesome-scene-change-detections",
@@ -21,7 +21,6 @@
 "C-NeRF/C-NeRF",
 "ChadLin9596/Robust-Scene-Change-Detection",
 "520xyxyzq/3DGS-CD",
-"Timalph/EMPLACE",
 "kyusik-cho/ZSSCD",
 "ZilingLiu/GeoSCD",
 "hm123450/ChangingGroundingBenchmark",
@@ -49,6 +48,7 @@
 ],
 "dropped": [
 ["2026-09-26","ai4ce/LangSCD"],
-["2026-09-26","HaitianWang/IEEE-Sensor-Journal-Changing-Detection"]
+["2026-09-26","HaitianWang/IEEE-Sensor-Journal-Changing-Detection"],
+["2026-12-28","Timalph/EMPLACE"]
 ]
 }

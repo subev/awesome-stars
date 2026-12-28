@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Community-curated MCP server index with project profiles, install-config previews, and a public API. Maintained by TensorBlock.","defaultBranch":"main","topics":["anthropic","awesome","genai","mcp","mcp-server","mcp-server-discovery","mcp-servers","model-context-protocol"],"readmeSha":"b8d8a524fdd41f71f4ea98aaa7ac9ac83152047d"},
+"meta": {"description":"Community-curated MCP server index with project profiles, install-config previews, and a public API. Maintained by TensorBlock.","defaultBranch":"main","topics":["anthropic","awesome","genai","mcp","mcp-server","mcp-server-discovery","mcp-servers","model-context-protocol"],"readmeSha":"42131bd87f09557d6cc4e51e68c2b0ea18951490"},
 "members": [
 "TensorBlock/lagrange-plugins"
 ],

@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome LLM agents frameworks.","defaultBranch":"main","topics":["agents","langchain","llm"],"readmeSha":"266dd6dbe291a253004aba05b37be130d6229ba9"},
+"meta": {"description":"A curated list of awesome LLM agents frameworks.","defaultBranch":"main","topics":["agents","langchain","llm"],"readmeSha":"54e1a190293f154f40913004056d24ab977a7364"},
 "members": [
 "sindresorhus/awesome",
 "openclaw/openclaw",

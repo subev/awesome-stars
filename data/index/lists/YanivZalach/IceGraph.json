@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Interactive Apache Iceberg debugger for exploring production tables and tracing metadata evolution through AI and real time graph visualization.","defaultBranch":"master","topics":["iceberg","python","python3","spark","spark-connect","spark-sql","visualization","iceberg-visualization","graph","react"],"readmeSha":"10de686246cac38a5029c100d842ee7e9c1e2a33"},
+"meta": {"description":"Interactive Apache Iceberg debugger for exploring production tables and tracing metadata evolution through AI and real time graph visualization.","defaultBranch":"master","topics":["iceberg","python","python3","spark","spark-connect","spark-sql","visualization","iceberg-visualization","graph","react"],"readmeSha":"01aeb82ed890b664c7ef95ced4973f0bae4f965e"},
 "members": [
 "YanivZalach/Docker_Spark_Connect_Iceberg"
 ]

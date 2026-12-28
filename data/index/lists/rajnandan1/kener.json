@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Stunning status pages, batteries included!","defaultBranch":"main","topics":["monitoring","monitoring-tool","nodejs","status-page","sveltekit","observability","statuspage","awesome-list","docker"],"readmeSha":"ff3f83f1c4a76f06886e26b06c8072d1f76dd2b5"},
+"meta": {"description":"Stunning status pages, batteries included!","defaultBranch":"main","topics":["monitoring","monitoring-tool","nodejs","status-page","sveltekit","observability","statuspage","awesome-list","docker"],"readmeSha":"4ec2af9a9bc1e153ece04ebd58b0f651b9d4b9e8"},
 "members": [
 "ivbeg/awesome-status-pages"
 ]
