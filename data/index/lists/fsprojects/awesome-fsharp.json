@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome F# frameworks, libraries, software and resources.","defaultBranch":"main","topics":["awesome","awesome-list","dotnet","fsharp"],"readmeSha":"dc2d8bc3fc2438ef47026851e3be12a0805f9a01"},
+"meta": {"description":"A curated list of awesome F# frameworks, libraries, software and resources.","defaultBranch":"main","topics":["awesome","awesome-list","dotnet","fsharp"],"readmeSha":"a45737051ecab80addb4e305aa96d004aaa0b638"},
 "members": [
 "dotnet/fsharp",
 "fsharp/fslang-suggestions",
@@ -99,6 +99,7 @@
 "bcarruthers/garnet",
 "bryanedds/Nu",
 "kekyo/Epoxy",
+"obselate/goo",
 "fsprojects/FsHttp",
 "haf/Http.fs",
 "cognitedata/oryx",

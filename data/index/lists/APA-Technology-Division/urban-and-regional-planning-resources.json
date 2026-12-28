@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Community list of data & technology resources concerning the built environment and communities. 🏙️🌳🚌🚦🗺️","defaultBranch":"main","topics":["urban-planning","planners","technology","data","resources","awesome","awesome-list","regional-planning","communities","built-environment"],"readmeSha":"045b30e3689118c2673bb42eb07157367d0be899"},
+"meta": {"description":"Community list of data & technology resources concerning the built environment and communities. 🏙️🌳🚌🚦🗺️","defaultBranch":"main","topics":["urban-planning","planners","technology","data","resources","awesome","awesome-list","regional-planning","communities","built-environment"],"readmeSha":"10652ab49014119f9b15fca32ec40ca4f60c4b9e"},
 "members": [
 "sindresorhus/awesome",
 "microsoft/USBuildingFootprints",
@@ -51,12 +51,13 @@
 "MobilityData/gbfs-tools-and-resources",
 "protontypes/open-sustainable-technology",
 "sshuair/awesome-gis",
-"brycejohnston/awesome-agriculture",
+"growingdatafoundation/awesome-agriculture",
 "tmcw/awesome-geojson",
 "ai-collection/ai-collection"
 ],
 "dropped": [
 ["2026-09-25","APA-Technology-Division/urban-and-regional-planning-resources"],
-["2026-10-17","ipeaGIT/r5r"]
+["2026-10-17","ipeaGIT/r5r"],
+["2026-12-28","brycejohnston/awesome-agriculture"]
 ]
 }

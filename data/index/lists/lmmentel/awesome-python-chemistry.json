@@ -1,8 +1,8 @@
 {
-"meta": {"description":"A curated list of Python packages related to chemistry ","defaultBranch":"master","topics":["chemistry","quantum-chemistry","python-chemistry","molecular-dynamics","simulation","computational-chemistry","atomistic-simulations"],"readmeSha":"873f5d832be2b85b1cc3430ed47ff37b279ed0d2"},
+"meta": {"description":"A curated list of Python packages related to chemistry ","defaultBranch":"master","topics":["chemistry","quantum-chemistry","python-chemistry","molecular-dynamics","simulation","computational-chemistry","atomistic-simulations"],"readmeSha":"c2ba93fc3bc664faa3031f48a58623777cb5327a"},
 "members": [
 "sindresorhus/awesome",
-"jvalegre/aqme",
+"TheAlegreGroup/aqme",
 "MolecularAI/aizynthfinder",
 "molshape/ChemFormula",
 "datamol-io/datamol",
@@ -14,7 +14,9 @@
 "janosh/pymatviz",
 "lukasturcani/stk",
 "spectrochempy/spectrochempy",
+"NabKh/XRDKit",
 "drorlab/atom3d",
+"LigandPro/Bento",
 "chainer/chainer-chemistry",
 "chemprop/chemprop",
 "txie-93/cgcnn",
@@ -24,10 +26,11 @@
 "a-r-j/graphein",
 "hackingmaterials/matminer",
 "yangnianzu0515/MoleOOD",
+"LigandPro/Matcha",
 "materialyzeai/megnet",
 "materialyzeai/maml",
 "digital-chemistry-laboratory/morfeus",
-"jvalegre/robert",
+"TheAlegreGroup/robert",
 "atomistic-machine-learning/schnetpack",
 "the-matter-lab/selfies",
 "sustainable-processes/summit",
@@ -35,6 +38,7 @@
 "yoshida-lab/XenonPy",
 "MolecularAI/GraphINVENT",
 "BenevolentAI/guacamol",
+"LigandPro/hedgehog",
 "molecularsets/moses",
 "choderalab/perses",
 "alchemistry/alchemlyb",
@@ -91,5 +95,9 @@
 "benb111/awesome-small-molecule-ml",
 "Thinklab-SJTU/awesome-molecular-docking",
 "AstraZeneca/awesome-drug-pair-scoring"
+],
+"dropped": [
+["2026-12-28","jvalegre/aqme"],
+["2026-12-28","jvalegre/robert"]
 ]
 }

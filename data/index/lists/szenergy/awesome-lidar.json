@@ -1,5 +1,5 @@
 {
-"meta": {"description":"😎 Awesome LIDAR list. The list includes LIDAR manufacturers, datasets, point cloud-processing algorithms, point cloud frameworks and simulators.","defaultBranch":"main","topics":["awesome-list","awesome","lidar","pointcloud","point-cloud","3d-lidar","3d","autonomous-driving","obstacle-detection","slam"],"readmeSha":"b85f09993633dc9cd971fd4877c4875c2534a983"},
+"meta": {"description":"😎 Awesome LIDAR list. The list includes LIDAR manufacturers, datasets, point cloud-processing algorithms, point cloud frameworks and simulators.","defaultBranch":"main","topics":["awesome-list","awesome","lidar","pointcloud","point-cloud","3d-lidar","3d","autonomous-driving","obstacle-detection","slam"],"readmeSha":"441d504deb015df1999e1be2db90619f7894b1b3"},
 "members": [
 "ros-drivers/velodyne",
 "valgur/velodyne_decoder",

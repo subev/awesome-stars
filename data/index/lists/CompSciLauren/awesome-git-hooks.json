@@ -1,11 +1,13 @@
 {
-"meta": {"description":":anchor: A curated list of awesome git hooks","defaultBranch":"master","topics":["git","hooks","automation","bash","script","awesome-list","awesome"],"readmeSha":"114f90f3591a51e61121cb6a1d51de30201c33b8"},
+"meta": {"description":":anchor: A curated list of awesome git hooks","defaultBranch":"master","topics":["git","hooks","automation","bash","script","awesome-list","awesome"],"readmeSha":"9aa4c58309f8f1143fa214e9665ebd4e15bd4aac"},
 "members": [
 "CompSciLauren/awesome-git-hooks",
 "typicode/husky",
 "sds/overcommit",
 "rudikershaw/git-build-hook",
 "captainhook-git/captainhook",
-"pre-commit/pre-commit"
+"pre-commit/pre-commit",
+"EzpieCo/GetHooky",
+"hamarshehmhmd/safeclone"
 ]
 }

@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Hands-on cybersecurity labs, vulnerable applications and cyber ranges for practicing offensive and defensive security skills","defaultBranch":"main","topics":["awesome","awesome-list","cybersecurity","infosec","pentesting","security","blue-team","cyber-range","hands-on-labs","vulnerable-applications"],"readmeSha":"3cfecb434a11ef68fa2d89ddf962db07b6f1ddff"},
+"meta": {"description":"Hands-on cybersecurity labs, vulnerable applications and cyber ranges for practicing offensive and defensive security skills","defaultBranch":"main","topics":["awesome","awesome-list","cybersecurity","infosec","pentesting","security","blue-team","cyber-range","hands-on-labs","vulnerable-applications"],"readmeSha":"c0853a6d3d7dac0214e3573c7887597429ee62ba"},
 "members": [
 "psiinon/bodgeit",
 "commixproject/commix-testbed",
@@ -56,6 +56,8 @@
 "joe-shenouda/evtxlens",
 "stuxnet999/MemLabs",
 "splunk/botsv3",
+"joe-shenouda/agent-airlock",
+"ReversecLabs/damn-vulnerable-llm-agent",
 "ashishb/android-security-awesome",
 "apsdehal/awesome-ctf",
 "fabacab/awesome-cybersecurity-blueteam",

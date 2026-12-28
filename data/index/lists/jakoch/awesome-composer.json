@@ -1,5 +1,5 @@
 {
-"meta": {"description":" :sunglasses: A curated awesome list for Composer, Packagist, Satis, Plugins, Scripts, Composer related resources, tutorials.","defaultBranch":"main","topics":["composer-plugin","composer-installers","composer-best-practices","packagist","composer-packages","composer","composer-tutorial","awesome-list","awesome","list"],"readmeSha":"a6005855e92f01db3eac22d09cd1527125d0b702"},
+"meta": {"description":" :sunglasses: A curated awesome list for Composer, Packagist, Satis, Plugins, Scripts, Composer related resources, tutorials.","defaultBranch":"main","topics":["composer-plugin","composer-installers","composer-best-practices","packagist","composer-packages","composer","composer-tutorial","awesome-list","awesome","list"],"readmeSha":"08b23a171826d6de4720457430021a51f276a945"},
 "members": [
 "sindresorhus/awesome",
 "ziadoz/awesome-php",
@@ -65,6 +65,7 @@
 "move-elevator/composer-translation-validator",
 "wazum/composer-fanfare",
 "typisttech/wp-org-closed-plugin",
+"Jean85/pretty-package-versions",
 "igorw/composer-yaml",
 "franzliedke/studio",
 "OctoLinker/OctoLinker",

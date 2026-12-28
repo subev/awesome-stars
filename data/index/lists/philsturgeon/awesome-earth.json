@@ -1,7 +1,8 @@
 {
-"meta": {"description":"\"What can I do about the climate crisis?\" Here are 326 things you can do.","defaultBranch":"main","topics":["carbon-footprint","carbon-emissions","climate-change","climate-crisis","climate-action","awesome","awesome-list","renewable-energy","carbon-reduction","food-waste"],"readmeSha":"2249d9fbe30bc7d85ecc02d2d37b46da9634fd2d"},
+"meta": {"description":"\"What can I do about the climate crisis?\" Here are 326 things you can do.","defaultBranch":"main","topics":["carbon-footprint","carbon-emissions","climate-change","climate-crisis","climate-action","awesome","awesome-list","renewable-energy","carbon-reduction","food-waste"],"readmeSha":"a9e317c10a25fbae5ebe8c365fdd75f24772928e"},
 "members": [
 "protea-earth/carbon_footprint",
-"pogopaule/awesome-sustainability-jobs"
+"pogopaule/awesome-sustainability-jobs",
+"protontypes/open-sustainable-technology"
 ]
 }

@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A directory and analysis of the open source ecosystem in the areas of climate change, sustainable energy, biodiversity and natural resources.  https://docs.getgrist.com/doc/gSscJkc5Rb1Rw45gh1o1Yc","defaultBranch":"main","topics":["sustainability","photovoltaic","energy-consumption","energy","wind-turbine","ocean","renewable-energy","carbon-emissions","awesome","awesome-list"],"readmeSha":"6f2380673d6e1313c67eeab09d93556586dc28c8"},
+"meta": {"description":"A directory and analysis of the open source ecosystem in the areas of climate change, sustainable energy, biodiversity and natural resources.  https://docs.getgrist.com/doc/gSscJkc5Rb1Rw45gh1o1Yc","defaultBranch":"main","topics":["sustainability","photovoltaic","energy-consumption","energy","wind-turbine","ocean","renewable-energy","carbon-emissions","awesome","awesome-list"],"readmeSha":"4060d63aecf28bc1084871a02229e8156c59a05e"},
 "members": [
 "ecosyste-ms/ost",
 "pvlib/pvlib-python",
@@ -718,6 +718,7 @@
 "we3lab/eeco",
 "resilio-tech/cloud-assess",
 "gwittebolle/claude-carbon",
+"DigitalPebble/aspen",
 "FarmBot/Farmbot-Web-App",
 "lukasValentin/OBIA4RTM",
 "DSSAT/dssat-csm-os",
@@ -833,6 +834,7 @@
 "bcgov/cas-ggircs",
 "Metropolitan-Council/ghg-cprg",
 "emit-sds/emit-ghg",
+"gmltks4240/nia-env-dashboard",
 "carbonplan/cdr-database",
 "carbonplan/offsets-db-data",
 "undp/undp-national-carbon-registry",
@@ -1153,6 +1155,7 @@
 "forestdatapartnership/whisp-app",
 "sepal-contrib/se.plan",
 "Chameleon-company/Planting-Optimisation-Tool",
+"Greenstand/treetracker-web-map-client",
 "PecanProject/pecan",
 "jeffreyevans/spatialEco",
 "ReMobidyc/ReMobidyc",
@@ -2065,6 +2068,7 @@
 "skyborn-org/Skyborn",
 "GeoOcean/BlueMath_tk",
 "ESMValGroup/ESMValCore",
+"charlescoverdale/climatekit",
 "NCAR/icar",
 "SantanderMetGroup/downscaleR",
 "ErikKusch/KrigR",

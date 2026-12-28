@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Collection of awesome 😎️ Python resources for testing ","defaultBranch":"main","topics":["python","testing","awesome-list","python-testing","test-runners","awesome","hacktoberfest"],"readmeSha":"d5971a00d17a2380d6a3182ffefd0c90a1614443"},
+"meta": {"description":"Collection of awesome 😎️ Python resources for testing ","defaultBranch":"main","topics":["python","testing","awesome-list","python-testing","test-runners","awesome","hacktoberfest"],"readmeSha":"6b59fbc8d20338e1f994820f537085eea614c13f"},
 "members": [
 "pkyosx/believe",
 "nyggus/easycheck",
@@ -35,6 +35,7 @@
 "testcontainers/testcontainers-python",
 "roli-lpci/agent-convergence-scorer",
 "srpadmanabhuni/agentest",
+"vishalhabib99/mcp-doctor",
 "tavric-labs/mcp-server-fuzzer",
 "mcp-box/mcpscore",
 "Continuum-AI-Corp/OrcaReplay",
@@ -80,6 +81,7 @@
 "EvanKepner/mutatest",
 "boxed/mutmut",
 "mutpy/mutpy",
+"Marshal-GG/seeitfail",
 "vrthra/xmutant.py",
 "FactoryBoy/factory_boy",
 "klen/mixer",
@@ -126,6 +128,7 @@
 "anapaulagomes/pytest-picked",
 "tarpas/pytest-testmon",
 "breadMSA/pytest-tia",
+"pytest-dev/pytest-xdist",
 "zupo/awesome-pytest-speedup",
 "DmytroLitvinov/awesome-flake8-extensions",
 "typeddjango/awesome-python-typing",
@@ -183,6 +186,7 @@
 "shakhov-dmitrii/pytest-test-observer",
 "roli-lpci/quick-gate-python",
 "golikovichev/secure-log2test",
+"duriantaco/skylos",
 "isidentical/teyit",
 "Mormolykos/ttsproof",
 "Quality-Max/9lives-python",

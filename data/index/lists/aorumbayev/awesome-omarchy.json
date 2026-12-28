@@ -1,5 +1,5 @@
 {
-"meta": {"description":"⚡A curated list of awesome omarchy resources","defaultBranch":"main","topics":["archlinux","hyprland","omarchy","omarchy-theme","walker","waybar","wayland","awesome","awesome-list","awesome-omarchy"],"readmeSha":"1fe5aa3780ca161028fd8ba6e29073c1f83fdc55"},
+"meta": {"description":"⚡A curated list of awesome omarchy resources","defaultBranch":"main","topics":["archlinux","hyprland","omarchy","omarchy-theme","walker","waybar","wayland","awesome","awesome-list","awesome-omarchy"],"readmeSha":"64eec1d4adf88026238530e969904b3c863c3ceb"},
 "members": [
 "omacom/omarchy",
 "nilszeilon/armarchy",
@@ -19,7 +19,7 @@
 "akitaonrails/ai-usagebar",
 "thisisgm/omarchy-pods",
 "RidgetopAi/backstory",
-"eyadsibai/beam-tv",
+"eyadsibai/rimokon",
 "tmn73/omarchy-calendar",
 "promaaa/sync-calendar-omarchy",
 "mryll/claudebar",
@@ -128,6 +128,7 @@
 "devmobasa/wayscriber",
 "alibaghernejad/waybar-privacy-dots",
 "CyphrRiot/ArchRiot",
+"Aryan-Techie/phonebox-dekko",
 "dougburks/ohmydebn",
 "j5onrf/dots",
 "crmne/omafish",
@@ -284,6 +285,7 @@
 ["2026-09-04","HANCORE-linux/omarchy-plugin-marketplace"],
 ["2026-10-24","crmne/omacal"],
 ["2026-12-06","fross100/omaplug"],
-["2026-12-06","j4v3l/omarchy-anonymous-theme"]
+["2026-12-06","j4v3l/omarchy-anonymous-theme"],
+["2026-12-28","eyadsibai/beam-tv"]
 ]
 }

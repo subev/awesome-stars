@@ -1,5 +1,5 @@
 {
-"meta": {"description":":satellite: A curated list of awesome Real Time Communications resources","defaultBranch":"master","topics":["awesome","rtc","awesome-list","sip","voip","telephony","webrtc","telecommunications","real-time-communications"],"readmeSha":"d3a392e831bfe7033cf75ea894d2922887808a20"},
+"meta": {"description":":satellite: A curated list of awesome Real Time Communications resources","defaultBranch":"master","topics":["awesome","rtc","awesome-list","sip","voip","telephony","webrtc","telecommunications","real-time-communications"],"readmeSha":"de7bec6fea697849a36d107884b6b2edca4cc158"},
 "members": [
 "mikopbx/Core",
 "signalwire/freeswitch",
@@ -12,6 +12,7 @@
 "rasonyang/freesbc",
 "emiago/diagox",
 "mwolff44/pk-sbc",
+"meetecho/janus-gateway",
 "livekit/livekit",
 "sipwise/rtpengine",
 "OvenMediaLabs/OvenMediaEngine",
@@ -31,6 +32,7 @@
 "rasonyang/web-sip-phone",
 "AhmedElbashier/webrtc-sip-softphone",
 "baresip/baresip",
+"a980374208/Cohavora",
 "irontec/sngrep",
 "aibudaevv/sip-exporter",
 "sipcapture/heplify",
@@ -38,6 +40,7 @@
 "sipcapture/homer",
 "florentchauveau/kamailio_exporter",
 "rtcstats/rtcstats",
+"Leonezz/media-server",
 "SIPp/sipp",
 "vpalmisano/webrtcperf",
 "EnableSecurity/sipvicious",
@@ -46,6 +49,7 @@
 "miconda/sipexer",
 "1mb-dev/natcheck",
 "2600hz/kazoo",
+"fusionpbx/fusionpbx",
 "fonoster/fonoster",
 "irontec/ivozprovider",
 "SaynaAI/sayna",
@@ -53,12 +57,14 @@
 "magnussolution/magnusbilling",
 "inextrix/ASTPP",
 "cgrates/cgrates",
+"rstreamlabs/rstream-examples",
 "webrtcHacks/adapter",
 "murat-dogan/node-datachannel",
 "feross/simple-peer",
 "meefik/peerix",
 "dmotz/trystero",
 "shinyoshiaki/werift-webrtc",
+"Siim/pbx-g711-wav",
 "baresip/re",
 "paullouisageneau/libdatachannel",
 "auscaster/icey",
@@ -81,7 +87,7 @@
 "restsend/rsipstack",
 "webrtc-rs/webrtc",
 "ystreet/rtp-types",
-"Brainwires/rtci",
+"rtci-dev/rtci",
 "flutter-webrtc/dart-sip-ua",
 "flutter-webrtc/flutter-webrtc",
 "cloudflare/moq-rs",
@@ -120,6 +126,7 @@
 ["2026-11-22","ambianic/peerjs-python"],
 ["2026-11-22","erlnets/nksip"],
 ["2026-11-22","kurotych/sipcore"],
-["2026-11-22","rtckit/awesome-ript"]
+["2026-11-22","rtckit/awesome-ript"],
+["2026-12-28","Brainwires/rtci"]
 ]
 }

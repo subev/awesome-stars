@@ -1,5 +1,5 @@
 {
-"meta": {"description":"✨ A curated list of awesome Fiber middlewares, boilerplates, recipes, articles and tools.","defaultBranch":"main","topics":["fiber","middleware","golang","recipes","awesome","awesome-list"],"readmeSha":"b75f960f36eb309c969b5cded1e47adc44993830"},
+"meta": {"description":"✨ A curated list of awesome Fiber middlewares, boilerplates, recipes, articles and tools.","defaultBranch":"main","topics":["fiber","middleware","golang","recipes","awesome","awesome-list"],"readmeSha":"5e4fc131740ac8968807db12c7b949ed558e5cdd"},
 "members": [
 "expressjs/express",
 "valyala/fasthttp",
@@ -63,6 +63,7 @@
 "oapi-codegen/oapi-codegen",
 "go-dawn/dawn",
 "gofiber/cli",
+"gofiber/skills",
 "keploy/keploy",
 "MUlt1mate/protoc-gen-httpgo",
 "ryanbekhen/feserve",

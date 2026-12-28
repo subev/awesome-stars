@@ -1,5 +1,5 @@
 {
-"meta": {"description":"😎 Awesome list of tools and projects with the awesome LangChain framework","defaultBranch":"main","topics":["ai","awesome","awesome-list","langchain","llm"],"readmeSha":"48e3b81bf7b3f8aa89b0e48ce82a67888d00b7d1"},
+"meta": {"description":"😎 Awesome list of tools and projects with the awesome LangChain framework","defaultBranch":"main","topics":["ai","awesome","awesome-list","langchain","llm"],"readmeSha":"3f2a78345bec5e47b5c1219a94cfc7bc7a28bbac"},
 "members": [
 "langchain-ai/langchain",
 "langchain-ai/langchainjs",
@@ -35,6 +35,8 @@
 "cvs-health/uqlm",
 "tenuo-ai/tenuo",
 "soba-labs/langchain-agent-skills",
+"ClickHouse/loom",
+"traceroot-ai/traceroot",
 "zylon-ai/private-gpt",
 "hpcaitech/ColossalAI",
 "crewAIInc/crewAI",
@@ -177,7 +179,7 @@
 "aymenfurter/microagents",
 "the-open-agent/openagent",
 "bananaml/fructose",
-"SciPhi-AI/R2R",
+"ehl-markets/R2R",
 "fetchai/uAgents",
 "semanser/codel",
 "plandex-ai/plandex",
@@ -212,6 +214,7 @@
 "dropped": [
 ["2026-09-26","QuivrHQ/quivr"],
 ["2026-11-14","dust-tt/dust"],
-["2026-12-06","LangStream/langstream"]
+["2026-12-06","LangStream/langstream"],
+["2026-12-28","SciPhi-AI/R2R"]
 ]
 }

@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of amazingly awesome dashboards/visualization resources.","defaultBranch":"master","topics":["awesome","awesome-list","dashboard"],"readmeSha":"682caf6a5fa769d014506e160cd72b638e5f9635"},
+"meta": {"description":"A curated list of amazingly awesome dashboards/visualization resources.","defaultBranch":"master","topics":["awesome","awesome-list","dashboard"],"readmeSha":"ef3680262c82c803895967d79bbc17120e64170d"},
 "members": [
 "Smashing/smashing",
 "Freeboard/freeboard",
@@ -21,6 +21,7 @@
 "turpentieqe/gitvitals",
 "klar-run/klar",
 "nicklaunches/youtube-advanced-suite",
+"JeanExtreme002/GitMetrics",
 "obfuscurity/descartes",
 "obfuscurity/dusk",
 "ripienaar/gdash",
@@ -37,7 +38,8 @@
 "Netflix/Hystrix",
 "akveo/ngx-admin",
 "PatrickJS/angular-webpack-starter",
-"kubestellar/console"
+"kubestellar/console",
+"NikKurkov/sitewatcher"
 ],
 "dropped": [
 ["2026-10-31","Shashank-VK/nexus-dashboard-template"],

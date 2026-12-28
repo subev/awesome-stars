@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome things related to Suricata","defaultBranch":"main","topics":["awesome","awesome-list","ids","ips","lists","nsm","suricata"],"readmeSha":"1ad6cdb1fa9e1d3e978602ad5e89f235d20fe652"},
+"meta": {"description":"A curated list of awesome things related to Suricata","defaultBranch":"main","topics":["awesome","awesome-list","ids","ips","lists","nsm","suricata"],"readmeSha":"667045781d216833689166f4370b6fb7fea54fec"},
 "members": [
 "deepfence/PacketStreamer",
 "Center-Sun/suricata-kafka-output",
@@ -18,7 +18,7 @@
 "onetwopunch/terraform-google-suricata",
 "influxdata/telegraf",
 "corelight/suricata_exporter",
-"aaronphifer/triagewall",
+"pherritelabs/triagewall",
 "jasonish/suricatax-rule-parser-rs",
 "ks2211/go-suricata",
 "google/gonids",
@@ -63,6 +63,7 @@
 "dtouzeau/artica-suricata",
 "FCSC-FR/shovel",
 "matijazezelj/nib",
+"ElectroniSafe/ia-n-pare-feu",
 "jasonish/experimental-suricata-training",
 "ccdcoe/CDMCS",
 "ReversecLabs/leonidas",
@@ -73,5 +74,8 @@
 "isMTv/bash_cata",
 "control-owl/suriGUI",
 "SEc-123/SuriGuard1"
+],
+"dropped": [
+["2026-12-28","aaronphifer/triagewall"]
 ]
 }

@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome jQuery plugins, resources and other shiny things.","defaultBranch":"master","topics":["jquery","javascript","awesome","awesome-list"],"readmeSha":"18d689010f330d3b91aeac1ee35f61ac153077c7"},
+"meta": {"description":"A curated list of awesome jQuery plugins, resources and other shiny things.","defaultBranch":"master","topics":["jquery","javascript","awesome","awesome-list"],"readmeSha":"fbbf215383f9f54bb5d264e911e80c50554ce4f6"},
 "members": [
 "sindresorhus/awesome",
 "voorhoede/jquery-style-guide",
@@ -20,6 +20,7 @@
 "froala/wysiwyg-editor",
 "bergie/hallo",
 "raphaelcruzeiro/jquery-notebook",
+"plandalf/trumbowyg-plandalf",
 "davidstutz/bootstrap-multiselect",
 "blueimp/jQuery-File-Upload",
 "elclanrs/jq-idealforms",

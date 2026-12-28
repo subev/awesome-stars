@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A collection of OSX and iOS security resources","defaultBranch":"master","topics":["mac-osx","osx-security","malware","osx-incident-response","hacking-mac","awesome","awesome-list"],"readmeSha":"b762bf73d219344da0073c8cfd4d3f1e04387cb1"},
+"meta": {"description":"A collection of OSX and iOS security resources","defaultBranch":"master","topics":["mac-osx","osx-security","malware","osx-incident-response","hacking-mac","awesome","awesome-list"],"readmeSha":"62378151bb630b935f974f103acb06eca77a4a7d"},
 "members": [
 "sindresorhus/awesome",
 "writeups/iOS",
@@ -20,7 +20,7 @@
 "ydkhatri/mac_apt",
 "ydkhatri/MacForensics",
 "michalmalik/osx-re-101",
-"apple/darwin-xnu",
+"apple-oss-distributions/xnu",
 "tylerha97/awesome-reversing",
 "ufrisk/presentations",
 "zhengmin1989/MyArticles",
@@ -29,7 +29,7 @@
 "externalist/exploit_playground",
 "gkaindl/meltdown-poc",
 "zhengmin1989/macOS-10.12.2-Exp-via-mach_voucher",
-"IBM/mac-ibm-enrollment-app",
+"IBM-Labs/mac-ibm-enrollment-app",
 "0xmachos/mOSL",
 "darlinghq/darling",
 "didi/kemon",
@@ -55,16 +55,20 @@
 "samyk/poisontap",
 "chipsec/chipsec",
 "gh2o/rvi_capture",
+"mondoohq/cnspec",
 "thousandflowers/Raccoon",
 "sorkila/lockpaw",
 "EmpireProject/EmPyre",
 "kai5263499/Bella",
+"nathanlopez/Stitch",
 "n1nj4sec/pupy",
 "lucasjacks0n/EggShell",
 "Marten4n6/EvilOSX",
 "ashishb/osx-and-ios-security-awesome"
 ],
 "dropped": [
-["2026-10-17","IGRSoft/KisMac2"]
+["2026-10-17","IGRSoft/KisMac2"],
+["2026-12-28","apple/darwin-xnu"],
+["2026-12-28","IBM/mac-ibm-enrollment-app"]
 ]
 }

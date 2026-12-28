@@ -1,5 +1,5 @@
 {
-"meta": {"description":":sparkles::sparkles:Latest Advances on Multimodal Large Language Models","defaultBranch":"main","topics":["instruction-tuning","instruction-following","large-vision-language-model","visual-instruction-tuning","multi-modality","in-context-learning","large-language-models","large-vision-language-models","multimodal-chain-of-thought","multimodal-in-context-learning"],"readmeSha":"cc492ed91a43befe857cf1358ff0a65867b966bd"},
+"meta": {"description":":sparkles::sparkles:Latest Advances on Multimodal Large Language Models","defaultBranch":"main","topics":["instruction-tuning","instruction-following","large-vision-language-model","visual-instruction-tuning","multi-modality","in-context-learning","large-language-models","large-vision-language-models","multimodal-chain-of-thought","multimodal-in-context-learning"],"readmeSha":"9e01d46e363b47d55cf8f2c9477831559a81b768"},
 "members": [
 "MiG-NJU/Awesome-Multimodal-Large-Language-Models",
 "MiG-NJU/VITA",
@@ -17,7 +17,7 @@
 "OpenGVLab/InternVL-U",
 "MiG-NJU/Omni-Diffusion",
 "QwenLM/Qwen3.8",
-"OpenBMB/MiniCPM-V",
+"OpenBMB/MiniCPM-o",
 "MoonshotAI/Kimi-K2.5",
 "deepseek-ai/DeepSeek-OCR-2",
 "QwenLM/Qwen3-VL",
@@ -70,7 +70,7 @@
 "shufangxun/LLaVA-MoD",
 "X-PLUG/mPLUG-Owl",
 "LLaVA-VL/LLaVA-NeXT",
-"OpenBMB/MiniCPM-V",
+"OpenBMB/MiniCPM-o",
 "jiyt17/IDA-VLM",
 "lxtGH/OMG-Seg",
 "ZZZHANG-jx/DocKylin",
@@ -339,5 +339,9 @@
 "FuxiaoLiu/MMC",
 "pkunlp-icler/PCA-EVAL",
 "VityaVitalich/IMAD"
+],
+"dropped": [
+["2026-12-28","OpenBMB/MiniCPM-V"],
+["2026-12-28","OpenBMB/MiniCPM-V"]
 ]
 }

@@ -1,5 +1,5 @@
 {
-"meta": {"description":":sparkling_heart: A list of awesome Angular (:two::heavy_plus_sign:) resources","defaultBranch":"master","topics":["angular","angular2","angular2-components","angular2-directive","angular-components","ng2","angular2-library","awsome-list","angular-component","awsome"],"readmeSha":"995dae79d805f2079df689d2b302bf784eae3852"},
+"meta": {"description":":sparkling_heart: A list of awesome Angular (:two::heavy_plus_sign:) resources","defaultBranch":"master","topics":["angular","angular2","angular2-components","angular2-directive","angular-components","ng2","angular2-library","awsome-list","angular-component","awsome"],"readmeSha":"b32a10a78b95ed38fde7f235c3f7d9549a189f02"},
 "members": [
 "angular/angular",
 "compodoc/compodoc",
@@ -207,7 +207,8 @@
 "iamartyom/ngx-flag-picker",
 "nigrosimone/ng-lock",
 "shteynu/ngx-json-render",
-"intbot/ng2-pdfjs-viewer"
+"intbot/ng2-pdfjs-viewer",
+"plandalf/angular-plandalf"
 ],
 "dropped": [
 ["2026-12-21","rolandjitsu/angular-lab"]

@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Agentic BI. Analytics at the speed of code ⚡️","defaultBranch":"main","topics":["dbt","data-visualization","data-analytics","business-intelligence","analytics-engineering","chat-with-your-data","data-analysis","data-analyst","data-app","self-hosted"],"readmeSha":"1fc28b43992911da1c4aa17c66db86d5e96f3f7f"},
+"meta": {"description":"Agentic BI. Analytics at the speed of code ⚡️","defaultBranch":"main","topics":["dbt","data-visualization","data-analytics","business-intelligence","analytics-engineering","chat-with-your-data","data-analysis","data-analyst","data-app","self-hosted"],"readmeSha":"082c0131bdb876f1372db9e78ffedfc38ce0efbb"},
 "members": [
 "lightdash/helm-charts"
 ]

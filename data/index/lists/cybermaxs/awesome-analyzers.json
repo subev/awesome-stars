@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of .NET Compiler Platform (\"Roslyn\") diagnostic analyzers and code fixes. Everyone can contribute here!","defaultBranch":"master","topics":[],"readmeSha":"5bd336e95320ab920e27ed0d3edbe3be42c80809"},
+"meta": {"description":"A curated list of .NET Compiler Platform (\"Roslyn\") diagnostic analyzers and code fixes. Everyone can contribute here!","defaultBranch":"master","topics":[],"readmeSha":"8a338611fb4f53110be0cc2c21c402bbbeb292b6"},
 "members": [
 "DotNetAnalyzers/StyleCopAnalyzers",
 "Wintellect/Wintellect.Analyzers",
@@ -42,6 +42,7 @@
 "DotNetAnalyzers/DocumentationAnalyzers",
 "DotNetAnalyzers/IDisposableAnalyzers",
 "sveinungf/succinct-linq",
+"Backs/Collections.Analyzer",
 "code-cracker/code-cracker",
 "DustinCampbell/CSharpEssentials",
 "icsharpcode/RefactoringEssentials",

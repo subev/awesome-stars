@@ -1,5 +1,5 @@
 {
-"meta": {"description":"💻 A better and friendly vi(vim) mode plugin for ZSH.","defaultBranch":"master","topics":["zsh","zsh-plugin","awesome","oh-my-zsh","shell-scripts","zsh-plugins","vi-keybinds","vim","terminal","shell"],"readmeSha":"28a363b531488abe217aba6fd7d0b3caad93fb97"},
+"meta": {"description":"💻 A better and friendly vi(vim) mode plugin for ZSH.","defaultBranch":"master","topics":["zsh","zsh-plugin","awesome","oh-my-zsh","shell-scripts","zsh-plugins","vi-keybinds","vim","terminal","shell"],"readmeSha":"0131525e7e737aef981188b22db1a0d4b747d850"},
 "members": [
 "jeffreytse/grimoire",
 "zsh-users/antigen",

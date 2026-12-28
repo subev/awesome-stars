@@ -1,12 +1,11 @@
 {
-"meta": {"description":"","defaultBranch":"main","topics":["green-software","sustainable-software","sustainability","awesome-list","green-ai","sustainable-ai","climate","green-computing","hacktoberfest","awesome"],"readmeSha":"4e813cd4fa9d580b004a051a80cb5c1088d32f0b"},
+"meta": {"description":"","defaultBranch":"main","topics":["green-software","sustainable-software","sustainability","awesome-list","green-ai","sustainable-ai","climate","green-computing","hacktoberfest","awesome"],"readmeSha":"f47c337a910a9dc174866273a11cda49acf14489"},
 "members": [
 "axiomaxllc/esg-carbon-shield",
 "gwittebolle/claude-carbon",
 "tidegap/tidegap",
 "Breakend/experiment-impact-tracker",
 "saintslab/carbontracker",
-"azmartone67/dchub-mcp-server",
 "dos-group/fedzero",
 "hongping-zh/ecocompute-mlcube",
 "thegreenwebfoundation/green-cost-explorer",
@@ -20,10 +19,12 @@
 "nishal21/CarbonLint",
 "Zwony/ecotrace",
 "green-code-initiative/creedengo-rules-specifications",
+"DiffCI/core",
 "Accenture/energy-consumption-measuring-toolkit",
 "Institut-du-Numerique-Responsable/green-claude",
 "green-code-initiative/green-codeql-queries",
 "Institut-du-Numerique-Responsable/green-codex",
+"Institut-du-Numerique-Responsable/green-sql",
 "Institut-du-Numerique-Responsable/green-vibe",
 "fabiocicerchia/greenlint",
 "joular/joularjx",
@@ -39,6 +40,7 @@
 "carbonintensityio/green-scheduler",
 "cloudyspells/PSElectricityMaps",
 "cloudyspells/PSWattTime",
+"uyg7x/8DoTs",
 "green-coding-solutions/eco-ci-energy-estimation",
 "jourtempo/jourtempo-python",
 "sustainable-computing-io/kepler",
@@ -62,6 +64,7 @@
 "QuesmaOrg/awesome-ai-tokenomics"
 ],
 "dropped": [
-["2026-11-07","Vitalini/ebb-ai"]
+["2026-11-07","Vitalini/ebb-ai"],
+["2026-12-28","azmartone67/dchub-mcp-server"]
 ]
 }

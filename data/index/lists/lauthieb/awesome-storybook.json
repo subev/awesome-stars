@@ -1,7 +1,9 @@
 {
-"meta": {"description":"A collection of awesome resources about @storybookjs ecosystem 🎨","defaultBranch":"main","topics":["awesome","storybook","awesome-list"],"readmeSha":"c86e74af13fb09fc6831eed204d20d962342f241"},
+"meta": {"description":"A collection of awesome resources about @storybookjs ecosystem 🎨","defaultBranch":"main","topics":["awesome","storybook","awesome-list"],"readmeSha":"b62f2c03a330d600ed75bf7e386497f834a0a78b"},
 "members": [
 "storybookjs/brand",
+"storybookjs/addon-designs",
+"lost-pixel/lost-pixel",
 "selan-ai/whatishipped",
 "xavierlefevre/shared-react-components-example"
 ]

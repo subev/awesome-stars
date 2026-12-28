@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome Electron alternatives.","defaultBranch":"main","topics":["electron-alternatives","electron","pwa","cross-platform-desktop-app-dev","awesome-list"],"readmeSha":"49e119e0bc27d7117194e0837c162612b4e95029"},
+"meta": {"description":"A curated list of awesome Electron alternatives.","defaultBranch":"main","topics":["electron-alternatives","electron","pwa","cross-platform-desktop-app-dev","awesome-list"],"readmeSha":"8960a2c72531be6280849d0b740f6495594cca19"},
 "members": [
 "Elanis/web-to-desktop-framework-comparison",
 "tealsnow/awesome-electron-alternatives",
@@ -11,12 +11,14 @@
 "ivanvoyager/PhotinoX",
 "integrativesoft/foton",
 "InfiniLore/InfiniFrame",
+"recursive-ai-oss/oneapp-csharp",
 "webview/webview",
 "saucer/saucer",
 "ivanvoyager/PhotinoX.Cpp",
 "Rafi993/tiny",
 "Ravbug/UnityHubNative",
 "spur27/RenWeb-Engine",
+"webui-dev/webui",
 "naqvis/webview",
 "flutter/flutter",
 "gdotdesign/elm-ui",
@@ -108,12 +110,14 @@
 "tauri-apps/tauri",
 "DioxusLabs/dioxus",
 "project-oxreact/oxreact",
-"zed-industries/zed",
+"zed-industries/gpui",
 "longbridge/gpui-kit",
 "glimapp/glim",
 "xuckless/parallax",
 "tw93/Pake",
 "slint-ui/slint",
+"makepad/makepad",
+"iced-rs/iced",
 "pisaiah/ui",
 "malisipi/mui",
 "kjlaw89/viup",
@@ -127,5 +131,8 @@
 "yue/yue",
 "sindresorhus/awesome",
 "sudhakar3697/awesome-electron-alternatives"
+],
+"dropped": [
+["2026-12-28","zed-industries/zed"]
 ]
 }

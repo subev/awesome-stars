@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Curated list of LaTeX awesomeness","defaultBranch":"master","topics":["awesome","awesome-list"],"readmeSha":"5405e005f04be25a8ca246ecafd425072a05b680"},
+"meta": {"description":"Curated list of LaTeX awesomeness","defaultBranch":"master","topics":["awesome","awesome-list"],"readmeSha":"108dd5bd2392e5cb59b8fc8f054a2980b7eb3aa3"},
 "members": [
 "reitzig/texlive-docker",
 "dante-ev/docker-texlive",
@@ -40,6 +40,7 @@
 "dante-ev/latex-action",
 "Alexis-benoist/CaTeX",
 "scitex-ai/scitex-writer",
+"quarto-dev/quarto-cli",
 "WGUNDERWOOD/tex-fmt",
 "texworld/blacktex",
 "sylvainhalle/textidote",

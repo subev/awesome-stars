@@ -1,5 +1,5 @@
 {
-"meta": {"description":"🚀 A self-hostable personal dashboard built for you. Includes status-checking, widgets, themes, icon packs, a UI editor and tons more!","defaultBranch":"master","topics":["dashboard","self-hosted","vue","docker","startpage","homepage","homelab","nodejs","awesome","mit"],"readmeSha":"a3662f63ea5adcbbf4b5574631239edf29137888"},
+"meta": {"description":"🚀 A self-hostable personal dashboard built for you. Includes status-checking, widgets, themes, icon packs, a UI editor and tons more!","defaultBranch":"master","topics":["dashboard","self-hosted","vue","docker","startpage","homepage","homelab","nodejs","awesome","mit"],"readmeSha":"8e3fb50d686becb8f716c5b994c5d1cf67bc6b6d"},
 "members": [
 "Templarian/MaterialDesign",
 "homarr-labs/dashboard-icons",

@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome JSON Schema resources, tutorials, tools, and more","defaultBranch":"master","topics":["awesome","awesome-list","json","json-schema","jsonschema","openapi","openapi3","asyncapi","schema-registry","jsonapi"],"readmeSha":"6a088e1630517a15f9f11939fc1d4167bb4dc41d"},
+"meta": {"description":"A curated list of awesome JSON Schema resources, tutorials, tools, and more","defaultBranch":"master","topics":["awesome","awesome-list","json","json-schema","jsonschema","openapi","openapi3","asyncapi","schema-registry","jsonapi"],"readmeSha":"640ac4ef7b76349a869f23ec874d91330aeff560"},
 "members": [
 "sindresorhus/awesome",
 "sourcemeta/jsonschema",
@@ -7,6 +7,7 @@
 "sourcemeta/studio",
 "simin-yuan/greencheck",
 "tamerkalla/schema-envoy",
+"slotaudit/open-rtp-spec",
 "dataunitylab/jsonoid-discovery"
 ]
 }

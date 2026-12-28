@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome ggplot2 tutorials, packages etc.","defaultBranch":"master","topics":["ggplot2","ggplot2-themes","data-visualization","geoms","scales"],"readmeSha":"b0cb1ce2814c0df2f71fb1183502cbe5d3f98cf9"},
+"meta": {"description":"A curated list of awesome ggplot2 tutorials, packages etc.","defaultBranch":"master","topics":["ggplot2","ggplot2-themes","data-visualization","geoms","scales"],"readmeSha":"2f63eb5daf156dd61517d69d40ad4c6cfdc403a7"},
 "members": [
 "sindresorhus/awesome",
 "R-CoderDotCom/calendR",
@@ -90,7 +90,7 @@
 "cheuerde/plotcli",
 "JEFworks-Lab/scatterbar",
 "exaexa/scattermore",
-"GuangchuangYu/shadowtext",
+"YuLab-SMU/shadowtext",
 "smin95/smplot2",
 "microbialman/VennItem",
 "hrbrmstr/waffle",
@@ -245,5 +245,8 @@
 "tashapiro/TidyTuesday",
 "jmcastagnetto/ggplot2_themes_in_github",
 "krzjoa/awesome-r-dataviz"
+],
+"dropped": [
+["2026-12-28","GuangchuangYu/shadowtext"]
 ]
 }

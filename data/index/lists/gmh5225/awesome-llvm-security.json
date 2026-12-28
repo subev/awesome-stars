@@ -1,5 +1,5 @@
 {
-"meta": {"description":"awesome llvm security [Welcome to PR]","defaultBranch":"main","topics":["llvm","ollvm","clang","obfuscate","security","msvc","windows","windowsdriver","driver","awesome"],"readmeSha":"b809e9e949e5f945018f046143607821d7c86670"},
+"meta": {"description":"awesome llvm security [Welcome to PR]","defaultBranch":"main","topics":["llvm","ollvm","clang","obfuscate","security","msvc","windows","windowsdriver","driver","awesome"],"readmeSha":"61d9b88d7cd272a3ae330ed1ae8119767a8c0168"},
 "members": [
 "HyunCafe/contribute-practice",
 "openai/codex",
@@ -89,7 +89,7 @@
 "HimitsuShell/HimitsuObfuscator",
 "killvxk/llvm-msvc-ex",
 "90th/llvm-obfus",
-"vertigo-z/ollvm-22",
+"vertigo-z/ollvm",
 "can1357/selene",
 "djolertrk/kovid-obfuscation-passes",
 "MrRoy09/VMwhere",
@@ -98,7 +98,7 @@
 "PeterHackz/zyrox",
 "thebabush/llvm-jutsu",
 "expend20/shifting-codes-python-port",
-"ykus4/kagura",
+"qusamulab/kagura",
 "19h/morok",
 "NeverSight/NeverC",
 "Zydak/LeetObfuscator",
@@ -225,6 +225,7 @@
 "thesecretclub/riscy-business",
 "MaxXSoft/sigma-vm",
 "LPC4/Triton-64",
+"rysana-os/ftlc",
 "anthropics/claudes-c-compiler",
 "edgcpp/compiler",
 "argotorg/solidity",
@@ -438,7 +439,6 @@
 "Acmodeus/O2M_LLVM",
 "oToToT/CppBundler",
 "aftermathlabs/llvm-msvc",
-"MicrosoftDocs/cpp-docs",
 "NewWorldComingSoon/llvm-msvc",
 "wlingze/llvm_opt",
 "kai-franz/dbds",
@@ -494,6 +494,9 @@
 "mgaudet/CompilerJobs"
 ],
 "dropped": [
-["2026-09-26","skyzluo/CS143-Compilers-Stanford"]
+["2026-09-26","skyzluo/CS143-Compilers-Stanford"],
+["2026-12-28","vertigo-z/ollvm-22"],
+["2026-12-28","ykus4/kagura"],
+["2026-12-28","MicrosoftDocs/cpp-docs"]
 ]
 }

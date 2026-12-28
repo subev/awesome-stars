@@ -1,10 +1,11 @@
 {
-"meta": {"description":"A curated list of AI-powered testing tools, frameworks, and resources for QA engineers. From test generation to self-healing automation, MCP-based testing, LLM evaluation, and more.","defaultBranch":"main","topics":["ai-testing","awesome","awesome-list","llm-testing","qa","test-automation","ai-test-automation","mcp-testing","software-testing","test-generation"],"readmeSha":"5eda09848d9ac21f133c37e2407b343267fa14c9"},
+"meta": {"description":"A curated list of AI-powered testing tools, frameworks, and resources for QA engineers. From test generation to self-healing automation, MCP-based testing, LLM evaluation, and more.","defaultBranch":"main","topics":["ai-testing","awesome","awesome-list","llm-testing","qa","test-automation","ai-test-automation","mcp-testing","software-testing","test-generation"],"readmeSha":"6622dbcd09626c790f39bf596c69250c1aee62a8"},
 "members": [
 "qodo-ai/qodo-cover",
 "WebFuzzing/EvoMaster",
 "EvoSuite/evosuite",
 "se2p/pynguin",
+"adlerqa/wardeniq",
 "microsoft/playwright-mcp",
 "microsoft/playwright-cli",
 "ChromeDevTools/chrome-devtools-mcp",
@@ -15,6 +16,8 @@
 "prufa-dev/prufa-mcp",
 "Quality-Max/qmax-mcp",
 "testingbot/mcp-server",
+"SuresoftTechnologies/dvera-plugin",
+"mobilebox-dev/mobilebox",
 "healenium/healenium",
 "codeceptjs/CodeceptJS",
 "mozarkai/optics-framework",
@@ -27,6 +30,7 @@
 "rejigtian/Smart-AI-Bot",
 "mobile-dev-inc/Maestro",
 "Manina-AI/appium-manina-plugin",
+"codewarnab/emuly",
 "oblador/loki",
 "argos-ci/argos",
 "garris/BackstopJS",
@@ -54,6 +58,8 @@
 "evidentlyai/evidently",
 "evalshift/evalshift-cli",
 "woqsi/judgeproof",
+"traceroot-ai/traceroot",
+"seanhudson/evalkeeper",
 "luoyuctl/agenttrace",
 "reportportal/reportportal",
 "sametcelikbicak/flaky-test-detector",
@@ -85,6 +91,8 @@
 "chhayankjain/agentprobe-toolkit",
 "anguoyang/inferdoctor",
 "srpadmanabhuni/agentest",
+"LeonEvo1103/surfaceloom",
+"yagobski/agentleak",
 "browser-use/browser-use",
 "browserbase/stagehand",
 "Skyvern-AI/skyvern",
@@ -109,7 +117,8 @@
 "chaosync-org/awesome-ai-agent-testing",
 "insidetrust/awesome-ai-pentest",
 "corca-ai/awesome-llm-security",
-"theofidry/awesome-mutation-testing"
+"theofidry/awesome-mutation-testing",
+"viktor-svirsky/awesome-ios-device-automation"
 ],
 "dropped": [
 ["2026-10-03","bug0inc/passmark"],

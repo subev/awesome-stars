@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Master programming by recreating your favorite technologies from scratch.","defaultBranch":"master","topics":["programming","tutorials","tutorial-code","tutorial-exercises","free","awesome-list"],"readmeSha":"1f91addd0a34727fda49ba0eddbd8bdbc4907fbf"},
+"meta": {"description":"Master programming by recreating your favorite technologies from scratch.","defaultBranch":"master","topics":["programming","tutorials","tutorial-code","tutorial-exercises","free","awesome-list"],"readmeSha":"fec0e6841657123d11ae872c492b991b5eef502b"},
 "members": [
 "ssloy/tinyrenderer",
 "rasbt/LLMs-from-scratch",

@@ -1,8 +1,9 @@
 {
-"meta": {"description":"A curated reading list on harness engineering for recursive self-improvement of LLM agents (EN/ZH).","defaultBranch":"main","topics":[],"readmeSha":"e520903ac132b87ac5f9cc852235bfc433cd4eec"},
+"meta": {"description":"A curated reading list on harness engineering for recursive self-improvement of LLM agents (EN/ZH).","defaultBranch":"main","topics":[],"readmeSha":"cad3aeb4f7b75a37e01171683f0b38ce5b5df29d"},
 "members": [
 "iSEngLab/Learn-from-Repair-Experience",
 "razzant/ouroboros",
+"KuOnoda/AutoRef",
 "Human-Agent-Society/CORAL",
 "AutoResearch-Factory/Agon",
 "AutoResearch-Factory/SciPIvot",

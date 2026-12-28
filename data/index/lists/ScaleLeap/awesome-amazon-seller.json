@@ -1,7 +1,9 @@
 {
-"meta": {"description":"A curated list of tools and resources for Amazon sellers.","defaultBranch":"master","topics":["amazon","sellercentral","ecommerce","podcast","blog","software","awesome","awesome-list","amazon-seller","fba"],"readmeSha":"3977c42ca18c948b7d50a25e8679be17032a9bda"},
+"meta": {"description":"A curated list of tools and resources for Amazon sellers.","defaultBranch":"master","topics":["amazon","sellercentral","ecommerce","podcast","blog","software","awesome","awesome-list","amazon-seller","fba"],"readmeSha":"9436be5635623bdd9621e0aff66ef2a2af678450"},
 "members": [
+"VelvetJourneys/amazon-listing-suppression-guard",
 "nospicyplease/amazon-ppc-advanced-skills",
+"siopenany/just-mcps",
 "inchTodd/amazon-error-compliance-skills",
 "PeakProductivity/amazon-flat-file-preflight-core",
 "asindotdev/asin-mcp",

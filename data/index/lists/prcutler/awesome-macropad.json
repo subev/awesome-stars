@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A curated list of awesome applications, macros, 3D printed cases, guides, and more for the Adafruit rp2040 MacroPad.","defaultBranch":"main","topics":["macropad","rp2040","adafruit","macros","3d-printing","awesome","awesome-list","circuitpython"],"readmeSha":"5fffdaca66fd826fb1877555e94ad7a98d91213a"},
+"meta": {"description":"A curated list of awesome applications, macros, 3D printed cases, guides, and more for the Adafruit rp2040 MacroPad.","defaultBranch":"main","topics":["macropad","rp2040","adafruit","macros","3d-printing","awesome","awesome-list","circuitpython"],"readmeSha":"acca4fdee03730c1c592c101731114ed4bbdf710"},
 "members": [
 "deckerego/Macropad_Hotkeys",
 "adafruit/Adafruit-MacroPad-RP2040-PCB",
@@ -28,6 +28,7 @@
 "wolfpunk25/wolfpunk-chords",
 "wchesher/cloudfx",
 "maximkulkin/homebridge-macropad",
+"groovehog/groovehog_open_devices",
 "coryflucas/macro-whack",
 "robotastic/macropad-tic-tac-toe",
 "stelly-dev/game_of_life_adafruit_macropad",

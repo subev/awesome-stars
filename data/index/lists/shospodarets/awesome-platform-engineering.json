@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Curated list of tools and resources for Platform Engineering","defaultBranch":"main","topics":["awesome-list","devops","awesome","platform-engineering"],"readmeSha":"5ef05976ec5f977fd0390f4440e5bccbc0fcdc47"},
+"meta": {"description":"Curated list of tools and resources for Platform Engineering","defaultBranch":"main","topics":["awesome-list","devops","awesome","platform-engineering"],"readmeSha":"7dc8007728e06c5ddaf0ca64b470f79d368e42d7"},
 "members": [
 "sindresorhus/awesome",
 "oxynote/oxynote",
@@ -31,6 +31,7 @@
 "nifetency/nife-release",
 "alienplatform/alien",
 "bunkerity/bunkerweb",
+"logicplanes/kaeso",
 "grafana/k6",
 "getanteon/anteon",
 "atinfo/awesome-test-automation",

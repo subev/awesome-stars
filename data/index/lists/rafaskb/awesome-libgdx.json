@@ -1,5 +1,5 @@
 {
-"meta": {"description":"🎮 📝 A curated list of libGDX resources to help developers make awesome games.","defaultBranch":"master","topics":["libgdx","awesome","awesome-list"],"readmeSha":"51fea9188f425c55b9f668702797525346836687"},
+"meta": {"description":"🎮 📝 A curated list of libGDX resources to help developers make awesome games.","defaultBranch":"master","topics":["libgdx","awesome","awesome-list"],"readmeSha":"c5f230323a053390cd67fc1a5505d8931724d41f"},
 "members": [
 "sindresorhus/awesome",
 "libgdx/gdx-ai",
@@ -9,6 +9,7 @@
 "electronstudio/sdl2gdx",
 "rednblackgames/HyperLap2D",
 "JamesTKhan/Mundus",
+"pixscapegames/pixscape-studio-free",
 "junkdog/artemis-odb",
 "libgdx/ashley",
 "tommyettinger/jbump",

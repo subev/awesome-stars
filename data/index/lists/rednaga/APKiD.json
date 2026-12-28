@@ -1,7 +1,11 @@
 {
-"meta": {"description":"Android Application Identifier for Packers, Protectors, Obfuscators and Oddities - PEiD for Android","defaultBranch":"master","topics":["android","antivirus","machine-learning","malware-detection","malware-analysis","malware-research","yara","yara-forensics","packers","android-protection"],"readmeSha":"b3d0f9678cad0962bb62ce18b0b349677c3f2253"},
+"meta": {"description":"Android Application Identifier for Packers, Protectors, Obfuscators and Oddities - PEiD for Android","defaultBranch":"master","topics":["android","antivirus","machine-learning","malware-detection","malware-analysis","malware-research","yara","yara-forensics","packers","android-protection"],"readmeSha":"a4a2484d7332efe208ff6f0bbca824038675ac48"},
 "members": [
 "enovella/cve-bio-enovella",
-"MobSF/yara-python-dex"
+"VirusTotal/yara-x",
+"AbhiTheModder/yarax_patches"
+],
+"dropped": [
+["2026-12-28","MobSF/yara-python-dex"]
 ]
 }

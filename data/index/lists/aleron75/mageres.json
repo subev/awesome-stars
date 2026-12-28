@@ -1,5 +1,5 @@
 {
-"meta": {"description":"A list of useful Magento technical resources","defaultBranch":"master","topics":["magento","magento2","awesome-list"],"readmeSha":"4a095b7588f9b06cb09f2c154f625bcb1e0456eb"},
+"meta": {"description":"A list of useful Magento technical resources","defaultBranch":"master","topics":["magento","magento2","awesome-list"],"readmeSha":"47e4279f6f6ec7c2c38da44ac16c3b85964acb59"},
 "members": [
 "magento/magento2",
 "magento-l10n/i18n",

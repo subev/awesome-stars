@@ -1,5 +1,5 @@
 {
-"meta": {"description":"Curated list of open-source quantum software projects.","defaultBranch":"master","topics":["quantum-computing","quantum-algorithms","quantum-chemistry","quantum-computer-simulator","quantum-annealing","quantum-programming-language","compilers","quantum-compiler","quantum-computer","quantum-circuits"],"readmeSha":"95ec2282717f559c5baa67cd44283dabecec0d4c"},
+"meta": {"description":"Curated list of open-source quantum software projects.","defaultBranch":"master","topics":["quantum-computing","quantum-algorithms","quantum-chemistry","quantum-computer-simulator","quantum-annealing","quantum-programming-language","compilers","quantum-compiler","quantum-computer","quantum-circuits"],"readmeSha":"e73108838b955db5d2b1dab01733f24062d29dd7"},
 "members": [
 "desireevl/awesome-quantum-computing",
 "avalon-lang/avaloni",
@@ -181,6 +181,7 @@
 "XanaduAI/blackbird",
 "openqasm/openqasm",
 "q-optimize/c3",
+"NVIDIA/cudaq-pulse",
 "PureStateLabs/gradpulse",
 "qucontrol/krotov",
 "baidu/Quanlse",
